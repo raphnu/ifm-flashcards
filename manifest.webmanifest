@@ -1,7 +1,7 @@
 {
   "name": "IFM Flashcards",
   "short_name": "IFM Cards",
-  "description": "Leitner-system flashcards for the International Financial Markets exam.",
+  "description": "Leitner-system flashcards for IFM Flashcards.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

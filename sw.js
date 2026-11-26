@@ -1,11 +1,10 @@
-// Offline support. Serves the cached app instantly, then refreshes the cache
-// in the background so edits you upload appear on the next launch.
-// Bump VERSION when you change files to force a clean cache.
-const VERSION = "ifm-v1";
-const FILES = [
-  "./", "index.html", "styles.css", "app.js", "cards.js", "manifest.webmanifest",
-  "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png",
-];
+// Offline support. Serves the cached app instantly, then refreshes the cache in the
+// background, so a new upload appears the second time the app is opened.
+// VERSION is filled in by build_app.py from a hash of the app files, so every rebuild
+// with changed content gets a fresh cache automatically.
+const VERSION = "cards-5bb8b1f396";
+const FILES = ["./", "index.html", "styles.css", "app.js", "deck.js", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png"];
+const CDN = "https://cdn.jsdelivr.net/";
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -20,12 +19,14 @@ self.addEventListener("activate", e => {
 });
 
 self.addEventListener("fetch", e => {
-  if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
+  const url = e.request.url;
+  if (e.request.method !== "GET") return;
+  if (new URL(url).origin !== location.origin && !url.startsWith(CDN)) return;
   e.respondWith(
     caches.open(VERSION).then(async cache => {
       const cached = await cache.match(e.request, { ignoreSearch: true });
       const fresh = fetch(e.request)
-        .then(res => { if (res.ok) cache.put(e.request, res.clone()); return res; })
+        .then(res => { if (res.ok || res.type === "opaque") cache.put(e.request, res.clone()); return res; })
         .catch(() => cached);
       return cached || fresh;
     })
