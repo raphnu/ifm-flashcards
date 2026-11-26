@@ -1,6 +1,6 @@
 # IFM Flashcards
 
-Leitner flashcards: 150 cards across 6 topics. Exam: 2026-12-09.
+Leitner flashcards: 109 cards across 5 topics. Exam: 2026-12-09.
 
 **Open on iPhone:** Safari → https://raphnu.github.io/ifm-flashcards/ → Share → Add to Home Screen. Always study from the
 home-screen icon; it works offline and keeps its own progress.
