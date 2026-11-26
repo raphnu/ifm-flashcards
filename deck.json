@@ -34,6 +34,12 @@
       "name": "International financial markets & FOREX · MCQ"
     },
     {
+      "id": "w3",
+      "number": "W3",
+      "short": "W3",
+      "name": "What determines exchange rates? · MCQ"
+    },
+    {
       "id": "w4",
       "number": "W4",
       "short": "W4",
@@ -62,6 +68,106 @@
       "type": "open",
       "q": "The exchange rate rises from $1.10 to $1.20 per euro. Which currency has appreciated? How does this affect the dollar price of European exports and the euro price of US exports, if producers keep their prices unchanged?",
       "a": "<p>The <b>euro appreciated</b> and the <b>dollar depreciated</b>: one euro now buys $1.20 instead of $1.10. Always name the pair.</p>\n<ul>\n<li><b>European exports get dearer for Americans.</b> Dollar price = euro price × rate. €50 costs $55 at 1.10 and $60 at 1.20 (about +9%).</li>\n<li><b>US exports get cheaper for Europeans.</b> Euro price = dollar price ÷ rate. $45 costs €40.91 at 1.10 and €37.50 at 1.20 (about −8%).</li>\n</ul>\n<p>Rule: an appreciation raises the relative price of a country's exports and lowers the relative price of its imports. A depreciation does the reverse.</p>"
+    },
+    {
+      "id": "t4-c-horizons",
+      "topics": [
+        "w3"
+      ],
+      "src": "Concept",
+      "type": "open",
+      "q": "What drives exchange rates in the short run versus the long run? What links the two?",
+      "a": "<ul>\n<li><b>Short run</b> (seconds to months): prices are sticky; <b>asset demand</b> drives the rate through interest differentials and expectations (UIP, asset market approach).</li>\n<li><b>Long run</b> (years to decades): prices are flexible; <b>relative price levels and money supplies</b> drive it (PPP, monetary approach).</li>\n<li><b>Overshooting</b> links the two.</li>\n</ul>"
+    },
+    {
+      "id": "t4-g2-1",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "\"Short-run pressures on market exchange rates result mainly from gradual changes in flows of international trade in goods and services.\" Do you agree or disagree? Why?",
+      "a": "<p><b>Disagree.</b> Currency demand has two sources:</p>\n<ul>\n<li><b>Trade demand</b>, which adjusts slowly because goods take time to move.</li>\n<li><b>Asset demand</b>, which adjusts almost instantly because portfolios can be rebalanced in seconds.</li>\n</ul>\n<p>Asset demand is much faster and larger, so short-run moves come mainly from interest rate differentials and expectations, not from gradual trade flows. Trade flows matter at longer horizons.</p>"
+    },
+    {
+      "id": "t4-g2-2",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "If PPP fails so badly in the short run, why is it still taught as the central long-run theory of exchange rates?",
+      "a": "<p>Because it works as a <b>long-run anchor</b>. Over decades relative PPP holds reasonably well: for 1975–2019, low-inflation currencies (CHF, JPY, DEM) appreciated and high-inflation ones depreciated, roughly one-for-one with the inflation gap. Deviations are persistent but not permanent: <b>half-life of about 3–4 years</b>.</p>\n<p>It fails short-run for four reasons:</p>\n<ol>\n<li>Trade barriers and transport costs</li>\n<li>Nontradables (about ¾ of output in advanced economies)</li>\n<li>Pricing to market by firms with market power</li>\n<li>Different consumption baskets</li>\n</ol>\n<p>It is also the base of the monetary approach. So: a long-run anchor, not a short-run predictor.</p>"
+    },
+    {
+      "id": "t4-g2-3",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "The 2022 dollar surge has been attributed to safe-haven flows, to PPP correction, and to overshooting. Which explanation is most convincing, and how would you distinguish between them empirically?",
+      "a": "<p>Judgement question: give an argument and a test for each.</p>\n<ul>\n<li><b>Safe-haven flows</b> (asset demand): dollar rises with global risk, together with other safe havens (CHF, JPY). <i>Test:</i> correlate dollar moves with risk indicators; does the dollar rise on risk-off days regardless of interest rates?</li>\n<li><b>Overshooting</b>: a monetary surprise causes a jump beyond the long-run level, then gradual reversal. <i>Test:</i> event studies around policy surprises (Ruth 2020: surprise 0.25% cut → immediate ~1% dollar fall, then partial recovery).</li>\n<li><b>PPP correction</b>: slow movement of the real rate toward PPP. <i>Test:</i> measure the gap to PPP before the surge; is the move gradual and proportional to the gap?</li>\n</ul>\n<p><b>Conclusion:</b> PPP correction is too slow (half-life 3–4 years) for a fast surge, so the fast part is better explained by asset-market forces (interest differentials, safe haven) with overshooting dynamics. The three can operate together.</p>"
+    },
+    {
+      "id": "t4-g2-4",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "Why can structural models not beat a random walk at short horizons? Is this a failure of the models or a feature of the market?",
+      "a": "<p><b>Mostly a feature of the market.</b> Exchange rates are asset prices driven by news and expectations. Predicting next month's rate means predicting next month's news, which is unpredictable by definition. An efficient price already contains known information, so the best forecast is close to \"no change\".</p>\n<p><b>Partly a model limit:</b> slow-moving fundamentals (money, income, prices) explain little of daily and monthly changes (the \"disconnect\" puzzle, <b>Meese & Rogoff 1983</b>).</p>\n<p>Models remain useful for long-run direction and for understanding mechanisms.</p>"
+    },
+    {
+      "id": "t4-g2-5",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "Dornbusch's overshooting is rational, yet it produces volatility that looks like inefficiency. Where is the line between rational overshooting and speculative bubbles?",
+      "a": "<p><b>Why rational:</b> investors anticipate the long-run level and know prices are sticky. After a permanent money supply increase the interest rate falls and expected depreciation rises, so the currency jumps past its long-run value, then returns as prices adjust.</p>\n<p><b>The line.</b> Overshooting:</p>\n<ol>\n<li>follows an identifiable shock,</li>\n<li>is tied to a fundamentals-based long-run target,</li>\n<li>reverses at a speed consistent with price stickiness.</li>\n</ol>\n<p>A <b>bubble</b> is a self-fulfilling move away from fundamentals with no such anchor or reversion.</p>\n<p>Hard to draw empirically. Evidence for rational overshooting: <b>Frankel (1979)</b>, 10% surprise money increase → 12.3% jump; <b>Bjørnland (2009)</b>, \"Dornbusch was right\".</p>"
+    },
+    {
+      "id": "t4-g2-6",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "Should central banks target exchange rates? Discuss with reference to the trade-off between inflation control and exchange rate stability.",
+      "a": "<ul>\n<li><b>For a target:</b> price discipline and predictability for trade and investment. A credible peg anchors inflation expectations and import prices.</li>\n<li><b>Cost:</b> loss of monetary independence. To defend the rate the bank must adjust interest rates or intervene, so it cannot freely respond to domestic shocks (<b>the trilemma</b>), and reserves can run out.</li>\n<li><b>Floating:</b> freedom to target inflation and output, but depreciation raises import prices and volatility makes trade planning harder.</li>\n</ul>\n<p><b>It depends on</b> the main shocks, the central bank's credibility, and how open the economy is.</p>"
+    },
+    {
+      "id": "t4-g2-7",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "Why has exchange rate pass-through fallen in many countries? What does this imply for the usefulness of PPP as a long-run anchor?",
+      "a": "<p><b>Mechanism from the deck: pricing to market.</b> Firms with market power absorb currency moves in their margins and keep local prices stable.</p>\n<p>Other commonly given reasons (not detailed in the deck): lower, more credible inflation; invoicing in a few dominant currencies.</p>\n<p><b>Implication:</b> if exchange rate changes pass less into prices, price levels and exchange rates drift further apart, so PPP deviations become larger and more persistent. PPP is a weaker anchor: still a long-run reference, but convergence is slower.</p>"
+    },
+    {
+      "id": "t4-g2-8",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "What would the Balassa-Samuelson effect predict for China and India over the next twenty years? What could cause the prediction to fail?",
+      "a": "<p><b>The effect:</b> high productivity growth in tradables raises wages economy-wide. Nontradables (services) are labour-intensive and cannot import productivity, so their prices rise. The price level rises with income per capita.</p>\n<p><b>Prediction:</b> China's and India's price levels and <b>real exchange rates rise</b> toward richer-country levels, either through nominal appreciation or through domestic inflation above foreign inflation.</p>\n<p><b>Could fail if:</b></p>\n<ul>\n<li>tradables productivity growth stalls,</li>\n<li>productivity gains are not passed to wages,</li>\n<li>wage growth is held down or the exchange rate is managed,</li>\n<li>measurement and basket differences distort the comparison.</li>\n</ul>"
+    },
+    {
+      "id": "t4-g2-9",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2",
+      "type": "open",
+      "q": "In the monetary approach, a rise in the domestic interest rate depreciates the currency. In the asset market approach, it appreciates the currency. Reconcile these two results.",
+      "a": "<p>Ask <b>why the rate rose</b> (Fisher effect).</p>\n<ul>\n<li><b>Monetary tightening with sticky prices</b> (real rate rises): investors move into domestic assets → currency <b>appreciates</b> in the short run. (Asset market approach.)</li>\n<li><b>Higher expected inflation:</b> nominal rate rises one-for-one (R − R* = expected inflation differential), real rate unchanged, price level will be higher → by relative PPP the currency <b>depreciates</b>. (Monetary approach.)</li>\n</ul>\n<p>The two results answer different cases and different horizons.</p>"
     },
     {
       "id": "t4-g1-10",
@@ -1225,6 +1331,533 @@
       ],
       "correct": 0,
       "explain": "Return (percentage increase in value, ideally in real terms), risk (variability it adds to wealth) and liquidity (ease of selling it or swapping it for goods: cash most liquid, a house illiquid)."
+    },
+    {
+      "id": "w3-g2-01",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "Why does the course use one framework for the short run and another for the long run?",
+      "options": [
+        "Because exchange rates are fixed in the short run",
+        "Because asset demand for a currency adjusts almost instantly while trade demand and goods prices adjust slowly",
+        "Because interest rates only matter in the long run",
+        "Because PPP holds exactly in the short run"
+      ],
+      "correct": 1,
+      "explain": "Portfolios rebalance in seconds; goods take time to move and prices are sticky. Short run: asset market, interest differential, UIP. Long run: flexible prices, inflation differential, PPP."
+    },
+    {
+      "id": "w3-g2-02",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "In the short-run asset market approach, which change makes the domestic currency depreciate?",
+      "options": [
+        "A rise in the domestic interest rate",
+        "A rise in the foreign interest rate",
+        "A fall in the expected future spot rate (domestic per foreign)",
+        "A fall in the foreign interest rate"
+      ],
+      "correct": 1,
+      "explain": "A higher foreign rate moves funds toward foreign assets, so e (domestic per foreign) rises. So does a higher expected future spot rate. What matters is the differential i − if, not either level."
+    },
+    {
+      "id": "w3-g2-03",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "US rate 9%, Swiss rate 5%, spot $1.200/SFr, expected future spot $1.212/SFr (90 days), so UIP holds. The US rate rises to 11% with everything else unchanged. The spot rate:",
+      "options": [
+        "Rises to about $1.206/SFr (dollar depreciates)",
+        "Falls to about $1.194/SFr (dollar appreciates)",
+        "Stays at $1.200/SFr",
+        "Jumps to $1.212/SFr"
+      ],
+      "correct": 1,
+      "explain": "Investors buy dollars until the franc's expected appreciation is about 6% annualised: (1.212 − 1.194)/1.194 ≈ 1.5% per quarter ≈ 6% a year, so 5% + 6% = 11%."
+    },
+    {
+      "id": "w3-g2-04",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "In the money market Ms/P = L(R, Y), with prices sticky, a rise in the money supply:",
+      "options": [
+        "Raises the interest rate and appreciates the currency",
+        "Lowers the interest rate and depreciates the currency",
+        "Raises the price level immediately, leaving the exchange rate unchanged",
+        "Has no effect because money demand adjusts"
+      ],
+      "correct": 1,
+      "explain": "Ms up → excess money supply → R falls → domestic assets less attractive → depreciation. A money supply cut does the opposite."
+    },
+    {
+      "id": "w3-g2-05",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "Aggregate real money demand L(R, Y):",
+      "options": [
+        "Rises with the interest rate and falls with real income",
+        "Falls with the interest rate and rises with real income",
+        "Depends only on the price level",
+        "Rises with both the interest rate and real income"
+      ],
+      "correct": 1,
+      "explain": "A higher R raises the opportunity cost of holding money; higher real income means more transactions to finance."
+    },
+    {
+      "id": "w3-g2-06",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "A sweater costs $45 in New York and £30 in London. If the exchange rate is $1.45 per pound, what happens under the Law of One Price?",
+      "options": [
+        "Nothing: prices are already equal",
+        "Importers buy sweaters in London (where they cost $43.50) and sell them in New York until prices equalise",
+        "Importers buy in New York and sell in London",
+        "The pound must depreciate further"
+      ],
+      "correct": 1,
+      "explain": "The LOOP rate is $45 / £30 = $1.50/£. At $1.45 the London sweater costs $43.50, so arbitrage buys in London. At $1.55 ($46.50) it would flow the other way."
+    },
+    {
+      "id": "w3-g2-07",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "For which goods does the Law of One Price hold well?",
+      "options": [
+        "Haircuts and housing",
+        "Heavily traded commodities such as gold, metals, crude oil and farm commodities",
+        "Branded manufactured goods sold by firms with market power",
+        "All goods, once converted into a common currency"
+      ],
+      "correct": 1,
+      "explain": "Arbitrage in these goods is fast and cheap. It fails for most other products because of transport costs, trade barriers and pricing to market."
+    },
+    {
+      "id": "w3-g2-08",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "A reference basket costs $200 in the US and €160 in Europe. Absolute PPP predicts an exchange rate of:",
+      "options": [
+        "$0.80 per euro",
+        "$1.25 per euro",
+        "$1.60 per euro",
+        "$3.75 per euro"
+      ],
+      "correct": 1,
+      "explain": "e = P / Pf = 200 / 160 = $1.25/€. If the US price level tripled to $600, PPP would predict $3.75/€."
+    },
+    {
+      "id": "w3-g2-09",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "US inflation is 10% over a year and European inflation is 5%. Relative PPP predicts that the dollar:",
+      "options": [
+        "Appreciates 5% against the euro",
+        "Depreciates 5% against the euro",
+        "Depreciates 15% against the euro",
+        "Stays unchanged against the euro"
+      ],
+      "correct": 1,
+      "explain": "%Δe = π − πf = 10% − 5% = 5% depreciation of the dollar, leaving relative purchasing power unchanged. Low-inflation currencies tend to appreciate."
+    },
+    {
+      "id": "w3-g2-10",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "Why is relative PPP often more useful than absolute PPP?",
+      "options": [
+        "It holds exactly in the short run",
+        "It does not require identical reference baskets in the two countries, only comparable rates of change",
+        "It ignores inflation",
+        "It applies only to nontradables"
+      ],
+      "correct": 1,
+      "explain": "Absolute PPP needs the same basket to cost the same everywhere; relative PPP only needs price changes to be comparable."
+    },
+    {
+      "id": "w3-g2-11",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "The half-life of a PPP deviation is about three to four years. If the exchange rate is 10% away from PPP today, then in three to four years it will be about:",
+      "options": [
+        "0% away",
+        "5% away",
+        "10% away",
+        "20% away"
+      ],
+      "correct": 1,
+      "explain": "Half-life = time for the deviation to halve. PPP is a long-run anchor, not a short-run predictor."
+    },
+    {
+      "id": "w3-g2-12",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "Which of these is NOT one of the four reasons the course gives for PPP failing?",
+      "options": [
+        "Trade barriers and transport costs",
+        "Nontradables such as haircuts and housing",
+        "Central bank independence",
+        "Different consumption baskets across countries"
+      ],
+      "correct": 2,
+      "explain": "The four reasons: trade barriers and transport costs, nontradables (about three-quarters of output in advanced economies), imperfect competition and pricing to market, and different consumption baskets."
+    },
+    {
+      "id": "w3-g2-13",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "The Balassa-Samuelson effect explains why:",
+      "options": [
+        "Poor countries have higher price levels than rich ones",
+        "Price levels, expressed in one currency, rise with real income per capita",
+        "PPP holds exactly for nontradables",
+        "Exchange rates overshoot"
+      ],
+      "correct": 1,
+      "explain": "High tradables productivity in rich countries raises wages economy-wide; labour-intensive nontradables can't import productivity, so their prices rise. So market exchange rates understate poor countries' living standards, which is why the ICP computes PPP-based comparisons."
+    },
+    {
+      "id": "w3-g2-14",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "In the monetary approach e = (Ms/Ms_f) · (k_f/k) · (Y_f/Y), ignoring k, a 10% cut in the British money supply should eventually:",
+      "options": [
+        "Depreciate the pound by 10%",
+        "Appreciate the pound by 10%",
+        "Leave the pound unchanged",
+        "Appreciate the pound by more than 10% permanently"
+      ],
+      "correct": 1,
+      "explain": "All elasticities are 1: relative money supplies pass one-for-one into the exchange rate in the long run."
+    },
+    {
+      "id": "w3-g2-15",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "In the monetary approach, a rise in home real GDP appreciates the home currency, but only if:",
+      "options": [
+        "It comes from the demand side, e.g. higher government spending",
+        "It comes from the supply side, e.g. higher productivity",
+        "Money supplies grow at different rates",
+        "Prices are sticky"
+      ],
+      "correct": 1,
+      "explain": "A demand-driven rise may raise inflation or import demand, which weakens the currency, so the effect is ambiguous. The quantity-theory result is long-run and assumes supply-driven income growth."
+    },
+    {
+      "id": "w3-g2-16",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "According to the Fisher effect, if expected home inflation rises by 2 points:",
+      "options": [
+        "The home nominal interest rate rises 2 points, the real rate is unchanged and the currency depreciates",
+        "The real interest rate rises 2 points and the currency appreciates",
+        "The nominal interest rate falls 2 points",
+        "Nothing happens to interest rates"
+      ],
+      "correct": 0,
+      "explain": "R − Rf = expected inflation differential. Higher expected inflation means a higher future price level, so by PPP a weaker currency. This resolves the paradox: why the rate rose decides the direction."
+    },
+    {
+      "id": "w3-g2-17",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "The money supply's growth rate rises permanently. What happens on impact, according to the monetary approach with the Fisher effect?",
+      "options": [
+        "The interest rate falls and the currency appreciates",
+        "The interest rate jumps up and stays higher, and the currency depreciates immediately, then keeps depreciating faster",
+        "Nothing happens until prices start rising",
+        "The currency appreciates because interest rates are higher"
+      ],
+      "correct": 1,
+      "explain": "Investors revise expected future depreciation at once, so E jumps and then follows a steeper path; the nominal interest rate settles permanently higher by Δπ."
+    },
+    {
+      "id": "w3-g2-18",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "The central bank unexpectedly and permanently raises the money supply by 10%. With sticky prices, the exchange rate (domestic per foreign):",
+      "options": [
+        "Depreciates by exactly 10% at once and stays there",
+        "Depreciates by more than 10% at first, then appreciates back to a 10% depreciation",
+        "Depreciates by less than 10% at first, then by more",
+        "Does not move until prices adjust"
+      ],
+      "correct": 1,
+      "explain": "Dornbusch overshooting. Frankel (1979): a surprise 10% money increase gave an immediate ~12.3% jump, then a gradual return to 10%."
+    },
+    {
+      "id": "w3-g2-19",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "Which two channels together cause exchange-rate overshooting?",
+      "options": [
+        "The trade channel and the fiscal channel",
+        "The interest rate channel (money up, rate down) and the expectations channel (higher expected future rate)",
+        "The inflation channel and the productivity channel",
+        "The reserve channel and the sterilisation channel"
+      ],
+      "correct": 1,
+      "explain": "Both push toward depreciation at once, so the initial move exceeds the long-run level. As prices rise, the real money supply falls, the interest rate recovers and the currency appreciates back."
+    },
+    {
+      "id": "w3-g2-20",
+      "topics": [
+        "w3"
+      ],
+      "src": "G2 slides",
+      "type": "mcq",
+      "q": "Ruth (2020) finds that a surprise 0.25% cut in US short-term rates leads to:",
+      "options": [
+        "No change in the dollar",
+        "An immediate dollar depreciation of about 1%, followed by a gradual recovery",
+        "A gradual dollar appreciation",
+        "An immediate 25% dollar depreciation"
+      ],
+      "correct": 1,
+      "explain": "Consistent with overshooting, as are Bjørnland (2009) and the earlier Frankel (1979) estimate."
+    },
+    {
+      "id": "w3-disc-01",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Fama (1984) regressed spot-rate changes on the forward premium. Under UIP the slope β should be 1. What did he find?",
+      "options": [
+        "β close to 1 for all currencies",
+        "β mostly negative: high-interest currencies tended to appreciate further",
+        "β exactly 0",
+        "β above 2"
+      ],
+      "correct": 1,
+      "explain": "The forward premium puzzle: e.g. Germany −2.60, Belgium −1.42, France −1.38. The forward premium didn't just fail to predict the move, it pointed the wrong way."
+    },
+    {
+      "id": "w3-disc-02",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Chinn & Meredith (2004) re-ran Fama's regression for G-7 currencies using 5–10 year government bond yields. They found:",
+      "options": [
+        "The same negative coefficients",
+        "Much more support for UIP at long horizons (panel coefficients around 0.6–0.7)",
+        "That UIP fails more strongly at long horizons",
+        "That order flow explains everything"
+      ],
+      "correct": 1,
+      "explain": "The rejection of UIP is horizon-specific: short-maturity coefficients averaged about −0.8, long-horizon ones 0.62–0.68."
+    },
+    {
+      "id": "w3-disc-03",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Andersen, Bollerslev, Diebold & Vega (2003) used 5-minute exchange-rate data around 41 macro announcements. They found that a Fed tightening:",
+      "options": [
+        "Has no effect on the dollar",
+        "Is followed by a quick jump appreciation of the dollar and little movement after",
+        "Depreciates the dollar slowly over months",
+        "Only affects the yen"
+      ],
+      "correct": 1,
+      "explain": "Right sign, right timing: high-frequency confirmation of the asset market approach at the instant news arrives."
+    },
+    {
+      "id": "w3-disc-04",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "What is Rogoff's (1996) \"PPP puzzle\"?",
+      "options": [
+        "PPP never holds in any sample",
+        "Deviations die out with a half-life of 3–5 years: too slow for nominal price stickiness, yet real rates are too volatile to be explained by slow real shocks",
+        "PPP holds within a few days",
+        "PPP only fails for commodities"
+      ],
+      "correct": 1,
+      "explain": "Later papers respond with longer data (Lothian & Taylor), non-linear adjustment (Taylor, Peel & Sarno), aggregation bias (Imbs et al.: 11 months) or doubts about the estimates themselves (Murray & Papell)."
+    },
+    {
+      "id": "w3-disc-05",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Imbs, Mumtaz, Ravn & Rey (2005), \"PPP strikes back\", argue that once heterogeneity across goods is taken into account, the half-life of PPP deviations is about:",
+      "options": [
+        "11 months",
+        "3–5 years",
+        "Over 10 years",
+        "Infinite"
+      ],
+      "correct": 0,
+      "explain": "Aggregating goods with very different adjustment speeds biases the estimated half-life upward."
+    },
+    {
+      "id": "w3-disc-06",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Taylor, Peel & Sarno (2001) explain slow PPP reversion with non-linear adjustment. The idea is:",
+      "options": [
+        "Large deviations persist while small ones close quickly",
+        "Small deviations persist because arbitrage isn't worth its transaction costs, while large ones snap back quickly",
+        "Adjustment speed is constant",
+        "PPP only holds under fixed exchange rates"
+      ],
+      "correct": 1,
+      "explain": "Linear unit-root tests have low power under such non-linear adjustment, which is why many studies can't reject a random walk."
+    },
+    {
+      "id": "w3-disc-07",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Engel & Rogers (1996) compared prices of matched goods in US and Canadian cities. Crossing the US–Canada border added as much price volatility as:",
+      "options": [
+        "About 25 miles of distance",
+        "About 250 miles",
+        "2,500 or more miles",
+        "No extra volatility"
+      ],
+      "correct": 2,
+      "explain": "The \"border effect\": trade costs are not zero, so the Law of One Price fails for individual goods, undermining PPP at its micro-foundation."
+    },
+    {
+      "id": "w3-disc-08",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Cavallo, Neiman & Rigobon (2014) found that the Law of One Price:",
+      "options": [
+        "Holds under pegged exchange rates but not in currency unions",
+        "Holds quite well within currency unions, but not outside them, even for pegged currencies",
+        "Never holds for retail goods",
+        "Holds everywhere once converted at market rates"
+      ],
+      "correct": 1,
+      "explain": "Deviations come from separate currencies and pricing zones, not from exchange-rate volatility itself."
+    },
+    {
+      "id": "w3-disc-09",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Mark (1995) found that monetary fundamentals predict exchange-rate changes best at horizons of about:",
+      "options": [
+        "One day",
+        "One quarter",
+        "3–4 years",
+        "Never"
+      ],
+      "correct": 2,
+      "explain": "Little power quarter to quarter, but real power at 3–4 years. Kilian (1999) argues this may be a statistical artefact of overlapping observations and persistent series."
+    },
+    {
+      "id": "w3-disc-10",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Engel & West (2005) reconcile the Meese–Rogoff result with fundamentals mattering. Their argument is that:",
+      "options": [
+        "Fundamentals are irrelevant for exchange rates",
+        "In forward-looking models with persistent fundamentals, the exchange rate should look like a random walk even when fundamentals determine it",
+        "Random walks can always be beaten with enough data",
+        "Only order flow matters"
+      ],
+      "correct": 1,
+      "explain": "Hard to forecast does not mean fundamentals don't matter. They also find exchange rates help forecast later fundamentals."
+    },
+    {
+      "id": "w3-disc-11",
+      "topics": [
+        "w3"
+      ],
+      "src": "Wk3 discussion",
+      "type": "mcq",
+      "q": "Evans & Lyons (2002) found that, for the DM/$ rate, order flow explains about 64% of daily changes. How much does the interest differential explain?",
+      "options": [
+        "About 64% as well",
+        "About 30%",
+        "Less than 1%",
+        "About 45%"
+      ],
+      "correct": 2,
+      "explain": "Order flow, not the interest gap, dominates daily moves. A $1bn net dollar purchase raises the DM price of the dollar by about 0.5%."
     },
     {
       "id": "w6-g5-01",
