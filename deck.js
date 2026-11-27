@@ -3828,6 +3828,66 @@ window.DECK = {
    "type": "open",
    "q": "What are the main lessons of Lyons (1997) for understanding FX trading, and how does the model differ from rational-expectations models?",
    "a": "<p><b>Institutional lessons:</b> (1) customer bases create private information at the dealer level; (2) brokered interdealer trades give the only market-wide signal of order flow; (3) since ~80% of volume is interdealer, FX models must model interdealer trading.</p><p><b>Lessons on price formation:</b> (1) trading and price adjustment happen even without news (\"hours of frenzied spot trading with no apparent change in fundamentals\"); (2) risk aversion and strategic market-making create an information externality; (3) hot-potato trading is consistent with rational optimising dealers.</p><p><b>Key difference:</b> in rational-expectations models <b>price precedes orders</b> (everyone conditions on the market-clearing price, so no leftover imbalances). In Lyons, <b>orders precede price</b>: private information reaches price only through order flow (\"strict precedence of orders\").</p>"
+  },
+  {
+   "id": "w8-ly01-01",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 2001 ch. 2",
+   "type": "open",
+   "q": "Why do traditional macro asset models leave no role for order flow, and which assumptions must be relaxed to give it one (Lyons 2001, §2.1)?",
+   "a": "<p>In asset-approach models ΔP<sub>t</sub> = f(i, m, z) + ε<sub>t</sub>, macro news is announced publicly and goes straight into price, so order flow plays no role. Private information about interest rates, money or output seems implausible (\"an enlightening conversation with the Fed chairman? Doubtful\").</p><p>But the models rest on <b>two assumptions</b>:</p><ol><li><b>All information relevant for exchange rates is publicly known.</b></li><li><b>The mapping from that information to prices is also publicly known.</b></li></ol><p><b>Relax either and order flow carries information.</b></p><ul><li><b>Relaxing (2):</b> two bank traders see the same announcement, but I don't know how you interpret it, so I watch your trade, which both moves price and teaches me something. This is uncontroversial, since there is no consensus macro model (Isard 1995: economists know very little about how equilibrium rates relate to fundamentals).</li><li><b>Relaxing (1):</b> many relevant facts aren't public, e.g. uncertainty about other investors' demand curves, endowments and preferences (Rubinstein 2000).</li></ul><p>So even if exchange rates depend only on public information, order flow can still matter.</p>"
+  },
+  {
+   "id": "w8-ly01-02",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 2001 ch. 2",
+   "type": "open",
+   "q": "Lyons (2001, §2.2) gives four empirical methodologies showing order flow is informative. Give the specific evidence for each.",
+   "a": "<ol><li><b>Persistent price effects:</b> VARs (Hasbrouck 1991) show order-flow innovations have <b>long-run</b> effects on FX prices (Evans 2001; Payne 1999). Transitory effects are \"pricing errors\"; permanent ones reflect information. Daily aggregated order flow also stays strongly related to daily price changes (Evans & Lyons 1999; Rime 2000).</li><li><b>Adverse selection in spreads:</b> dealers widen spreads to protect against better-informed counterparties they can't identify. Lyons (1995): his dealer widened the spread by about <b>one pip per $5m</b> of incoming order size. Yao (1998) finds the same; Naranjo & Nimalendran (2000) link it to unexpected central-bank intervention.</li><li><b>Volatility and trading halts:</b> French & Roll (1986) found lower NYSE volatility in weeks with Wednesday closures (order backlogs, no change in public news). In FX, Ito, Lyons & Melvin (1998) found that when Tokyo lifted its lunch-time trading ban (Dec 1994), $/yen volatility over lunch <b>doubled</b>.</li><li><b>Dealer surveys:</b> about <b>50%</b> of dealers surveyed (Cheung & Yuk-Pang) say large players have an advantage from \"better information\" and a \"large customer base\"; Goodhart (1988) and Heere (1999) report the same.</li></ol><p>That four different methods agree shows the evidence is robust.</p>"
+  },
+  {
+   "id": "w8-ly01-03",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 2001 ch. 2",
+   "type": "open",
+   "q": "Define private information as Lyons (2001) does, distinguish its two types in the two-period model (P₀, P₁, V), and explain why Lyons emphasises the second type for FX.",
+   "a": "<p><b>Definition:</b> information is private if it (1) is not known by all people and (2) produces a better price forecast than public information alone. That is broad: a dealer's privileged view of order flow counts.</p><ul><li><b>Payoff information</b> (about the terminal value V): e.g. the dealer who receives a central bank's intervention order (Peiers 1997); FX orders from real trade revealing the trade balance before official statistics.</li><li><b>Non-payoff information</b> (about interim prices P₀, P₁ via the risk premium: risk preferences, trading constraints, asset supply). E.g. dealers know their own and others' inventories better than the public (low transparency), which helps forecast <b>transitory</b> risk premia; if aggregate positions are big, it also helps forecast <b>persistent</b> risk premia.</li></ul><p><b>Why stress type 2:</b> it is especially relevant in FX; sceptics who deny private information in FX only think of type 1 (private knowledge of future interest differentials); and earlier models and empirical work neglected it.</p><p>Lyons calls both types \"fundamentals\". None of his examples needs bubbles, \"greater fools\" or irrationality.</p>"
+  },
+  {
+   "id": "w8-ly01-04",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 2001 ch. 2",
+   "type": "open",
+   "q": "Using P₀ = E[V]/(1 + d), explain Lyons's three types of information that order flow can convey. What are the \"payoffs\" in FX, and what are \"backed-by-money expectational votes\"?",
+   "a": "<ol><li><b>Payoff information</b> (numerator E[V]). In FX the payoffs are <b>future short-term interest differentials</b> (foreign minus domestic), like dividends on a stock. Examples: intervention orders revealing future rates; more importantly, each trader's own expectation E[V | Ω<sub>i</sub>] shows up in their orders, so order flow aggregates people's dispersed expectations. Orders are <b>\"backed-by-money expectational votes\"</b> that the market counts when setting price.</li><li><b>Discount-rate information: inventory effects</b> (denominator d, transitory). Risk-averse dealers need compensation for absorbing temporary supply–demand mismatches; once the position is spread to the market (within a day in FX) the effect fades: \"microstructure effects fizzle quickly\".</li><li><b>Discount-rate information: portfolio-balance effects</b> (persistent). Even after positions are spread through the whole market, the risk is undiversifiable, so a lasting risk premium (price change) is needed.</li></ol><p>Order flow is the <b>proximate determinant of price in all standard microstructure models</b>, so its causal role doesn't depend on the exact market structure.</p>"
+  },
+  {
+   "id": "w8-ly01-05",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 2001 ch. 2",
+   "type": "open",
+   "q": "Explain the portfolio-balance effect with Lyons's IBM example, and use short- and long-run supply curves to show how the three information types differ.",
+   "a": "<p><b>IBM example:</b> IBM sells $3bn of equipment in Britain, is paid in pounds, and sells them spot for dollars, permanently and unrelated to future fundamentals V. Someone must hold those pounds indefinitely. If demand for pounds is not perfectly elastic (<b>imperfect substitutability</b>), the $/£ price must fall to induce others to hold them: S = D₁(E[V], P) + D₂(IBM). It works like sterilised intervention, except that part of the public, not the central bank, forces the position on the rest.</p><p><b>Supply curves</b> (price impact of an order):</p><ul><li><b>Inventory effects only:</b> the short-run curve S<sub>SR</sub> slopes up (dealer needs a discount to absorb the order); the long-run curve S<sub>LR</sub> is <b>flat</b>, so the impact is fully temporary.</li><li><b>Plus portfolio balance:</b> S<sub>LR</sub> slopes <b>up</b>, so part of the impact is permanent, and S<sub>SR</sub> is steeper still.</li><li><b>Plus payoff information:</b> the long-run curve is steeper again, adding more permanent impact.</li></ul><p>Because transitory and persistent effects behave differently, they can be told apart empirically. And since FX order flows are enormous, <b>even nearly flat supply curves can produce large price impact</b>.</p>"
+  },
+  {
+   "id": "w8-ly01-06",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 2001 ch. 2",
+   "type": "open",
+   "q": "Exam-style: \"There is no private information in the foreign exchange market, so order flow cannot matter for exchange rates.\" Discuss, using Lyons (2001) and the empirical evidence.",
+   "a": "<p><b>Disagree.</b> Structure your answer in four steps:</p><ol><li><b>Why the claim seems plausible:</b> macro fundamentals (interest rates, money, output) are announced publicly, and in asset-approach models news goes straight into price.</li><li><b>Why it fails:</b> the models also assume everyone knows how information maps to prices, which is false (no consensus model; Isard 1995), and not all relevant information is public. Private information includes <b>non-payoff information</b>: dealers' knowledge of customer flows and inventories, risk premia, hedging demands, and differing interpretations of announcements. In the IBM example a large liquidity trade moves the rate through portfolio balance.</li><li><b>Evidence:</b> persistent price effects of order flow; adverse-selection widening of spreads (1 pip per $5m, Lyons 1995); Tokyo lunch-hour volatility doubling once trading was allowed (Ito, Lyons & Melvin 1998); dealer surveys; Evans & Lyons (2002): order flow explains ~64% of daily DM/$ changes vs &lt;1% for macro variables; financial institutions' orders have a larger price impact than corporations'.</li><li><b>Interpretation:</b> order flow aggregates dispersed information (Hayek 1945), as \"backed-by-money expectational votes\". It complements fundamentals rather than replacing them; inventory effects are temporary, while payoff and portfolio-balance effects persist.</li></ol>"
   }
  ]
 };
