@@ -23,33 +23,28 @@
   "topics": [
     {
       "id": "w1",
-      "number": "W1",
-      "short": "W1",
-      "name": "External accounts & current account · MCQ"
+      "short": "MC W1",
+      "name": "MC_W1_Lecture1_BalanceOfPayments"
     },
     {
       "id": "w2",
-      "number": "W2",
-      "short": "W2",
-      "name": "International financial markets & FOREX · MCQ"
-    },
-    {
-      "id": "w4",
-      "number": "W4",
-      "short": "W4",
-      "name": "Forward exchange & international investment · Open"
+      "short": "MC W2",
+      "name": "MC_W2_Group1_FX_Market"
     },
     {
       "id": "w6",
-      "number": "W6",
-      "short": "W6",
-      "name": "Market structures & informed trading · MCQ"
+      "short": "MC W6",
+      "name": "MC_W6_Group5_MarketStructures_InformedTrading"
+    },
+    {
+      "id": "w4",
+      "short": "OQ W4",
+      "name": "OQ_W4_Group3_ForwardExchange"
     },
     {
       "id": "w8",
-      "number": "W8",
-      "short": "W8",
-      "name": "FX microstructure & order flow · Open"
+      "short": "OQ W8",
+      "name": "OQ_W8_Group8_FX_Microstructure"
     }
   ],
   "cards": [
@@ -1604,7 +1599,7 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "Compare the goods-market, asset-market and microstructure approaches to exchange rates. Which assumptions does microstructure relax?",
       "a": "<ul><li><b>Goods market</b> (pre-1970s): currency demand comes from trade in goods and services.</li><li><b>Asset market</b> (from the 1970s): from purchases and sales of assets; focus on expected returns and public macro fundamentals.</li><li><b>Microstructure</b> (from the 1990s): also asset trades, but focuses on how trading reveals information and sets the price.</li></ul><p><b>Three assumptions relaxed</b> (Lyons 2001):</p><ol><li><b>Information:</b> not all relevant information is public.</li><li><b>Players:</b> participants differ in motives, beliefs and horizons.</li><li><b>Institutions:</b> how trading is organised and observed affects prices.</li></ol><p>Complementary, not competing: the hybrid model ΔP = f(i, m, z) + g(X, I, Z) + ε combines fundamentals with order flow X and dealer inventories I.</p>"
@@ -1614,7 +1609,7 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "What is the Meese–Rogoff puzzle, and how does the microstructure approach respond to it?",
       "a": "<p><b>Meese & Rogoff (1983):</b> structural macro models (money, interest rates, output) failed to beat a random walk at 1–12 month horizons, even using realised future values of their variables. Meese (1990): the share of monthly or quarterly changes current models explain is \"essentially zero\".</p><p><b>Microstructure response:</b> open the black box between fundamentals and the price. Non-dealers learn about fundamentals, which shapes their trades, so order flow carries the information; dealers infer it from the flow and revise quotes. Order flow is the <b>missing link</b>: the proximate cause, with information as the underlying cause.</p><p><b>Evidence:</b> daily DM/$ changes regressed on interdealer order flow give R² above 60% (May–Aug 1996).</p>"
@@ -1624,7 +1619,7 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "Distinguish trading volume from signed order flow. A dealer quoting EUR/USD sees A buy €10m, B buy €10m and C sell €5m: compute both and explain why identical orders can carry different information.",
       "a": "<ul><li><b>Volume</b> (unsigned, directionally blind): 10 + 10 + 5 = <b>€25m</b>.</li><li><b>Signed order flow</b> (buyer- minus seller-initiated): +10 + 10 − 5 = <b>+€15m</b>.</li></ul><p>A buys because it expects the euro to appreciate (information about value); B buys to pay a supplier (a liquidity need); C reduces euro exposure. A's and B's orders look identical but differ in information content, so the dealer must infer it from an imperfect signal.</p>"
@@ -1634,7 +1629,7 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "Why is FX trading volume so large? Explain hot-potato trading.",
       "a": "<p>FX turnover is huge (about $9.6 trillion a day, BIS 2025). After a customer trade, dealers pass the unwanted position from dealer to dealer to manage inventory: a €50m customer sale passes through banks A to D as €50m, €40m, €30m, €20m, recording <b>€140m</b> of volume from one €50m trade (Lyons 2001; Burnham 1991).</p><p><b>Key point:</b> high volume does not mean an equal amount of new information entered the market. Much of it is inventory redistribution, which is why signed order flow, not volume, is the informative measure.</p>"
@@ -1644,7 +1639,7 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "Define private information in the FX market and give the two types, with examples.",
       "a": "<p><b>Private information</b> is (1) not known by all participants at the same time and (2) a superior forecast: it gives lower conditional variance than public information alone.</p><ul><li><b>Payoff information (about V₁):</b> e.g. a central bank intervening quietly through a commercial dealer; multinationals' commercial flows revealing trade-balance data weeks before official statistics.</li><li><b>Non-payoff interim information (about P₁):</b> divergent interpretations of the same public news, aggregated through order flow; dealers' superior knowledge of their own and others' inventories. Changes in aggregate inventory require a risk premium, so the price must adjust even if expected payoffs are unchanged.</li></ul><p><b>Price = E[V₁] / (1 + d):</b> order flow moves the price either through the numerator (payoff news) or the denominator (discount rate: inventory effects, which are temporary, and portfolio balance, which is persistent).</p>"
@@ -1654,7 +1649,7 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "What four types of empirical evidence show that order flow is informative?",
       "a": "<ol><li><b>Price effects and persistence:</b> a strong positive relationship between order flow and exchange-rate changes that persists over time.</li><li><b>Spreads:</b> dealers widen bid-ask spreads against certain order flow, protecting themselves from informed traders.</li><li><b>Volatility and trading halts:</b> comparing volatility when trading is halted and when it's open isolates the information revealed by trading itself.</li><li><b>Dealer surveys:</b> dealers say they extract information from the flow they see and update their beliefs about the currency's value.</li></ol><p>Private information is broadcast gradually: customer → dealer → interdealer market → the whole market.</p>"
@@ -1664,10 +1659,401 @@
       "topics": [
         "w8"
       ],
-      "src": "G7 slides",
+      "src": "G8 slides",
       "type": "open",
       "q": "What did Evans & Lyons (2005) find about customer order flow, and what are the limits of the order-flow approach?",
       "a": "<ul><li><b>Explanatory power:</b> customer order flow models reach R² of 50–60%+ across major pairs, against under 5% for traditional macro models at daily/weekly horizons.</li><li><b>Price impact:</b> a $1bn net customer buy imbalance gives an immediate, permanent appreciation of about 0.5% (no mean reversion in impulse responses).</li><li><b>Leading indicator:</b> today's customer order flow anticipates macro surprises (GDP growth, inflation, money supply) 1–4 quarters ahead, so it carries fundamental payoff signals, not just dealer noise.</li></ul><p><b>Limits:</b> signed order flow is proprietary data held by major desks; it rules short and medium horizons, but in the long run (3–5+ years) rates re-anchor to PPP; and modern high-frequency trading adds automated market-making noise that has to be filtered out.</p>"
+    },
+    {
+      "id": "w1-l1-17",
+      "topics": [
+        "w1"
+      ],
+      "src": "Lecture 1",
+      "type": "mcq",
+      "q": "The BoP identity is written BP ≡ Current + Capital + Financial + EO = 0. What is EO?",
+      "options": [
+        "Exports of oil",
+        "Errors and omissions (the statistical discrepancy)",
+        "Official reserves",
+        "Exchange-rate obligations"
+      ],
+      "correct": 1,
+      "explain": "Double-entry bookkeeping makes the BoP sum to zero; errors and omissions absorb measurement gaps (the US 2021 statistical discrepancy was $137bn)."
+    },
+    {
+      "id": "w1-l1-18",
+      "topics": [
+        "w1"
+      ],
+      "src": "Lecture 1",
+      "type": "mcq",
+      "q": "Why is the current account only approximately equal to net exports X − M?",
+      "options": [
+        "Because it also includes net primary income and net current transfers",
+        "Because it excludes services",
+        "Because it includes financial flows",
+        "Because exports are measured in foreign currency"
+      ],
+      "correct": 0,
+      "explain": "CA = net exports + net primary income + net current transfers, so CA ≈ X − M = Y − E only when income and transfers are small."
+    },
+    {
+      "id": "w1-l1-19",
+      "topics": [
+        "w1"
+      ],
+      "src": "Lecture 1",
+      "type": "mcq",
+      "q": "In 2021 the US overall (official settlements) balance was about −$152bn. How was it financed, according to the course table?",
+      "options": [
+        "By a fall in US official reserve assets of $152bn",
+        "Mainly by an increase in foreign official holdings of US assets (about +$153bn)",
+        "By the statistical discrepancy",
+        "It was not financed: the BoP did not balance"
+      ],
+      "correct": 1,
+      "explain": "B + OR = 0. A deficit is matched by a fall in the country's own reserves or by foreign officials accumulating its assets. For the US it was the latter, since foreign central banks hold dollar reserves."
+    },
+    {
+      "id": "w1-l1-20",
+      "topics": [
+        "w1"
+      ],
+      "src": "Lecture 1",
+      "type": "mcq",
+      "q": "From the US international investment position table (1897–2021), when did the US go from net creditor to net debtor?",
+      "options": [
+        "Between 1914 and 1930",
+        "Between 1946 and 1960",
+        "Between 1980 and 1994",
+        "Only after 2010"
+      ],
+      "correct": 2,
+      "explain": "Net position: +$296.9bn in 1980, −$110.3bn in 1994, −$18,101bn in 2021. Persistent current-account deficits (borrowing flows) turned the stock negative."
+    },
+    {
+      "id": "w2-g1-21",
+      "topics": [
+        "w2"
+      ],
+      "src": "G1 slides",
+      "type": "mcq",
+      "q": "A dealer quotes EUR/USD 1.5474/84. What does this mean?",
+      "options": [
+        "The dealer sells euros at 1.5474 and buys at 1.5484",
+        "The dealer buys euros at 1.5474 (bid) and sells at 1.5484 (offer); the spread is 10 pips",
+        "The spread is 84 pips",
+        "The exchange rate is exactly 1.5479"
+      ],
+      "correct": 1,
+      "explain": "Bid = the price the dealer pays for the base currency; offer = the price it sells at. The quote can move by 10 pips (e.g. from 1.5464/74) while the spread stays at 10 pips in normal conditions."
+    },
+    {
+      "id": "w2-g1-22",
+      "topics": [
+        "w2"
+      ],
+      "src": "G1 slides",
+      "type": "mcq",
+      "q": "Why do retail customers get a worse exchange rate than banks trading with each other?",
+      "options": [
+        "Retail customers pay a different spot rate set by law",
+        "Interbank rates apply to trades of at least about $1 million; the gap on smaller trades is the bank's compensation",
+        "Banks are not allowed to profit from FX",
+        "Retail trades settle later"
+      ],
+      "correct": 1,
+      "explain": "In the ExxonMobil example the bank converts deposits at the quoted rate; smaller retail trades get less favourable rates."
+    },
+    {
+      "id": "w2-g1-23",
+      "topics": [
+        "w2"
+      ],
+      "src": "G1 slides",
+      "type": "mcq",
+      "q": "Which group does the course list as safe-haven currencies?",
+      "options": [
+        "AUD, NZD, CAD",
+        "USD, CHF, JPY",
+        "SEK, NOK",
+        "HKD, SAR, AED"
+      ],
+      "correct": 1,
+      "explain": "AUD, NZD and CAD are commodity currencies; HKD, SAR and AED are managed or pegged."
+    },
+    {
+      "id": "w2-g1-24",
+      "topics": [
+        "w2"
+      ],
+      "src": "G1 slides",
+      "type": "mcq",
+      "q": "Quotes: $1.20/€, €0.90/£ and $1.10/£. Starting with $1,000, which round trip makes a riskless profit, and about how much?",
+      "options": [
+        "$ → £ → € → $, about $18.50",
+        "$ → € → £ → $, about $18.50",
+        "None: the quotes are consistent",
+        "$ → € → £ → $, about $100"
+      ],
+      "correct": 1,
+      "explain": "The implied $/£ cross rate is 1.20 × 0.90 = $1.08, but the market pays $1.10, so the pound is dear: $1,000 → €833.33 → £925.93 → $1,018.52. Triangular arbitrage pushes the quotes back into line."
+    },
+    {
+      "id": "w2-g1-25",
+      "topics": [
+        "w2"
+      ],
+      "src": "G1 slides",
+      "type": "mcq",
+      "q": "Why does the course call the exchange rate an asset price?",
+      "options": [
+        "Because only financial institutions trade currencies",
+        "Because it is the price of one country's money in terms of another, and the principles governing other asset prices (expected returns) also govern exchange rates",
+        "Because it is fixed by central banks",
+        "Because it equals the stock market index"
+      ],
+      "correct": 1,
+      "explain": "Currency deposits are assets: savers compare their expected returns (interest + expected currency gain), risk and liquidity."
+    },
+    {
+      "id": "w6-g5-20",
+      "topics": [
+        "w6"
+      ],
+      "src": "G5 slides",
+      "type": "mcq",
+      "q": "In Harris's Table 5-1, who provides liquidity in an order-driven market?",
+      "options": [
+        "Dealers",
+        "Public traders, matched by the trading rules and order book",
+        "Brokers",
+        "The central bank"
+      ],
+      "correct": 1,
+      "explain": "Quote-driven: dealers. Order-driven: public traders via rules and the order book. Brokered: public traders, with a broker arranging the trade. Hybrid: a mix."
+    },
+    {
+      "id": "w6-g5-21",
+      "topics": [
+        "w6"
+      ],
+      "src": "G5 slides",
+      "type": "mcq",
+      "q": "Roughly what share of total revenue do many major exchanges earn from selling market data?",
+      "options": [
+        "About 1%",
+        "About 20%",
+        "About 50%",
+        "About 80%"
+      ],
+      "correct": 1,
+      "explain": "Exchanges profit from reselling the information trades generate, with real-time access paid and delayed (15–20 min) data free. That is price discrimination by time-sensitivity."
+    },
+    {
+      "id": "w6-g5-22",
+      "topics": [
+        "w6"
+      ],
+      "src": "G5 slides",
+      "type": "mcq",
+      "q": "Besides standing limit orders, an order book can hold stop orders and market-if-touched orders. What is special about them?",
+      "options": [
+        "They execute immediately at any price",
+        "They stay inactive until a certain price is reached",
+        "They are visible only to dealers",
+        "They can only be placed at the open"
+      ],
+      "correct": 1,
+      "explain": "Knowing what others intend to do is valuable enough that some traders profit by trading ahead of order flow, one form of informed trading."
+    },
+    {
+      "id": "w6-g5-23",
+      "topics": [
+        "w6"
+      ],
+      "src": "G5 slides",
+      "type": "mcq",
+      "q": "Soybean oil and soybean meal look like different products. Why might an arbitrageur trade them against each other?",
+      "options": [
+        "They are traded on the same exchange",
+        "Their values depend on common fundamentals (weather, pests), so a price inconsistency between them can be exploited",
+        "They always have the same price",
+        "Arbitrageurs only trade identical instruments"
+      ],
+      "correct": 1,
+      "explain": "Instruments are \"similar\" when their values share fundamentals. Arbitrageurs enforce the law of one price across them."
+    },
+    {
+      "id": "w4-g3-01",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "What is exchange-rate risk? Distinguish hedging from speculating, and explain long and short positions.",
+      "a": "<p><b>Exchange-rate risk:</b> the value of your income, wealth or net worth changes when exchange rates change <i>unpredictably</i>. The key is uncertainty about the future rate. Under floating rates, spot rates change minute to minute; under fixed rates they move within a band and can jump on a devaluation or revaluation.</p><p><b>Examples:</b> an American tourist needing yen loses if the yen appreciates. A US investor in Mexican stocks loses dollar value if the peso depreciates more than expected.</p><ul><li><b>Hedging:</b> reduce or eliminate an existing exposure by offsetting a net asset or liability position in the foreign currency.</li><li><b>Speculating:</b> take or keep an exposed position, betting rates move in your favour.</li><li><b>Long</b> = net asset position in a currency; <b>short</b> = net liability position.</li></ul><p>The same person can hedge in one situation and speculate in another.</p>"
+    },
+    {
+      "id": "w4-g3-02",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Explain how a forward contract works and how a firm uses it to hedge. Use the textbook example and the three other hedging situations.",
+      "a": "<p><b>Forward contract:</b> an agreement today to exchange currencies on a future date at a rate set today. Banks tailor amount and date; 30, 90 and 180 days are common. Forward rate ≠ future spot rate.</p><p><b>Example:</b> a US firm owes £100,000 in 90 days (a net liability in pounds). It buys £100,000 forward at $1.2380/£, creating a pound asset that offsets the liability: a <b>perfect hedge</b>. It pays $123,800 whatever the future spot rate.</p><ul><li>US firm <b>receives</b> £1m in 60 days → <b>sell</b> pounds forward.</li><li>British firm <b>owes</b> $200k in 30 days → <b>buy</b> dollars forward.</li><li>British individual inherits $2m in 180 days → <b>sell</b> dollars forward.</li></ul><p>Rule: take the forward position opposite to the exposure you already have.</p>"
+    },
+    {
+      "id": "w4-g3-03",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "How can a forward contract be used to speculate? Work through the textbook example in both outcomes, and explain how speculation affects the forward rate.",
+      "a": "<p><b>Setup:</b> spot ≈ $1.24/£, 90-day forward $1.2380/£, speculator expects $1.10/£ → <b>sell £10m forward</b>.</p><ul><li><b>Forecast right</b> (spot $1.10): buy £10m spot for $11.00m, deliver at $12.38m → <b>profit $1.38m</b>.</li><li><b>Forecast wrong</b> (spot $1.50): buy £10m for $15.00m, deliver at $12.38m → <b>loss $2.62m</b>. The contract must be honoured anyway.</li></ul><p><b>Effect on the forward rate:</b> if many expect the pound to depreciate, they sell pounds forward, raising forward supply and pushing the forward value of the pound down. Hypothesis: speculation drives the forward rate toward the <b>average expected future spot rate</b>.</p>"
+    },
+    {
+      "id": "w4-g3-04",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Use the \"lake diagram\" to compare investing at home with a covered investment abroad. Define the covered interest differential and its approximation.",
+      "a": "<p>A US investor has $1 today and wants dollars in 90 days.</p><ul><li><b>Road A (home):</b> 1 + i<sub>US</sub>.</li><li><b>Road B (Britain, covered):</b> buy £ spot (×1/e), invest (×(1 + i<sub>UK</sub>)), sell the proceeds forward (×f) → (1 + i<sub>UK</sub>) · f/e.</li></ul><p><b>Covered differential:</b> CD = (1 + i<sub>UK</sub>) · f/e − (1 + i<sub>US</sub>). CD > 0 → go via Britain; CD &lt; 0 → stay home.</p><p><b>Approximation:</b> forward premium F = (f − e)/e, so CD ≈ F + (i<sub>UK</sub> − i<sub>US</sub>).</p><p><b>Chapter numbers:</b> e = f = $2.00/£, i<sub>UK</sub> = 4%, i<sub>US</sub> = 3% (90 days) → CD ≈ 0 + 1% = +1%: Britain wins, with no exchange-rate risk because the forward locks in the conversion.</p>"
+    },
+    {
+      "id": "w4-g3-05",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "UK 4%, US 3% (90 days), spot = forward = $2.00/£. Show a covered interest arbitrage \"lap\" with $20 million and compute the profit.",
+      "a": "<ol><li>Sell $20m spot → <b>£10m</b>.</li><li>Invest in UK T-bills at 4% → £10.4m in 90 days.</li><li>Sell £10.4m forward at $2.00 → <b>$20.8m</b> in 90 days (vs $20.6m at home).</li><li>Borrow against it at 3%: $20.8m ÷ 1.03 = $20,194,175 today → <b>profit ≈ $194,175 (≈1%)</b>.</li></ol><p>Riskless, since spot, interest and forward rates are all locked in on day one, as long as nobody defaults. Costs: fees and part of a credit line. \"The ultimate in hedging.\"</p>"
+    },
+    {
+      "id": "w4-g3-06",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Same rates (UK 4%, US 3%, spot $2.00/£), but forward sterling is at a 2% discount ($1.96/£). What is the covered differential, which way should the arbitrageur go, and what is the profit on £10 million?",
+      "a": "<p><b>CD ≈ F + (i<sub>UK</sub> − i<sub>US</sub>) = −2% + 1% = −1%</b> → Britain is now worse, so lap the other way.</p><ol><li>Borrow £10m in the UK at 4% (repay £10.4m).</li><li>Sell £10m spot at $2.00 → $20m.</li><li>Invest $20m in the US at 3% → $20.6m.</li><li>Buy £10.4m forward at $1.96 → costs $20.384m.</li></ol><p><b>Profit = $20.6m − $20.384m = $216,000 (≈1%)</b> in 90 days. Whichever way the gap points, there is a riskless lap.</p>"
+    },
+    {
+      "id": "w4-g3-07",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Why can a covered interest differential not last? State covered interest parity and what it implies for spot, forward and interest rates.",
+      "a": "<p><b>Everyone runs the same lap</b> (CD > 0 case):</p><ul><li>buying £ spot → <b>spot rate rises</b>;</li><li>selling £ forward → <b>forward rate falls</b>;</li><li>money leaves dollar assets → <b>US rates rise</b>;</li><li>money floods into UK bills → <b>UK rates fall</b>.</li></ul><p>Every move shrinks the gap to zero (Keynes, himself an arbitrageur, argued these profits eliminate themselves).</p><p><b>CIP (CD = 0):</b> F = i<sub>US</sub> − i<sub>UK</sub>, or F + i<sub>UK</sub> = i<sub>US</sub>. What you gain on interest you give back on the currency. Example: parity forward ≈ $1.98/£, a 1% discount, so the covered UK return ≈ 4% − 1% = 3% = the US rate.</p><p><b>Four linked rates:</b> move one of e, f, i<sub>US</sub>, i<sub>UK</sub> and another must move. Spot and forward rise and fall together; a currency at a forward discount signals that its interest rate is higher.</p>"
+    },
+    {
+      "id": "w4-g3-08",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "What is an uncovered international investment? Define the expected uncovered differential (EUD), state UIP, and explain why anyone would invest uncovered.",
+      "a": "<p><b>Uncovered:</b> no forward contract, so the proceeds are converted at the <i>future spot rate</i>, which is unknown today. The return is expected, not guaranteed.</p><p><b>EUD = (1 + i<sub>UK</sub>) · e<sup>ex</sup>/e − (1 + i<sub>US</sub>) ≈ expected appreciation of the £ + (i<sub>UK</sub> − i<sub>US</sub>)</b>. Same as CD, with the expected future spot rate in place of the forward rate. Example: e = e<sup>ex</sup> = $2.00, 4% vs 3% → EUD ≈ +1%, but uncertain.</p><p><b>UIP (EUD = 0)</b>, also called the international Fisher effect:</p><ul><li><i>Currency view:</i> a currency is expected to appreciate by about as much as its interest rate is lower.</li><li><i>Return view:</i> expected uncovered return abroad = return at home.</li></ul><p>Example: with e<sup>ex</sup> = $2.00, UIP needs spot ≈ $2.02, so the £ is expected to depreciate ~1%, offsetting Britain's 1-point advantage.</p><p><b>Why invest uncovered:</b> a higher expected return may compensate for the risk, and what matters is the contribution to <i>portfolio</i> risk; diversification can reduce overall risk.</p>"
+    },
+    {
+      "id": "w4-g3-09",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Does covered interest parity hold? Discuss the evidence before and after 2007.",
+      "a": "<ul><li><b>Earlier deviations</b> were tied to actual or threatened capital controls (e.g. the Mitterrand election in France, 1981).</li><li><b>Normally</b> arbitrage opportunities were small and lasted usually less than a minute; before August 2007 deviations were very small.</li><li><b>After Lehman (Sept 2008)</b> deviations widened sharply: counterparty risk rose, investors fled to ultra-safe positions, and banks were less willing to arbitrage. The pandemic brought renewed deviations.</li><li><b>Regulation:</b> tighter bank capital and liquidity rules after the crisis; banks shrink balance sheets around year-end for regulatory reporting, so arbitrage falls and deviations show a <b>seasonal pattern</b>.</li></ul><p><b>Conclusion:</b> CIP still works reasonably well, but less tightly than before 2007. (Literature from the discussion deck: Du, Tepper & Verdelhan 2018; Du & Schreger 2022.)</p>"
+    },
+    {
+      "id": "w4-g3-10",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Why is uncovered interest parity hard to test, what does the evidence show, and why might it not hold?",
+      "a": "<p><b>Hard to test:</b> true expectations of future spot rates are not observable.</p><ul><li><b>Surveys</b> of market participants (Pugel fig. 18.4) often show large expected uncovered differentials, so UIP holds less closely than CIP.</li><li><b>Actual-return studies:</b> uncovered differentials are not completely random and, in some periods, not zero on average.</li></ul><p><b>Why UIP fails:</b> (1) <b>exchange-rate risk</b>: investors want a risk premium; (2) <b>expectation errors</b>: forecasts are systematically biased, often by more than any plausible risk premium.</p><p><b>Why expectations may be biased:</b></p><ol><li><b>Market inefficiency</b>: consistent systematic errors (the most troubling).</li><li><b>Slow learning</b> about how rates behave.</li><li><b>Peso problem</b>: a correctly expected sudden large shift that hasn't happened yet makes forecasts look biased.</li></ol><p><b>Conclusion:</b> UIP is a useful rough approximation that applies imperfectly.</p>"
+    },
+    {
+      "id": "w4-g3-11",
+      "topics": [
+        "w4"
+      ],
+      "src": "G3 slides",
+      "type": "open",
+      "q": "Is the forward rate an unbiased predictor of the future spot rate? Explain how this question links to CIP and UIP.",
+      "a": "<p>With substantial speculation, the forward rate should equal the market's <b>average expected future spot rate</b>.</p><ul><li><b>CIP</b> links the interest differential to the current <b>forward</b> rate.</li><li><b>UIP</b> links it to the <b>expected future spot</b> rate.</li></ul><p>The only difference is replacing f with e<sup>ex</sup>. So where CIP holds, testing whether the forward rate predicts the future spot rate <b>is the same test as UIP</b>.</p><p><b>Evidence:</b> Fama (1984) found slopes well below 1, often negative (the forward premium puzzle); Zigraiova et al. (2021) find developed-country slopes of 0.23–0.45 after bias correction, emerging markets ≈ 1. So the forward rate is a biased predictor for major currencies, consistent with UIP holding only roughly.</p>"
+    },
+    {
+      "id": "w8-g8-01",
+      "topics": [
+        "w8"
+      ],
+      "src": "G8 slides",
+      "type": "open",
+      "q": "Describe the two stages of information processing in the FX market (Lyons 2001).",
+      "a": "<ol><li><b>Non-dealers</b> (funds, firms, investors) learn about fundamentals from direct sources and form expectations, so they trade. Their trades are the order flow.</li><li><b>Dealers</b> can't see those sources, but they observe the order flow, infer the underlying information, and <b>revise their quotes</b>, which sets the price.</li></ol><p>Key insight: trading reveals information that isn't directly observable. Order flow is the transmission channel between dispersed information and the exchange rate.</p>"
+    },
+    {
+      "id": "w8-g8-02",
+      "topics": [
+        "w8"
+      ],
+      "src": "G8 slides",
+      "type": "open",
+      "q": "What are the four key insights of FX microstructure, and which big puzzles does it try to address?",
+      "a": "<p><b>Four insights</b> (Lyons 2001, §1.3):</p><ol><li><b>Order flow matters</b>: prices are set by dealers reading real orders, not a Walrasian auctioneer.</li><li><b>Effects can be long-lived</b> when order flow carries information.</li><li><b>Relevant to macroeconomists</b>: micro tools explained the 1987 crash and the Asian crises.</li><li><b>An information perspective</b>: rates depend on how dispersed information is aggregated into price.</li></ol><p><b>Puzzles:</b> <i>determination</i> (macro explains little under ~2 years), <i>excess volatility</i> (rates move more than fundamentals), <i>forward bias</i> (predictable but unexplained excess returns), plus the huge trading volume (~$9.6tn/day, BIS 2025).</p>"
+    },
+    {
+      "id": "w8-g8-03",
+      "topics": [
+        "w8"
+      ],
+      "src": "G8 slides",
+      "type": "open",
+      "q": "Order flow moves prices through inventory effects and through information or portfolio-balance effects. Explain the difference and why it matters for persistence.",
+      "a": "<ul><li><b>Inventory effect (temporary):</b> a large client sell order skews a dealer's inventory; to manage risk the dealer lowers its midquote to attract buyers; once its book is balanced the price usually reverts. Typical of <b>uninformed (liquidity) trades</b>.</li><li><b>Information / portfolio-balance effect (persistent):</b> a large strategic trade (e.g. a global macro fund) signals a change in fundamentals or in the risk premium the market requires; the dealer shifts the rate permanently. Typical of <b>informed trades</b>.</li></ul><p>So whether order-flow effects last depends on the mechanism, not on volume. In price terms: payoff news changes E[V₁] (numerator); inventory and portfolio balance change the discount rate (denominator).</p>"
+    },
+    {
+      "id": "w8-g8-04",
+      "topics": [
+        "w8"
+      ],
+      "src": "G8 slides",
+      "type": "open",
+      "q": "Write out the macro, micro and hybrid models of exchange-rate determination and explain what each assumes.",
+      "a": "<ul><li><b>Macro (asset approach):</b> ΔP<sub>t</sub> = f(i, m, z) + ε<sub>t</sub>. Public fundamentals (interest rates i, money m, other macro z) drive the price; order flow plays no role.</li><li><b>Micro:</b> ΔP<sub>t</sub> = g(X, I, Z) + ε<sub>t</sub>. The trading process drives the price: signed order flow X, dealer inventories I, other micro variables Z.</li><li><b>Hybrid:</b> ΔP<sub>t</sub> = f(i, m, z) + g(X, I, Z) + ε<sub>t</sub>. Fundamentals and trading work together.</li></ul><p>Key idea: microstructure does not replace fundamentals; it explains how information about them reaches prices.</p>"
+    },
+    {
+      "id": "w4-exam-01",
+      "topics": [
+        "w4"
+      ],
+      "src": "Exam prep",
+      "type": "open",
+      "q": "Exam-style: \"Covered interest parity is an arbitrage condition, uncovered interest parity is not.\" Discuss, with reference to the empirical evidence.",
+      "a": "<p><b>Agree.</b> Structure your answer in four steps:</p><ol><li><b>CIP:</b> F ≈ i<sub>home</sub> − i<sub>foreign</sub>. Any gap can be exploited with no exchange-rate risk (spot, invest, sell forward; all locked in today), so arbitrage (spot↑, forward↓, home rate↑, foreign rate↓) closes it.</li><li><b>UIP:</b> uses the <i>expected</i> future spot rate. The investor bears exchange-rate risk, so it is a risk-return choice, not arbitrage; deviations can persist as a risk premium.</li><li><b>Evidence:</b> CIP held within seconds and fractions of a point for major currencies before 2007, broke down after Lehman (counterparty risk, regulation, year-end effects; Du, Tepper & Verdelhan 2018). UIP holds only roughly: survey expectations show large expected differentials, and Fama (1984) found the forward premium puzzle (high-rate currencies appreciate).</li><li><b>Why UIP fails:</b> risk premia, expectation errors (inefficiency, slow learning, peso problem), funding limits on carry traders (Aug 2024 yen unwind). Recent work makes it conditional: long horizons, regimes, capital controls (Chinn & Meredith; Engel et al. 2022; Aziz 2024).</li></ol><p><b>Conclude:</b> CIP is close to a law (with frictions since 2007); UIP is a benchmark, not a forecast.</p>"
+    },
+    {
+      "id": "w8-exam-01",
+      "topics": [
+        "w8"
+      ],
+      "src": "Exam prep",
+      "type": "open",
+      "q": "Exam-style: \"Order flow, not macroeconomic fundamentals, determines exchange rates.\" Discuss.",
+      "a": "<p><b>Partly agree, at short horizons only.</b> Structure your answer in four steps:</p><ol><li><b>The problem:</b> macro models can't beat a random walk at 1–12 months (Meese & Rogoff 1983) and explain under 5% of daily or weekly moves.</li><li><b>Microstructure evidence:</b> order flow explains ~64% of daily DM/$ changes (Evans & Lyons 2002), and customer flow reaches 50–60%+ (Evans & Lyons 2005). A $1bn net purchase moves the rate ~0.5% permanently. It is informative: dealers widen spreads, and trading halts change volatility.</li><li><b>But it is the messenger:</b> order flow aggregates dispersed information about fundamentals (two-stage process) and forecasts macro surprises 1–4 quarters ahead. Fundamentals are the underlying cause, order flow the proximate cause (hybrid model).</li><li><b>Limits:</b> causality runs both ways (stop-loss cascades, Osler 2005); effects can be temporary (inventory) or persistent (information, portfolio balance); the data are proprietary; in the long run rates re-anchor to PPP.</li></ol><p><b>Conclude:</b> order flow explains <i>how</i> fundamentals reach prices; it complements rather than replaces them.</p>"
     }
   ]
 }

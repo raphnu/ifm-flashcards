@@ -96,7 +96,7 @@ h2.section { font-size: 13px; font-weight: 600; text-transform: uppercase; lette
   padding: 12px 14px; border-top: 1px solid var(--line); position: relative;
 }
 .topic:first-child { border-top: 0; }
-.topic .name { font-size: 15px; font-weight: 500; line-height: 1.3; }
+.topic .name { font-size: 15px; font-weight: 500; line-height: 1.3; overflow-wrap: anywhere; min-width: 0; }
 .topic .name em { font-style: normal; color: var(--muted); font-weight: 400; margin-right: 6px; font-variant-numeric: tabular-nums; }
 .topic .due { font-size: 13px; color: var(--muted); align-self: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .topic .due.has { color: var(--accent); font-weight: 600; }
