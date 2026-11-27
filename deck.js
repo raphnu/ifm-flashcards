@@ -2054,6 +2054,1780 @@ window.DECK = {
    "type": "open",
    "q": "Exam-style: \"Order flow, not macroeconomic fundamentals, determines exchange rates.\" Discuss.",
    "a": "<p><b>Partly agree, at short horizons only.</b> Structure your answer in four steps:</p><ol><li><b>The problem:</b> macro models can't beat a random walk at 1–12 months (Meese & Rogoff 1983) and explain under 5% of daily or weekly moves.</li><li><b>Microstructure evidence:</b> order flow explains ~64% of daily DM/$ changes (Evans & Lyons 2002), and customer flow reaches 50–60%+ (Evans & Lyons 2005). A $1bn net purchase moves the rate ~0.5% permanently. It is informative: dealers widen spreads, and trading halts change volatility.</li><li><b>But it is the messenger:</b> order flow aggregates dispersed information about fundamentals (two-stage process) and forecasts macro surprises 1–4 quarters ahead. Fundamentals are the underlying cause, order flow the proximate cause (hybrid model).</li><li><b>Limits:</b> causality runs both ways (stop-loss cascades, Osler 2005); effects can be temporary (inventory) or persistent (information, portfolio balance); the data are proprietary; in the long run rates re-anchor to PPP.</li></ol><p><b>Conclude:</b> order flow explains <i>how</i> fundamentals reach prices; it complements rather than replaces them.</p>"
+  },
+  {
+   "id": "w1-pu16-01",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "A country's national saving is private saving of $806bn minus a government budget deficit of $128bn, and domestic investment is $777bn. Its current account balance is:",
+   "options": [
+    "+$29bn",
+    "−$99bn",
+    "+$157bn",
+    "−$128bn"
+   ],
+   "correct": 1,
+   "explain": "National saving S = 806 − 128 = 678. CA = S − I_d = 678 − 777 = −$99bn. (Pugel end-of-chapter problem 1.)"
+  },
+  {
+   "id": "w1-pu16-02",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Exports of goods $330, imports of goods $198, service exports $196, service imports $204, net income +$3, net transfers −$8. What are the goods and services balance and the current account balance?",
+   "options": [
+    "+$124 and +$119",
+    "+$132 and +$127",
+    "+$124 and +$129",
+    "−$124 and −$119"
+   ],
+   "correct": 0,
+   "explain": "G&S = 330 − 198 + 196 − 204 = 124; CA = 124 + 3 − 8 = 119. (Pugel problem 8a.)"
+  },
+  {
+   "id": "w1-pu16-03",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Same country: CA = +$119; residents increase holdings of foreign assets by $202 and foreigners increase holdings of its assets by $102 (both excluding reserves); statistical discrepancy +$4. What happens to its official reserves?",
+   "options": [
+    "Reserves fall by $23 (official settlements deficit)",
+    "Reserves rise by $23 (official settlements surplus of $23)",
+    "Reserves rise by $100",
+    "No change: the BoP always balances"
+   ],
+   "correct": 1,
+   "explain": "FA = −202 + 102 = −100. B = CA + FA + discrepancy = 119 − 100 + 4 = +23, so official reserves change by −23 in the accounts (a debit), meaning the country adds $23 to its reserve holdings."
+  },
+  {
+   "id": "w1-pu16-04",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Exports of goods and services $200, imports $160, income received $60, net transfers −$40. For which values of income paid to foreigners (P) is the country a net borrower?",
+   "options": [
+    "P < 60",
+    "P > 60",
+    "P > 40",
+    "Never: its goods and services balance is in surplus"
+   ],
+   "correct": 1,
+   "explain": "CA = 200 − 160 + 60 − P − 40 = 60 − P. Net borrower means CA < 0, so P > 60. The goods and services balance is +40 whatever P is. (Pugel problem 10.)"
+  },
+  {
+   "id": "w1-pu16-05",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Which transaction contributes to a US current account surplus?",
+   "options": [
+    "Boeing barters a $100m plane for $100m of Mexican hotel services",
+    "The US borrows $100m long-term from Saudi Arabia to buy $100m of Saudi oil",
+    "The US sells a $100m jet to Turkey, paid from Turkey's bank account",
+    "A British investor buys $100m of IBM bonds from a US owner"
+   ],
+   "correct": 2,
+   "explain": "The jet is a CA credit with a financial-account debit. Barter nets to zero in the CA; the oil is a CA debit; the bond sale stays entirely in the financial account. (Pugel problem 5.)"
+  },
+  {
+   "id": "w1-pu16-06",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "National expenditure E rises by $150bn and production Y by $100bn, other things equal. The current account balance:",
+   "options": [
+    "Rises by $50bn",
+    "Falls by $50bn",
+    "Rises by $250bn",
+    "Is unchanged"
+   ],
+   "correct": 1,
+   "explain": "CA ≈ Y − E: the change is 100 − 150 = −50. (Pugel problem 6c.)"
+  },
+  {
+   "id": "w1-pu16-07",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "A country gives a foreign transport authority $500m of equipment it produced, as disaster aid. Its current account balance:",
+   "options": [
+    "Rises by $500m",
+    "Falls by $500m",
+    "Is unchanged",
+    "Moves to the financial account"
+   ],
+   "correct": 2,
+   "explain": "The export is a credit and the gift is recorded as an equal unilateral-transfer debit, both inside the current account (like Pugel's US wheat aid to Mali)."
+  },
+  {
+   "id": "w1-pu16-08",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "A country with a current account surplus wants to reduce it. Would getting its people to save more and spend less help?",
+   "options": [
+    "Yes, saving reduces the surplus",
+    "No: higher saving raises S − I_d (and Y − E), so the surplus grows",
+    "Only if the exchange rate is fixed",
+    "It has no effect on the current account"
+   ],
+   "correct": 1,
+   "explain": "CA = S − I_d ≈ Y − E. More saving and less spending widen the surplus. (Pugel problem 7.)"
+  },
+  {
+   "id": "w1-pu16-09",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Which of these can finance a country's current account deficit?",
+   "options": [
+    "Residents receiving dividends on their foreign shares",
+    "Foreign residents buying newly issued equity in the country's start-ups",
+    "Residents buying foreign government bonds",
+    "An increase in imports"
+   ],
+   "correct": 1,
+   "explain": "Financing means a financial inflow (credit outside the CA). Selling assets to foreigners or residents selling foreign assets finances the deficit; dividends are a current-account item. (Pugel problem 9.)"
+  },
+  {
+   "id": "w1-pu16-10",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "A country's residents own $30bn of foreign bonds; its central bank holds $20bn of gold and $15bn of foreign-currency reserves; foreign firms own $40bn of direct investment there; foreigners own $25bn of its companies' bonds. Its international investment position is:",
+   "options": [
+    "+$65bn: a creditor",
+    "−$65bn: a debtor",
+    "Zero: neither creditor nor debtor",
+    "+$20bn: a creditor"
+   ],
+   "correct": 2,
+   "explain": "Assets 30 + 20 + 15 = 65; liabilities 40 + 25 = 65; net = 0. A CA surplus next year would make it a net creditor. (Pugel problem 12.)"
+  },
+  {
+   "id": "w1-pu16-11",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Which assets count as official international reserves?",
+   "options": [
+    "All government-owned assets abroad",
+    "Gold, foreign-exchange assets, the IMF reserve position and SDRs held by monetary authorities",
+    "Only gold",
+    "Any foreign asset held by residents"
+   ],
+   "correct": 1,
+   "explain": "\"Official\" means held by monetary-type officials, not all of government. Today most reserves are foreign-exchange assets (for the US: euro and yen; for others often dollars). SDRs are a reserve asset created by the IMF."
+  },
+  {
+   "id": "w1-pu16-12",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "In Pugel's terminology, a foreign resident increasing her holdings of US bonds is, for the US:",
+   "options": [
+    "A capital export (debit)",
+    "A capital import (credit)",
+    "A current-account credit",
+    "An official reserve transaction"
+   ],
+   "correct": 1,
+   "explain": "Following the funds: money flows into the US now, so it's a credit, often called a capital import. Following the asset, the US is exporting a financial asset. US residents buying foreign assets are capital exports (debits)."
+  },
+  {
+   "id": "w1-pu16-13",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "The US 2021 statistical discrepancy was a credit of $137bn. What does that tell you?",
+   "options": [
+    "Debits were less fully measured than credits",
+    "Credit items were less fully measured than debits; the true unmeasured credits were probably even larger",
+    "The current account was overstated by $137bn",
+    "The US gained $137bn of reserves"
+   ],
+   "correct": 1,
+   "explain": "The discrepancy is the net of errors and omissions on both sides. Pugel suspects undermeasured private capital inflows; in developing countries capital flight is another source."
+  },
+  {
+   "id": "w1-pu16-14",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "A foreign investment in a bond or stock that does not give control of the enterprise is called:",
+   "options": [
+    "Foreign direct investment",
+    "International portfolio investment",
+    "An official reserve asset",
+    "A unilateral transfer"
+   ],
+   "correct": 1,
+   "explain": "Direct investment = lending to or ownership in a foreign enterprise largely owned and controlled by the investor (usually a multinational). Portfolio investment = securities held as part of a diversified portfolio."
+  },
+  {
+   "id": "w1-pu16-15",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "According to Pugel, when did the US switch from net creditor to net debtor again?",
+   "options": [
+    "Just before World War I",
+    "By early 1989, after the large 1980s current account deficits",
+    "In 2008",
+    "It has always been a net debtor"
+   ],
+   "correct": 1,
+   "explain": "A debtor before WWI, the US became the leading creditor after the war, peaked as a creditor at the end of 1980, and erased 60 years of creditor position in about 9 years."
+  },
+  {
+   "id": "w1-pu16-16",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Pugel's euro-crisis box: what did the international indicators of Greece, Portugal, Spain and Ireland show before the crisis?",
+   "options": [
+    "Current account surpluses and positive investment positions",
+    "Growing CA deficits (Greece ~15% of GDP in 2008) and net international investment positions of −90% to −115% of GDP by 2009",
+    "Balanced current accounts but large reserve losses",
+    "Only fiscal deficits, with healthy external accounts"
+   ],
+   "correct": 1,
+   "explain": "Euro entry lowered interest rates and encouraged foreign borrowing to finance spending above income (E > Y). The US net foreign debt in 2009 was only 18% of GDP for comparison."
+  },
+  {
+   "id": "w1-pu16-17",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "Why did Mexico's goods and services balance jump to a surplus of more than 9% of GDP in 1983?",
+   "options": [
+    "Exports boomed after a devaluation",
+    "It cut about two-thirds of its imports to pay interest and principal after the 1982 debt crisis",
+    "Oil prices tripled",
+    "It received large unilateral transfers"
+   ],
+   "correct": 1,
+   "explain": "Exports did not grow. Between 1983 and 1987 Mexico ran CA surpluses, reducing its net foreign liabilities."
+  },
+  {
+   "id": "w1-pu16-18",
+   "topics": [
+    "w1"
+   ],
+   "src": "Pugel ch. 16",
+   "type": "mcq",
+   "q": "\"A country whose assets are not held by others as reserves has an official settlements surplus, so its monetary authority must be decreasing its official reserves.\" Is this right?",
+   "options": [
+    "Yes",
+    "No: a surplus is matched by an increase in its official reserve holdings",
+    "Only under floating rates",
+    "Only if the current account is in deficit"
+   ],
+   "correct": 1,
+   "explain": "B + OR = 0. A surplus means a debit in the official reserves account, i.e. the authority accumulates reserve assets (typically by buying foreign currency in the FX market). (Pugel problem 4.)"
+  },
+  {
+   "id": "w1-kr13-01",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "What is the difference between GNP and GDP?",
+   "options": [
+    "GDP = GNP plus depreciation",
+    "GNP = GDP plus net receipts of factor income from the rest of the world",
+    "GNP measures output within the borders; GDP measures output of residents' factors",
+    "They are always identical"
+   ],
+   "correct": 1,
+   "explain": "GDP measures production within a country's borders. The profits of a Spanish factory with British owners count in Spain's GDP but in Britain's GNP. Krugman uses GNP because it tracks national income more closely."
+  },
+  {
+   "id": "w1-kr13-02",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "Which of these is counted in GNP?",
+   "options": [
+    "The sale of a used textbook",
+    "Paper and ink bought by a publisher to print a book",
+    "A $75 visit to the doctor",
+    "Buying a share of Microsoft stock"
+   ],
+   "correct": 2,
+   "explain": "Only final goods and services produced in the period count. Intermediate goods are already in the final price (double counting), a used book was counted when first sold, and buying a share is an asset purchase, not investment in the GNP sense."
+  },
+  {
+   "id": "w1-kr13-03",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "How do you get from GNP to national income?",
+   "options": [
+    "Add depreciation and subtract unilateral transfers",
+    "Subtract depreciation (giving NNP) and add net unilateral transfers",
+    "Subtract net factor income from abroad",
+    "Subtract government purchases"
+   ],
+   "correct": 1,
+   "explain": "Depreciation reduces capital owners' income; net unilateral transfers (e.g. foreign aid, pensions paid abroad) are income but not product. Krugman mostly treats GNP and national income as interchangeable."
+  },
+  {
+   "id": "w1-kr13-04",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "Agraria produces 100 bushels of wheat: consumption 75 (55 wheat + 40 gallons of milk at 0.5 bushel each), investment 25, government 10, exports 10, imports 20. Its current account is:",
+   "options": [
+    "+10",
+    "−10",
+    "0",
+    "−20"
+   ],
+   "correct": 1,
+   "explain": "CA = EX − IM = 10 − 20 = −10. Domestic spending C + I + G = 110 exceeds output of 100, which is possible only by borrowing 10 from abroad."
+  },
+  {
+   "id": "w1-kr13-05",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "In an open economy, national saving S = Y − C − G equals:",
+   "options": [
+    "Investment only, as in a closed economy",
+    "Investment plus the current account (S = I + CA)",
+    "The government budget deficit",
+    "Exports minus imports"
+   ],
+   "correct": 1,
+   "explain": "An open economy can save by building domestic capital or by acquiring foreign wealth. A closed economy can only save by investing (S = I)."
+  },
+  {
+   "id": "w1-kr13-06",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "New Zealand builds a hydroelectric plant with materials imported from, and financed by, the US. Other things equal:",
+   "options": [
+    "NZ saving must rise by the cost of the plant",
+    "NZ investment and its current account deficit both rise; NZ saving need not change",
+    "NZ's current account improves",
+    "Nothing is recorded because no goods are consumed"
+   ],
+   "correct": 1,
+   "explain": "From S = I + CA, investment can rise together with foreign borrowing. That is intertemporal trade: NZ imports present output and exports future output."
+  },
+  {
+   "id": "w1-kr13-07",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "Krugman's equation S_p = I + CA + (G − T) says that private saving can be used for:",
+   "options": [
+    "Only domestic investment",
+    "Domestic investment, acquiring foreign wealth (CA), and buying newly issued government debt (G − T)",
+    "Only financing the current account",
+    "Only government spending"
+   ],
+   "correct": 1,
+   "explain": "National saving = private saving (Y − T − C) + government saving (T − G). A larger budget deficit absorbs private saving, other things equal."
+  },
+  {
+   "id": "w1-kr13-08",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "In Krugman's presentation, the fundamental balance of payments identity is:",
+   "options": [
+    "Current account = financial account + capital account",
+    "Current account + capital account = financial account balance (net financial flows)",
+    "Current account − financial account = reserves",
+    "Capital account = current account"
+   ],
+   "correct": 1,
+   "explain": "Krugman records the financial account as net acquisition of foreign assets minus net incurrence of liabilities, so it is positive when residents accumulate net claims on foreigners. A CA deficit must be matched by negative net financial flows (net borrowing)."
+  },
+  {
+   "id": "w1-kr13-09",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "US 2019: current account −$480.22bn, capital account −$6.24bn, recorded net financial flows −$395.54bn. The statistical discrepancy is:",
+   "options": [
+    "−$90.92bn",
+    "+$90.92bn",
+    "+$486.46bn",
+    "0"
+   ],
+   "correct": 1,
+   "explain": "Required borrowing was 486.46 but measured borrowing only 395.54, so a balancing credit of 90.92 is added. Services and financial flows are the least reliably measured items."
+  },
+  {
+   "id": "w1-kr13-10",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "A US dealer imports a $20,000 Nissan; Nissan sells the dollar check to the Bank of Japan for yen. How does this show up?",
+   "options": [
+    "Only in Japan's accounts",
+    "A US current-account debit, matched by a US financial-account credit as foreign official reserves rise; it adds to the US official settlements deficit",
+    "A US capital-account debit",
+    "It improves the US official settlements balance"
+   ],
+   "correct": 1,
+   "explain": "Foreign central-bank purchases of dollar assets finance the US deficit. Had the Bank of Japan deposited the money through a London bank, the measured US BoP deficit would not rise, which shows the balance must be read with caution."
+  },
+  {
+   "id": "w1-kr13-11",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "Pecunia has a current account deficit of $1bn and a non-reserve financial account surplus of $0.5bn, and foreign central banks don't trade its assets. Its central bank's reserves:",
+   "options": [
+    "Rise by $0.5bn",
+    "Fall by $0.5bn",
+    "Fall by $1bn",
+    "Are unchanged"
+   ],
+   "correct": 1,
+   "explain": "The official settlements balance is −0.5bn, financed by selling $0.5bn of reserves. If foreign central banks had bought $0.6bn of Pecunian assets, Pecunia's own reserves would instead rise by $0.1bn. (Krugman problem 5.)"
+  },
+  {
+   "id": "w1-kr13-12",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "Why did the US net international investment position fall by $1,376bn in 2019 when net financial flows were only −$395.5bn?",
+   "options": [
+    "Statistical error",
+    "Valuation changes: price and exchange-rate changes on existing assets and liabilities, which the current account doesn't record",
+    "Because the capital account was large",
+    "Because official reserves fell"
+   ],
+   "correct": 1,
+   "explain": "The IIP was about −$11,050bn at end-2019, roughly half of GDP. With gross assets ~137% and liabilities ~188% of GDP, valuation effects are huge."
+  },
+  {
+   "id": "w1-kr13-13",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "About 70% of US foreign assets are in foreign currencies, all US liabilities are in dollars, and assets are ~137% of GDP. A 10% dollar depreciation changes US net foreign wealth by about:",
+   "options": [
+    "−9.6% of GDP",
+    "+9.6% of GDP (about $2tn)",
+    "+1.4% of GDP",
+    "0, since only flows matter"
+   ],
+   "correct": 1,
+   "explain": "10% × 0.7 × 1.37 ≈ 9.6% of GDP, over 4 times the 2019 current account deficit. Liabilities don't change in dollars, while foreign-currency assets gain value."
+  },
+  {
+   "id": "w1-kr13-14",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "Why did Ireland's real GDP jump about 26% in 2015?",
+   "options": [
+    "A boom in Irish factory output and employment",
+    "Multinationals relocating intellectual property to Irish subsidiaries to book profits at Ireland's 12.5% tax rate",
+    "A large devaluation",
+    "A surge in tourism"
+   ],
+   "correct": 1,
+   "explain": "It was largely an accounting artifact of profit shifting. The IP counts as foreign direct investment, and its profits flow into Irish GDP without much new Irish production, which shows GDP's limits as a welfare measure."
+  },
+  {
+   "id": "w1-kr13-15",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "The \"mystery of the missing deficit\": since 2004, the sum of all countries' measured current accounts has been:",
+   "options": [
+    "Exactly zero, as it must be",
+    "Persistently positive (missing debits)",
+    "Persistently negative (missing credits) ever since",
+    "Impossible to compute"
+   ],
+   "correct": 1,
+   "explain": "World current accounts should sum to zero. Before 2004 the sum was negative (unreported investment income was suspected); since then it has been positive, possibly due to poorly measured service imports. It was ~$290bn in 2019."
+  },
+  {
+   "id": "w1-kr13-16",
+   "topics": [
+    "w1"
+   ],
+   "src": "Krugman ch. 13",
+   "type": "mcq",
+   "q": "A country's net foreign debt is 50% of GDP and it pays 6% interest on it. The annual drain on GDP is:",
+   "options": [
+    "0.5%",
+    "3%",
+    "6%",
+    "56%"
+   ],
+   "correct": 1,
+   "explain": "0.5 × 6% = 3% of GDP; at 100% of GDP it would be 6%. (Krugman problem 9.)"
+  },
+  {
+   "id": "w2-pu17-01",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "For standard large trades, a \"spot\" exchange in most currencies is actually delivered:",
+   "options": [
+    "Instantly",
+    "Two working days after the deal (one day for USD/CAD and a few others)",
+    "In 30 days",
+    "At the end of the month"
+   ],
+   "correct": 1,
+   "explain": "The forward rate, by contrast, is agreed today for exchange 30, 90 or 180 days (or more) ahead."
+  },
+  {
+   "id": "w2-pu17-02",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "What form does most of the money traded in the foreign exchange market take?",
+   "options": [
+    "Banknotes and coins",
+    "Demand deposits in banks",
+    "Gold",
+    "Government bonds"
+   ],
+   "correct": 1,
+   "explain": "A British firm paying a US producer uses its sterling deposit; its bank uses its dollar deposit at a correspondent bank in New York to pay the US producer's bank."
+  },
+  {
+   "id": "w2-pu17-03",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "In 2019 global FX trading was about $6.2tn per day. Which instrument had the largest share?",
+   "options": [
+    "Spot (32%)",
+    "Outright forwards (16%)",
+    "FX swaps (52%)",
+    "Currency futures"
+   ],
+   "correct": 2,
+   "explain": "An FX swap packages a spot exchange with the reverse forward exchange, which is useful when each side needs the other currency only temporarily."
+  },
+  {
+   "id": "w2-pu17-04",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Where is most foreign exchange trading done (2019)?",
+   "options": [
+    "New York (43%)",
+    "London/UK (43%), then the US (17%)",
+    "Tokyo (25%)",
+    "Frankfurt (30%)"
+   ],
+   "correct": 1,
+   "explain": "Then Singapore and Hong Kong (8% each), Japan (5%), Switzerland (3%). London is the centre even though the pound is involved in only ~13% of trades."
+  },
+  {
+   "id": "w2-pu17-05",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Which is NOT a function of the interbank part of the FX market?",
+   "options": [
+    "Giving banks continuous information on market conditions",
+    "Letting a bank quickly offload a large position taken with a customer",
+    "Letting traders take short-term speculative positions",
+    "Setting official par values for currencies"
+   ],
+   "correct": 3,
+   "explain": "Interbank trading is about 38% of the market. Speculative interbank positions are usually closed by the end of the day. Par values are set by governments, not the market."
+  },
+  {
+   "id": "w2-pu17-06",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "A US insurance company sells dollar bonds to buy pound-denominated bonds. In the FX market this is:",
+   "options": [
+    "A supply of pounds",
+    "A demand for pounds and a supply of dollars (a US capital outflow)",
+    "An official intervention",
+    "A current-account transaction"
+   ],
+   "correct": 1,
+   "explain": "US capital outflows and US imports create demand for foreign currency; US exports and capital inflows create supply of foreign currency (demand for dollars)."
+  },
+  {
+   "id": "w2-pu17-07",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Which of these creates a SUPPLY of yen in the foreign exchange market?",
+   "options": [
+    "A Japanese firm sells US Treasuries to buy real estate in Japan",
+    "A US importer pays a Japanese glassware producer",
+    "A Japanese importer pays a US orange cooperative",
+    "A US pension fund buys shares on the Tokyo stock exchange"
+   ],
+   "correct": 2,
+   "explain": "The Japanese importer sells yen to get dollars. The other three all need yen, so they are demand for yen. (Pugel problem 7.)"
+  },
+  {
+   "id": "w2-pu17-08",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "The spot rate moves from 100 yen/$ to 111 yen/$. The dollar has:",
+   "options": [
+    "Depreciated",
+    "Appreciated",
+    "Been devalued",
+    "Stayed the same"
+   ],
+   "correct": 1,
+   "explain": "Each dollar buys more yen. Likewise $0.010/yen → $0.009/yen is a dollar appreciation, while $1.25/SFr → $1.30/SFr is a dollar depreciation. Always ask which currency is in the denominator. (Pugel problem 3.)"
+  },
+  {
+   "id": "w2-pu17-09",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Quotes: $0.01/yen, $0.20/krone and 25 yen/krone. Starting with $1, what does triangular arbitrage earn?",
+   "options": [
+    "Nothing: the rates are consistent",
+    "$0.25: buy krone with $, sell krone for yen, sell yen for $",
+    "$0.25: buy yen with $, buy krone with yen, sell krone for $",
+    "$0.05"
+   ],
+   "correct": 1,
+   "explain": "The consistent cross rate is 0.20/0.01 = 20 yen/krone, but the market pays 25, so krone are dear in yen: $1 → 5 krone → 125 yen → $1.25. The pressure pushes the cross rate toward 20. (Pugel problem 8.)"
+  },
+  {
+   "id": "w2-pu17-10",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Bank A trades at $1.50 per Swiss franc; Bank B trades at 0.50 francs per dollar. Is there an arbitrage profit?",
+   "options": [
+    "No, the quotes are the same",
+    "Yes: buy francs from A at $1.50 and sell them to B at $2.00, a $0.50 profit per franc",
+    "Yes: buy francs from B and sell to A",
+    "No, because they are different banks"
+   ],
+   "correct": 1,
+   "explain": "0.50 SFr/$ means $2.00/SFr at Bank B. Arbitrage between the two would quickly close the gap. (Pugel problem 11.)"
+  },
+  {
+   "id": "w2-pu17-11",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "The pound's par value is $2.00 with support at $1.98, but the market-clearing rate is $1.60. To defend the peg, British officials must:",
+   "options": [
+    "Sell £50bn",
+    "Buy £50bn, paying $99bn of reserves",
+    "Buy dollars with pounds",
+    "Do nothing: the market will return to $2.00"
+   ],
+   "correct": 1,
+   "explain": "They fill the gap between private supply and demand at $1.98 (£50bn × $1.98 = $99bn). An overvalued peg drains reserves and may not be sustainable. With an undervalued franc (Pugel's example), officials must instead sell francs and accumulate dollars."
+  },
+  {
+   "id": "w2-pu17-12",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Why does the demand curve for pounds slope downward?",
+   "options": [
+    "Because of central bank intervention",
+    "A cheaper pound makes British goods (e.g. a £50 sweater: $99 at $1.98, $80 at $1.60) cheaper for Americans, so they buy more and need more pounds",
+    "Because the supply of pounds is fixed",
+    "It slopes upward"
+   ],
+   "correct": 1,
+   "explain": "The curve shifts right when US demand moves toward UK goods or US willingness to invest in the UK rises, raising the pound's value under floating."
+  },
+  {
+   "id": "w2-pu17-13",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "A trader buys £10m at $1.2372 after a minute's shopping instead of accepting $1.2373. What has she gained for her bank?",
+   "options": [
+    "$10",
+    "$100",
+    "$1,000",
+    "$10,000"
+   ],
+   "correct": 2,
+   "explain": "10,000,000 × $0.0001 = $1,000 in one minute. Interbank quotes apply to $1m+ trades, so tiny margins matter."
+  },
+  {
+   "id": "w2-pu17-14",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "Which group of currencies does Pugel list as fixing their exchange rate to the euro?",
+   "options": [
+    "Hong Kong and Saudi Arabia",
+    "Denmark, Serbia and former French colonies in Africa",
+    "Japan and the UK",
+    "Canada and Australia"
+   ],
+   "correct": 1,
+   "explain": "Hong Kong and Saudi Arabia peg to the US dollar; the dollar, euro, yen, pound, Canadian and Australian dollars and Swedish krona float against each other."
+  },
+  {
+   "id": "w2-pu17-15",
+   "topics": [
+    "w2"
+   ],
+   "src": "Pugel ch. 17",
+   "type": "mcq",
+   "q": "About what share of global FX trading did the five largest dealers handle in 2021 (JPMorgan, UBS, Deutsche Bank, XTX Markets, Citi)?",
+   "options": [
+    "About 10%",
+    "About 43%",
+    "About 75%",
+    "About 90%"
+   ],
+   "correct": 1,
+   "explain": "Several thousand traders at a few hundred banks handle the market: the business is capital-intensive with few decision-makers. XTX is a non-bank electronic market-maker."
+  },
+  {
+   "id": "w2-kr14-01",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "A haircut costs 135 rupees in Delhi and 15 Singapore dollars in Singapore. At 50 INR/SGD, what is the price of an Indian haircut in Singapore haircuts, and what happens if the rupee depreciates to 55 INR/SGD?",
+   "options": [
+    "0.18; it rises to 0.20",
+    "0.18; it falls to about 0.16, so a Singapore haircut becomes relatively more expensive",
+    "5.6; it rises to 6.1",
+    "0.18; it is unchanged"
+   ],
+   "correct": 1,
+   "explain": "135/50 = 2.70 SGD = 0.18 Singapore haircuts; at 55 INR/SGD, 135/55 = 2.45 SGD ≈ 0.16. A rupee depreciation makes Indian goods relatively cheaper. (Krugman problem 1.)"
+  },
+  {
+   "id": "w2-kr14-02",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "A £10,000 deposit earns 2% while the €/£ rate falls from €1.36 to €1.17 per pound. The euro rate of return is about:",
+   "options": [
+    "+2%",
+    "−12%",
+    "−14%",
+    "+16%"
+   ],
+   "correct": 1,
+   "explain": "1.02 × 1.17/1.36 − 1 ≈ −12.3%: the pound's 14% fall swamps the 2% interest. Returns must be compared in the same currency. (Krugman problem 5c.)"
+  },
+  {
+   "id": "w2-kr14-03",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "Mexican and Indian interest rates are both 5%. India's rate rises to 10%, while the Mexican rate and the expected future rate (3.40 INR per peso) stay the same. The new equilibrium spot rate is about:",
+   "options": [
+    "3.40 INR per peso",
+    "3.24 INR per peso: the rupee appreciates today",
+    "3.57 INR per peso",
+    "3.06 INR per peso"
+   ],
+   "correct": 1,
+   "explain": "Interest parity: 5% + (3.40 − E)/E = 10%, so E = 3.40/1.05 ≈ 3.24. Equal rates initially mean the expected and current rates were equal. (Krugman problem 7.)"
+  },
+  {
+   "id": "w2-kr14-04",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "Traders suddenly learn that dollar interest rates will fall in the near future; current rates don't change. Today the dollar:",
+   "options": [
+    "Is unaffected until rates actually fall",
+    "Depreciates against the euro, because expected future depreciation of the dollar rises",
+    "Appreciates",
+    "Depreciates only if the ECB acts"
+   ],
+   "correct": 1,
+   "explain": "Lower future dollar rates mean a weaker expected future dollar (higher Eᵉ in $/€), which raises the expected return on euro deposits today, so E rises now. (Krugman problem 8.)"
+  },
+  {
+   "id": "w2-kr14-05",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "In 1979 the Fed announced it would do less to limit fluctuations in dollar interest rates. What does the asset approach predict for the dollar?",
+   "options": [
+    "Less volatile exchange rates",
+    "More volatile exchange rates, since interest rates drive the asset market equilibrium",
+    "A permanently stronger dollar",
+    "No effect"
+   ],
+   "correct": 1,
+   "explain": "With R$ moving more, the equilibrium E moves more. The dollar's exchange rates did become more volatile after the change. (Krugman problem 13.)"
+  },
+  {
+   "id": "w2-kr14-06",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "What distinguishes a currency futures contract from a forward contract?",
+   "options": [
+    "A futures contract gives a right but not an obligation",
+    "A futures contract can be sold on an organized exchange before delivery, realizing a profit or loss right away; a forward must be fulfilled",
+    "Futures are only for spot delivery",
+    "There is no difference"
+   ],
+   "correct": 1,
+   "explain": "An option gives the right but not the obligation to buy or sell at a set price up to expiry. All three, plus swaps, are derivatives."
+  },
+  {
+   "id": "w2-kr14-07",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "In a forward contract, what is the \"value date\"?",
+   "options": [
+    "The date the contract is signed",
+    "The future date on which the currencies are actually exchanged",
+    "The date the spot rate is set",
+    "The expiry date of an option"
+   ],
+   "correct": 1,
+   "explain": "E.g. agreeing on April 1 to exchange £100,000 for $155,000 on May 1: May 1 is the value date and $1.55/£ the one-month forward rate."
+  },
+  {
+   "id": "w2-kr14-08",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "Wine bought for $100 is worth $125 a year later while all dollar prices rise 10%. Its approximate real rate of return is:",
+   "options": [
+    "25%",
+    "15%",
+    "10%",
+    "35%"
+   ],
+   "correct": 1,
+   "explain": "Real return ≈ nominal return − inflation = 25% − 10% = 15%. Savers care about real returns; for comparing currency deposits it's enough to compare expected returns in one currency."
+  },
+  {
+   "id": "w2-kr14-09",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "In a carry trade, investors:",
+   "options": [
+    "Borrow high-interest currencies and buy low-interest ones",
+    "Borrow low-interest \"funding\" currencies (e.g. yen) and invest in high-interest \"investment\" currencies (e.g. Australian dollars)",
+    "Hedge every position with forwards",
+    "Only trade spot"
+   ],
+   "correct": 1,
+   "explain": "Interest parity says it shouldn't pay systematically, yet it often has, until abrupt crashes: the Australian dollar fell from ¥100 to ¥65 between July and December 2008."
+  },
+  {
+   "id": "w2-kr14-10",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "Investors expect the Australian dollar to appreciate 1% a year with 90% probability or crash 40% with 10% probability. What is the expected appreciation, and how likely is a crash within six years?",
+   "options": [
+    "+0.5%; 10%",
+    "−3.1% a year; about 47%",
+    "+1%; 0%",
+    "−4%; 100%"
+   ],
+   "correct": 1,
+   "explain": "0.9 × 1 − 0.1 × 40 = −3.1%, consistent with interest parity on average. But the chance of a crash in 6 years is 1 − 0.9⁶ ≈ 47%, so the strategy can look profitable for years before it crashes (Krugman's \"peso-problem\" logic)."
+  },
+  {
+   "id": "w2-kr14-11",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "Why do carry-trade crashes often hit during financial crises, making them especially painful?",
+   "options": [
+    "Interest rates are always zero in crises",
+    "Abrupt currency moves come when other wealth is being lost and liquid cash is most valuable, forcing traders to sell other assets at a loss",
+    "Central banks forbid carry trades in crises",
+    "Funding currencies always depreciate in crises"
+   ],
+   "correct": 1,
+   "explain": "Funding currencies tend to appreciate abruptly and investment currencies to crash (Brunnermeier, Nagel & Pedersen 2008). Build-ups of carry positions worry policymakers because they raise volatility and contagion risk."
+  },
+  {
+   "id": "w2-kr14-12",
+   "topics": [
+    "w2"
+   ],
+   "src": "Krugman ch. 14",
+   "type": "mcq",
+   "q": "Krugman explains the 43% rise of the dollar from its July 2011 low to April 2020 using the asset approach. Which statement fits the chapter's logic?",
+   "options": [
+    "The exchange rate depends only on current trade flows",
+    "Because the exchange rate is an asset price, it responds immediately to news about future interest rates and expected future exchange rates",
+    "The dollar rose because US unemployment was low",
+    "Exchange rates are set by governments"
+   ],
+   "correct": 1,
+   "explain": "Today's rate is tied to expectations of its future level, just as a stock price jumps on good news about the company. US unemployment was actually at a post-Depression high in April 2020."
+  },
+  {
+   "id": "w4-pu18-01",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Compare forward contracts with currency futures. What are the four differences Pugel lists?",
+   "a": "<p>Both lock in today the rate for a future currency exchange. Differences:</p><ol><li><b>Standardisation:</b> futures are standard contracts traded on organised exchanges (e.g. ¥12.5m for March delivery on the CME); forwards are customised by the bank.</li><li><b>Margin:</b> futures require a margin deposit; forwards usually don't.</li><li><b>Settlement:</b> futures are <b>marked to market daily</b> (gains and losses accrue daily, with margin calls); forward gains or losses come at maturity.</li><li><b>Access:</b> almost anyone who can post margin can trade futures; banks write forwards only for large amounts with creditworthy customers.</li></ol><p>Drawback of both: you must honour them, so losses on an open position can be very large.</p>"
+  },
+  {
+   "id": "w4-pu18-02",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "How does a currency option differ from a forward contract? Use Pugel's Swiss franc example (spot $1.20, 30-day forward $1.21, you expect $1.26).",
+   "a": "<p><b>Option:</b> the right but not the obligation to buy (<b>call</b>) or sell (<b>put</b>) foreign currency at the <b>exercise (strike) price</b>; the buyer pays a <b>premium</b> to the writer.</p><ul><li><b>Forward, long francs at $1.21:</b> profit if spot ends above $1.21; if it ends at $1.14 you must still buy at $1.21, a large loss, and the loss grows as spot falls.</li><li><b>Call option, strike $1.21:</b> above $1.21 you exercise (profit minus premium); below it you let it expire and lose <b>only the premium</b>.</li></ul><p>Trade-off: the option costs a premium (a forward has no upfront charge) but caps the downside.</p>"
+  },
+  {
+   "id": "w4-pu18-03",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "What is a currency swap, and why might Microsoft use one to finance its dollar business with euro bonds?",
+   "a": "<p><b>Currency swap:</b> two parties exchange flows of different currencies over a period, basically a package of spot and forward exchanges in one contract. Microsoft: (1) delivers euros for dollars now, (2) pays dollar interest and receives euro interest every quarter, (3) at the end returns the dollars and gets the euros back.</p><p><b>Why:</b> Microsoft can issue euro bonds cheaply (EU investors want them) but needs dollars and wants dollar interest costs. Euro bonds plus the swap: the euro interest received offsets what it pays its bondholders, leaving dollar payments, so it gets <b>lower financing cost without euro exposure</b>.</p><p><b>Advantages over separate contracts:</b> lower transaction costs, and less risk, since a default by the other side cancels all future obligations.</p><p>First major swap: World Bank–IBM, 1981. Swaps in force: $28.7tn (June 2021).</p>"
+  },
+  {
+   "id": "w4-pu18-04",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "For each case, say whether the US party is long or short yen and how it hedges with a 60-day forward at $0.009/yen: (a) a firm receives ¥1m in 60 days; (b) a student holds ¥10m of Japanese bonds maturing in 60 days; (c) a firm must repay a ¥100m loan in 60 days.",
+   "a": "<ul><li><b>(a)</b> Yen asset → <b>long yen</b> → <b>sell ¥1m forward</b>, locking in $9,000.</li><li><b>(b)</b> Yen asset → <b>long yen</b> → <b>sell ¥10m forward</b>, locking in $90,000.</li><li><b>(c)</b> Yen liability → <b>short yen</b> → <b>buy ¥100m forward</b>, locking in a cost of $900,000.</li></ul><p>Rule: hedge by taking the opposite forward position to your net exposure. (Pugel problems 3–4.)</p>"
+  },
+  {
+   "id": "w4-pu18-05",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Speculating with forwards: (a) spot $0.50/SFr, 180-day forward $0.52, you expect $0.51; (b) spot $1.20/€, 90-day forward $1.18, you expect $1.22. What do you do, and what happens to the forward rate if many speculate like you?",
+   "a": "<ul><li><b>(a)</b> The forward ($0.52) is above your expected spot ($0.51), so <b>sell francs forward</b>: you expect to buy them later at $0.51 and deliver at $0.52, earning ~$0.01 per franc.</li><li><b>(b)</b> The forward ($1.18) is below your expected spot ($1.22), so <b>buy euros forward</b>: you expect to sell them at $1.22, earning ~$0.04 per euro.</li></ul><p><b>Pressure:</b> in (b), heavy forward buying of euros raises the forward rate toward the average expected future spot rate; in (a), forward selling lowers it. If the forecast is wrong you still must honour the contract. (Pugel problems 5–6.)</p>"
+  },
+  {
+   "id": "w4-pu18-06",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Spot $0.0100/yen, 180-day forward $0.0105/yen, 180-day US rate 6.05%, Japanese rate 1.00% (not annualised). Compute both ways around the lake to turn $1 now into dollars in 180 days. What do you conclude?",
+   "a": "<ul><li><b>Stay home:</b> $1 × 1.0605 = <b>$1.0605</b>.</li><li><b>Via Japan, covered:</b> $1 → ¥100 spot → ¥101 at 1% → sell forward at $0.0105 → <b>$1.0605</b>.</li></ul><p>The two roads are equal: <b>covered interest parity holds</b>. The yen's 5% forward premium exactly offsets the 5.05-point interest gap (exactly, 1.0605 = 1.01 × 1.05). Similarly, $1 → yen in 180 days gives ¥101 either way. (Pugel problem 7.)</p>"
+  },
+  {
+   "id": "w4-pu18-07",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Spot $1.000/SFr, 30-day forward $1.010/SFr, 30-day rates: US 1.0%, Swiss 0.5%. Is the franc at a premium or discount? Should a US investor invest covered in Switzerland? What does arbitrage do, and where must the forward go if only it adjusts?",
+   "a": "<p><b>Forward premium on the franc</b> = (1.010 − 1.000)/1.000 = <b>+1%</b>.</p><p><b>Covered Swiss return</b> = 1.005 × 1.010 = 1.01505 (≈ 0.5% + 1% = 1.5%) vs 1.0% at home → <b>yes</b>, a covered differential of ≈ +0.5% in favour of Switzerland.</p><p><b>Arbitrage pressures:</b> spot franc ↑ (buying francs), forward franc ↓ (selling francs forward), US rates ↑, Swiss rates ↓.</p><p><b>If only the forward adjusts:</b> 1.005 × F = 1.010 → <b>F ≈ $1.005/SFr</b>, a 0.5% premium equal to the interest gap. (Pugel problem 8.)</p>"
+  },
+  {
+   "id": "w4-pu18-08",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Spot $1.80/£; 90-day rates: US 2%, UK 3%; investors expect $1.77/£ in 90 days. Should a US investor invest uncovered in pounds? Should a UK investor invest uncovered in dollars? What happens to the spot rate?",
+   "a": "<p>Expected pound change = (1.77 − 1.80)/1.80 ≈ <b>−1.67%</b>.</p><ul><li><b>US investor:</b> expected uncovered UK return ≈ 3% − 1.67% ≈ 1.3% (exactly 1.03 × 1.77/1.80 − 1 = 1.28%) &lt; 2% at home → <b>no</b>.</li><li><b>UK investor:</b> expected £ return on dollar bonds = 1.02 × 1.80/1.77 − 1 ≈ <b>3.7%</b> > 3% → <b>yes</b>, invest in dollars.</li></ul><p><b>Pressure:</b> funds move from pounds to dollars, so selling pounds spot pushes the <b>spot pound down</b> today, which reduces the expected further depreciation until UIP roughly holds. (Pugel problem 9.)</p>"
+  },
+  {
+   "id": "w4-pu18-09",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Spot 3.20 zloty/$, 6-month forward 3.24, you expect 3.26 and take a forward position. \"If the actual spot in 6 months is 3.25, you will profit.\" True? Explain.",
+   "a": "<p>You expect the dollar to be worth more than the forward price, so you <b>buy dollars forward</b> at 3.24 zloty.</p><p>If spot ends at 3.25: buy $ at 3.24 through the forward, sell at 3.25 spot → <b>profit of 0.01 zloty per dollar</b>. So the statement is <b>true</b>, though the profit is smaller than the 0.02 you expected. You profit whenever the future spot ends above 3.24; below it you lose. (Pugel problem 10.)</p>"
+  },
+  {
+   "id": "w4-pu18-10",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Spot $1.400/€, 90-day forward $1.427/€; annualised 90-day rates: euro 8% (2% per 90 days), US 16% (4%). Investors expect 0.7100 €/$ in 90 days. Is the euro expected to appreciate? Which way will uncovered investment flow? Does CIP hold?",
+   "a": "<p>0.7100 €/$ = <b>$1.4085/€</b> > $1.400 → the euro is expected to <b>appreciate ≈ 0.6%</b>.</p><ul><li>US investor in euro bonds: 1.02 × 1.4085/1.400 − 1 ≈ <b>2.6%</b> &lt; 4% in dollars.</li><li>Euro investor in dollar bonds: 1.04 × 1.400/1.4085 − 1 ≈ <b>3.4%</b> > 2% in euros.</li></ul><p>→ Uncovered investment flows <b>toward dollar bonds</b> (from the euro area to the US).</p><p><b>CIP check:</b> covered euro return = 1.02 × 1.427/1.400 − 1 ≈ 3.97% ≈ 4%, so covered parity roughly holds while the uncovered differential is non-zero. (Pugel problem 11.)</p>"
+  },
+  {
+   "id": "w4-pu18-11",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "What is the Eurocurrency market, why did it grow, and what are its pros and cons?",
+   "a": "<p><b>Definition:</b> a Eurocurrency deposit is a bank deposit <b>not subject to the usual regulations</b> of the country whose currency it's in (traditionally: denominated in a currency other than that of the country where the bank sits). \"Euro\" means little or no regulation, not geography; Eurobonds likewise.</p><p><b>Size:</b> ≈ $24tn (2021), about ⅔ Eurodollars and ⅐ euro Eurodeposits.</p><p><b>Why it grew</b> (from the late 1950s): European firms holding trade dollars; the Soviet Union and later Arab oil exporters keeping dollars out of US reach; and above all <b>avoiding regulation</b>: UK limits on lending pounds abroad, 1960s US capital-outflow controls, and no reserve requirements or deposit-insurance premiums.</p><p><b>Pros:</b> somewhat higher deposit rates and lower loan rates, more competition, more efficient international finance. <b>Cons:</b> riskier for depositors if a bank fails, and beyond easy government control.</p>"
+  },
+  {
+   "id": "w4-pu18-12",
+   "topics": [
+    "w4"
+   ],
+   "src": "Pugel ch. 18",
+   "type": "open",
+   "q": "Why is it harder to test uncovered than covered interest parity, and what data would you need to test CIP for one-year US and UK government bonds?",
+   "a": "<p><b>CIP test:</b> all four inputs are observable: one-year US and UK government bond yields, the spot $/£ rate and the one-year forward rate, all at the same moment. Compute the covered differential (1 + i<sub>UK</sub>) · f/e − (1 + i<sub>US</sub>) and check that it is ≈ 0 (within transaction costs).</p><p><b>UIP</b> replaces f with the <b>expected</b> future spot rate, which is not observable. Tests must use surveys of expectations, or actual future spot rates, which mixes UIP with forecast errors and risk premia.</p><p>So the forward rate is a rough but biased predictor of the future spot rate, partly from risk premia and partly from biased forecasts, and its errors are often large. (Pugel problems 2 and 12.)</p>"
+  },
+  {
+   "id": "w6-h5-01",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "How do physically convened markets differ from distributed access markets?",
+   "options": [
+    "Physically convened markets trade only by phone",
+    "In physically convened markets traders must be on a trading floor (futures pits, stock posts); in distributed access markets they trade from their offices by phone or screen",
+    "Distributed access markets are always call markets",
+    "There is no difference"
+   ],
+   "correct": 1,
+   "explain": "Some countries require all trades in an instrument to be arranged at one exchange (e.g. CBOT corn futures in the CBOT pit)."
+  },
+  {
+   "id": "w6-h5-02",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Which instruments do governments most commonly sell through call market auctions?",
+   "options": [
+    "Their currencies",
+    "Their bonds, notes and bills",
+    "Stocks of state firms",
+    "Futures contracts"
+   ],
+   "correct": 1,
+   "explain": "Some stock markets (e.g. Deutsche Börse, Euronext Paris) also use calls for their least active securities, and continuous order-driven exchanges use calls to open and to restart after halts. Open-outcry futures exchanges start continuous trading immediately."
+  },
+  {
+   "id": "w6-h5-03",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Which change have national equity exchanges made, according to Harris?",
+   "options": [
+    "From continuous trading to exclusive call markets",
+    "From call market rotations to continuous trading with opening calls, never the reverse",
+    "From electronic to floor trading",
+    "From order-driven to brokered markets"
+   ],
+   "correct": 1,
+   "explain": "This suggests traders prefer continuous markets with opening calls: they get flexibility for impatient traders plus the call's focused liquidity at the open."
+  },
+  {
+   "id": "w6-h5-04",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Traders' limit prices cluster on round numbers. How do clever traders exploit this?",
+   "options": [
+    "They always use round numbers too",
+    "They place orders just above or below a round number to step ahead of the many orders sitting at it",
+    "They avoid limit orders",
+    "They trade only at the open"
+   ],
+   "correct": 1,
+   "explain": "Clustering is strongest when the minimum price increment is a small fraction of price, the market is volatile, and the instrument is thinly traded."
+  },
+  {
+   "id": "w6-h5-05",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "A bookie takes $10 bets that pay $10 if you win but cost $11 if you lose (the \"vigorish\"). With a perfectly balanced book, what does the bookie earn?",
+   "options": [
+    "$1 for every $10 bet",
+    "$1 for every $20 bet",
+    "$10 for every $20 bet",
+    "Nothing"
+   ],
+   "correct": 1,
+   "explain": "The vigorish is essentially a bid/ask spread. Bookies balance their books (laying off risk with other bookies if lopsided), so their main remaining risk is clients who don't pay, which is why dealers screen clients' credit."
+  },
+  {
+   "id": "w6-h5-06",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Which description of a pure quote-driven dealer market is correct?",
+   "options": [
+    "Public traders trade directly with each other",
+    "Dealers participate in every trade; public traders cannot trade with each other, only through dealers",
+    "Trading rules match orders automatically",
+    "Brokers search for counterparties"
+   ],
+   "correct": 1,
+   "explain": "Almost all bond and currency markets and many stock markets are quote-driven. Dealers choose their clients and avoid well-informed traders; interdealer brokers let dealers trade among themselves anonymously."
+  },
+  {
+   "id": "w6-h5-07",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "In an order-driven market, why do traders need elaborate settlement guarantees (e.g. clearing)?",
+   "options": [
+    "Because dealers take all the risk",
+    "Because order precedence rules decide who trades with whom, so traders can't choose counterparties they have credit relationships with",
+    "Because trades are anonymous only in dealer markets",
+    "Because prices are set by brokers"
+   ],
+   "correct": 1,
+   "explain": "In dealer markets, dealers pick creditworthy clients. Order-driven markets need mechanisms to make sure all traders are trustworthy and creditworthy."
+  },
+  {
+   "id": "w6-h5-08",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "In brokered markets, who are \"latent traders\"?",
+   "options": [
+    "Traders who refuse to trade",
+    "Traders who don't know they want to trade until a broker presents an attractive opportunity",
+    "Dealers who post quotes",
+    "Traders who submit limit orders to the book"
+   ],
+   "correct": 1,
+   "explain": "Concealed traders know they want to trade but won't expose orders publicly. Brokered markets arise when items are unique or large and dealers won't hold inventory: block trades, real estate, whole businesses."
+  },
+  {
+   "id": "w6-h5-09",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "What kind of market is a typical eBay auction?",
+   "options": [
+    "A dealer market",
+    "An order-driven call market auction in which buyers submit limit orders and the highest bidder wins at the close",
+    "A continuous brokered market",
+    "An over-the-counter bond market"
+   ],
+   "correct": 1,
+   "explain": "eBay doesn't guarantee settlement, so it offers a rating system and escrow services."
+  },
+  {
+   "id": "w6-h5-10",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Which pattern of transparency does Harris report for US markets?",
+   "options": [
+    "Futures markets are ex ante but not ex post transparent",
+    "Equities and options are transparent; futures are ex post but not ex ante transparent; OTC corporate and municipal bonds are quite opaque",
+    "All bond markets are fully transparent",
+    "Foreign exchange markets report all trades immediately"
+   ],
+   "correct": 1,
+   "explain": "In futures oral auctions quotes don't stand long enough to be reported. FX markets report trades generally not at all; government bonds are more transparent thanks to interdealer brokers."
+  },
+  {
+   "id": "w6-h5-11",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Who generally favours market transparency?",
+   "options": [
+    "The best-informed traders",
+    "Those who know the least about market conditions; the best-informed oppose it",
+    "Dealers",
+    "Exchanges only"
+   ],
+   "correct": 1,
+   "explain": "Traders like seeing others' orders but dislike revealing their own. Customers who know market conditions negotiate better prices, one reason dealers profit more in opaque bond markets."
+  },
+  {
+   "id": "w6-h5-12",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Why do floor traders have an advantage over off-floor traders?",
+   "options": [
+    "They pay lower commissions",
+    "They see and react to developments before data and order-routing systems relay them, and they see who is trading",
+    "They have access to inside information",
+    "They are allowed to trade after hours"
+   ],
+   "correct": 1,
+   "explain": "Even the best data systems took seconds to report and routing systems seconds to deliver orders, enough for floor traders to act first."
+  },
+  {
+   "id": "w6-h5-13",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "What has each innovation in telecommunications (telegraph, telephone, electronic networks) done to markets?",
+   "options": [
+    "Created more regional exchanges",
+    "Increased competition among traders and led to market consolidation into fewer, more liquid markets",
+    "Reduced arbitrage",
+    "Made prices diverge across cities"
+   ],
+   "correct": 1,
+   "explain": "Before the telegraph, prices for the same instrument differed across cities. Liquid markets attracted more orders and became more liquid, while smaller ones failed or merged."
+  },
+  {
+   "id": "w6-h5-14",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "In open-outcry pits, a trader shouts \"6 for 20\". What does that mean?",
+   "options": [
+    "She sells 6 contracts at 20",
+    "She bids 6 (price) for 20 contracts: a buyer",
+    "She offers 20 contracts at 6",
+    "It is a cancellation"
+   ],
+   "correct": 1,
+   "explain": "Bids are \"price for quantity\"; offers are \"quantity at price\" (e.g. \"40 at a quarter\"). Fixed formats and hand signals (palm in = buy, palm out = sell) reduce errors, but out-trades can still reach ~4% in large futures pits."
+  },
+  {
+   "id": "w6-h5-15",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 5",
+   "type": "mcq",
+   "q": "Nasdaq Level I, II and III quotation services differ in that:",
+   "options": [
+    "Level I shows all dealer quotes",
+    "Level I shows the inside bid/ask; Level II shows all dealer quotations; Level III adds the ability to enter quotes and execute (registered market makers only)",
+    "They are identical",
+    "Level III is free to the public"
+   ],
+   "correct": 1,
+   "explain": "Exchanges sell real-time data and give delayed data for free, price-discriminating by time-sensitivity. Members often see more than the public (e.g. Toronto members see the full book; the public sees the best five prices)."
+  },
+  {
+   "id": "w6-h10-01",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "How does a fundamental value differ from a perfect-foresight value?",
+   "options": [
+    "They are the same",
+    "Fundamental value uses only currently available information and is the best estimate of the perfect-foresight value, which uses all current and future information",
+    "Perfect-foresight value is the market price",
+    "Fundamental value ignores risk"
+   ],
+   "correct": 1,
+   "explain": "The difference between fundamental value and price is noise. Because fundamental values already reflect all available information, their changes are unpredictable, hence random-walk prices in efficient markets."
+  },
+  {
+   "id": "w6-h10-02",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Fischer Black (1986) famously suggested that stock prices should be considered informative if they are:",
+   "options": [
+    "Within 1% of fundamental value",
+    "Between one-half and twice their fundamental values",
+    "Equal to book value",
+    "Above their 200-day average"
+   ],
+   "correct": 1,
+   "explain": "Most economists think actively traded securities are well within these bounds, but no one can know for sure, since fundamental values are not observed."
+  },
+  {
+   "id": "w6-h10-03",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Two equally accurate analysts forecast a value of 30 and 50. What is your best estimate, and what does this illustrate about markets?",
+   "options": [
+    "30: trust the lower one",
+    "40: markets act like statistical calculators that average many value estimates",
+    "50: trust the higher one",
+    "80: add them"
+   ],
+   "correct": 1,
+   "explain": "The market price is roughly an average of informed traders' forecasts, more accurate than any single one if errors are independent. Wealthier (usually better-informed) traders take bigger positions, so prices weight their estimates more."
+  },
+  {
+   "id": "w6-h10-04",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "When do informed traders want prices to move toward their value estimates?",
+   "options": [
+    "Before they trade",
+    "Only after they have established their positions",
+    "Never",
+    "Only at the market close"
+   ],
+   "correct": 1,
+   "explain": "Their own price impact is a transaction cost. So they profit most in liquid markets where prices differ significantly from values."
+  },
+  {
+   "id": "w6-h10-05",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "When should an informed trader trade aggressively rather than by stealth?",
+   "options": [
+    "When confident the information will stay private for a long time",
+    "When the information will soon become common knowledge or many other informed traders will act on it",
+    "When the market is illiquid",
+    "Never: stealth is always better"
+   ],
+   "correct": 1,
+   "explain": "In a race, the first to trade profits most, though the flood of orders may alert others and raise price impact. With a lasting advantage, trade slowly so others can't infer you're informed."
+  },
+  {
+   "id": "w6-h10-06",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "A value trader's auto analyst assumes 10% future interest rates and its aviation analyst 5%. What is the danger?",
+   "options": [
+    "None",
+    "Ford gets undervalued relative to Boeing, so the firm may wrongly sell Ford and buy Boeing",
+    "Both get overvalued",
+    "Interest rates don't matter for value"
+   ],
+   "correct": 1,
+   "explain": "Inconsistent assumptions bias relative valuations. Pyramid organisations review analysts to enforce comparable assumptions and complete information, which makes value traders slow."
+  },
+  {
+   "id": "w6-h10-07",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Greasy Earth Oil trades at 90; it is worth 100 if it finds oil, 80 if not. Well-informed traders push it to 100. When the find is announced, pseudo-informed traders buy and push it to 110. What happens next?",
+   "options": [
+    "It stays at 110",
+    "Value traders sell and the price falls back toward 100; the pseudo-informed lose",
+    "It rises further",
+    "It falls to 80"
+   ],
+   "correct": 1,
+   "explain": "The news was stale: already in the price. Trading on stale information is the most common trading mistake."
+  },
+  {
+   "id": "w6-h10-08",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "The day after Armand Hammer (Occidental Petroleum's 92-year-old CEO) died, OXY rose 10%, then fell back the next day. Why?",
+   "options": [
+    "His death was unexpected material news",
+    "His death was widely expected, so the news was stale; traders who bought lost",
+    "The company was taken over",
+    "Value traders bought heavily"
+   ],
+   "correct": 1,
+   "explain": "The only uncertainty was the date, which wasn't material to the firm's value: a textbook case of pseudo-informed trading."
+  },
+  {
+   "id": "w6-h10-09",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "In Harris's Table 10-1, what follows when news traders underreact to material news?",
+   "options": [
+    "A price reversal as value traders trade against them",
+    "A price continuation, as value traders trade on the news and become news traders",
+    "No further price change",
+    "A trading halt"
+   ],
+   "correct": 1,
+   "explain": "Overreaction is followed by a reversal (value traders trade against it). Underreaction is followed by a continuation. Momentum strategies exploit underreaction."
+  },
+  {
+   "id": "w6-h10-10",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Losers in one year tend to rise at the start of the next. Which explanation and trading response does Harris give?",
+   "options": [
+    "Insider trading; nothing can be done",
+    "Year-end tax-loss selling pushes prices below value; technical traders buy losers at year-end, and as this becomes known the pattern fades",
+    "Dividend payments in January",
+    "Central bank intervention"
+   ],
+   "correct": 1,
+   "explain": "Information-oriented technical traders are \"scavengers\" picking up predictable mistakes. Their profits disappear as other traders learn."
+  },
+  {
+   "id": "w6-h10-11",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Technical traders who front-run predictable trades by uninformed traders are called:",
+   "options": [
+    "Information-oriented technical traders; they make prices more informative",
+    "Sentiment-oriented technical traders (order anticipators); they make prices less informative",
+    "Value traders",
+    "Arbitrageurs"
+   ],
+   "correct": 1,
+   "explain": "If instead they supply liquidity to the uninformed, they effectively act as dealers."
+  },
+  {
+   "id": "w6-h10-12",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "The price of one instrument rises but a similar instrument's price doesn't. When is an arbitrage trade (sell the first, buy the second) profitable?",
+   "options": [
+    "Always",
+    "Only if no instrument-specific factor changed and the two were correctly priced relative to each other before",
+    "Only if the first price change corrected an earlier mispricing",
+    "Never"
+   ],
+   "correct": 1,
+   "explain": "If an instrument-specific factor changed, or the move corrected a prior mispricing, the pair is now correctly priced and the trade only generates transaction costs. Successful arbitrageurs must tell these three cases apart."
+  },
+  {
+   "id": "w6-h10-13",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "In Harris's Iowa Electronic Markets example, which earns more: a slightly informed trader (probability estimate 40% vs a 30% price) in a very liquid market, or a perfectly informed trader (100%) in an illiquid one?",
+   "options": [
+    "The perfectly informed trader always",
+    "The slightly informed trader: about $100 vs $49 in Harris's numbers",
+    "They earn the same",
+    "Neither can profit"
+   ],
+   "correct": 1,
+   "explain": "Profits depend on both information quality and liquidity (price impact). Being a little informed in a deep market can beat being very well informed in a thin one."
+  },
+  {
+   "id": "w6-h10-14",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Harris's microstructure definition of an efficient market is one where prices reflect:",
+   "options": [
+    "All public and private information immediately",
+    "All information that traders can acquire and profitably trade upon",
+    "Only past prices",
+    "Book values"
+   ],
+   "correct": 1,
+   "explain": "It accounts for the costs of acquiring and acting on information and for price impact. Strong-form efficiency exists only where values are common knowledge (e.g. trading five $1 bills for a $5 bill)."
+  },
+  {
+   "id": "w6-h10-15",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Many stock markets halt trading before a firm releases material information. What is the trade-off?",
+   "options": [
+    "It raises informed traders' profits",
+    "It protects uninformed liquidity suppliers from news traders, at the cost of slightly less informative prices for a few minutes",
+    "It makes prices more informative at no cost",
+    "It has no effect"
+   ],
+   "correct": 1,
+   "explain": "Harris judges the net benefit probably positive. Similarly the USDA now releases its orange crop report before the market opens (the \"Trading Places\" scene)."
+  },
+  {
+   "id": "w6-h10-16",
+   "topics": [
+    "w6"
+   ],
+   "src": "Harris ch. 10",
+   "type": "mcq",
+   "q": "Why does publishing fundamental information (e.g. mandatory financial reporting, government statistics) improve both liquidity and price efficiency?",
+   "options": [
+    "It increases informed traders' profits",
+    "Prices reflect the news faster, informed traders profit less from the uninformed, and being informed gets cheaper, so prices become more informative",
+    "It reduces trading volume",
+    "It only helps dealers"
+   ],
+   "correct": 1,
+   "explain": "Firms also publish voluntarily because investors pay more for stocks with lower risk of losing to informed traders."
+  },
+  {
+   "id": "w8-ev05-01",
+   "topics": [
+    "w8"
+   ],
+   "src": "Evans 2005",
+   "type": "open",
+   "q": "How is the spot exchange rate determined in micro-based models (Evans 2005)? Why do all dealers quote the same price, and how do they use private information?",
+   "a": "<ul><li>The spot rate is <b>not a black box</b>: it is simply the price dealers quote. Information affects the rate only when, and if, it changes dealer quotes.</li><li>Quotes are public and good for any amount, so any difference between dealers would be <b>arbitraged</b>. Out of this \"fear of arbitrage\", all dealers quote the same price, based only on information <b>common to all dealers</b>: s<sub>t</sub> = (1 − b) Σ b<sup>i</sup> E[f<sub>t+i</sub> | Ω<sup>D</sup><sub>t</sub>], a present value of expected fundamentals (money supplies, consumption, Taylor-rule variables, a risk premium).</li><li>Dealers do <b>not</b> quote on their private information (their own customer order flow). They use it to <b>trade with other dealers</b>, and that interdealer trading spreads the information across the market.</li></ul>"
+  },
+  {
+   "id": "w8-ev05-02",
+   "topics": [
+    "w8"
+   ],
+   "src": "Evans 2005",
+   "type": "open",
+   "q": "Through which two channels does news about fundamentals reach exchange rates (Evans 2005)? How important is each, including for macro announcements?",
+   "a": "<ul><li><b>Direct channel: common-knowledge (CK) news</b>, observed by all dealers and unambiguous, so it goes straight into quotes. In practice CK news is <b>rare</b>: macro announcements seldom contain unambiguous information.</li><li><b>Indirect channel: dispersed information via order flow</b>, micro-level information correlated with fundamentals (firms' sales and orders, consumer market research, banks' private research). It reaches individual dealers as <b>customer order flow</b> (private), then spreads through <b>interdealer trading</b>. This is <b>information aggregation</b>.</li></ul><p><b>Macro announcements</b> work through both, because people interpret the same release differently: about <b>⅔</b> of their effect on $/DM goes through order flow and <b>⅓</b> directly (Evans & Lyons). Macro news then explains <b>over ⅓</b> of daily depreciation variance, far more than earlier studies (Andersen et al. 2003).</p>"
+  },
+  {
+   "id": "w8-ev05-03",
+   "topics": [
+    "w8"
+   ],
+   "src": "Evans 2005",
+   "type": "open",
+   "q": "Summarise the empirical evidence for micro-based exchange-rate models in Evans (2005).",
+   "a": "<ul><li><b>Explanatory power:</b> daily interdealer order flow explains <b>64%</b> of the $/DM depreciation (Evans & Lyons 2002), against under 1% for macro models. This holds across currencies (Payne 2003; Froot & Ramadorai 2005).</li><li><b>Persistence:</b> daily depreciation has little serial correlation, so order flow's price impact <b>persists</b>, consistent with information rather than temporary inventory effects.</li><li><b>Customer flows:</b> a single large bank's customer flows also explain depreciation, and more so at a monthly than a daily horizon, as they become a better proxy for market-wide information.</li><li><b>Forecasting fundamentals:</b> customer order flow forecasts output, inflation and money supply <b>beyond</b> all common information, including past spot rates and the fundamentals themselves. That is direct evidence that it carries information about fundamentals.</li></ul>"
+  },
+  {
+   "id": "w8-ev05-04",
+   "topics": [
+    "w8"
+   ],
+   "src": "Evans 2005",
+   "type": "open",
+   "q": "How fast is dispersed information aggregated into exchange rates, and how can this help explain the exchange-rate disconnect puzzle (Evans 2005)?",
+   "a": "<p><b>Slowly.</b> The inference problem facing dealers is complex: each order is only slightly informative, and the conditions for fast aggregation are stringent (Evans & Lyons 2004a). Evidence: last month's customer flows forecast about <b>16%</b> of next month's depreciation <b>out of sample</b>, against 2–4% (in sample) for interest differentials. So it takes <b>weeks, not minutes</b>, for dispersed information to be fully reflected.</p><p><b>Disconnect (Meese–Rogoff):</b> fundamentals change before the market as a whole recognises it, so over short horizons measured fundamentals are a poor proxy for the information actually driving quotes, and the link is masked. In simulations, fundamentals explain only about <b>50%</b> of spot-rate variation at a <b>two-year</b> horizon even though aggregation takes at most four months.</p><p>It also means micro-based models forecast an order of magnitude better than usual exchange-rate models.</p>"
+  },
+  {
+   "id": "w8-ev05-05",
+   "topics": [
+    "w8"
+   ],
+   "src": "Evans 2005",
+   "type": "open",
+   "q": "Does order flow cause exchange-rate changes, or could the correlation reflect feedback trading? What does Evans (2005) conclude?",
+   "a": "<p><b>The worry:</b> stop-loss orders are <b>positive feedback trading</b>, where a price fall triggers customer selling. Near stop-loss clusters this can create self-reinforcing <b>price cascades</b> with causation running from quotes to order flow (Osler 2005). The daily contemporaneous correlation alone cannot tell the two directions apart.</p><p><b>Evans's answer:</b> order flow <b>forecasts</b> both future depreciation and future fundamentals, so it must be carrying dispersed information. Feedback trading of a <i>known</i> form doesn't confuse dealers, since it reflects old information; feedback of <i>unknown</i> form makes inference noisier and may be one reason information aggregation is slow.</p><p><b>Future research:</b> the FX risk premium, the efficacy of intervention, and financial contagion.</p>"
+  },
+  {
+   "id": "w8-ly97-01",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 1997",
+   "type": "open",
+   "q": "What three features make the FX market distinctive at the microstructure level, according to Lyons (1997)?",
+   "a": "<ol><li><b>Huge volume</b> that dwarfs other financial markets.</li><li><b>About 80% of trading is interdealer</b> (≈20% with customers), a much higher share than in other multiple-dealer markets such as Nasdaq or SEAQ.</li><li><b>Low transparency of order flow:</b> FX trades have no disclosure requirement (Nasdaq trades must be reported within minutes). Customer–dealer trades are unobserved by others; interdealer trades are only partly observable, mainly through brokers.</li></ol><p>Consequence: each dealer has sole knowledge of his own customer order flow, a source of <b>private information</b>, so prices aggregate information in two stages, with interdealer trading as the crucial second stage.</p>"
+  },
+  {
+   "id": "w8-ly97-02",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 1997",
+   "type": "open",
+   "q": "Explain hot-potato trading in Lyons's (1997) model. Why doesn't price simply adjust to clear each dealer's imbalance?",
+   "a": "<p><b>Setup:</b> n risk-averse dealers receive customer orders that other dealers can't see, then trade simultaneously with each other (they can't condition on market-clearing prices). Interdealer order flow drives the next period's price.</p><p><b>Hot potato:</b> an unwanted inventory position is passed from dealer to dealer, whether or not it offsets the receiving dealer's imbalance: \"the tedious task of passing undesired positions along until they happen upon a marketmaker whose inventory discrepancy they neutralize\" (Flood 1994; Burnham 1991).</p><p><b>Why price doesn't clear it:</b> quotes are public and good for large amounts, so arbitrage keeps all dealers' prices the same. A common price can absorb only the <b>average</b> imbalance; <b>idiosyncratic</b> imbalances remain and get passed around, generating volume.</p>"
+  },
+  {
+   "id": "w8-ly97-03",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 1997",
+   "type": "open",
+   "q": "What is the main result of Lyons (1997) about hot-potato trading and the informativeness of prices? What is the \"information externality\"?",
+   "a": "<p><b>Result:</b> hot-potato trading <b>reduces the information content of interdealer order flow</b>, so the next period's price is <b>less informative</b>, even if dealers behave competitively. Passing liquidity-driven inventory adds noise to order flow, and dealers extract the signal less precisely.</p><p><b>Strategic behaviour makes it worse:</b> dealers know their orders move later prices and distort their trades to profit from that.</p><p><b>Information externality:</b> dealers play two roles, risk-averse <b>speculator</b> and <b>information intermediary</b>. The speculator motive distorts the intermediation, lowering price efficiency. Higher risk aversion worsens it.</p>"
+  },
+  {
+   "id": "w8-ly97-04",
+   "topics": [
+    "w8"
+   ],
+   "src": "Lyons 1997",
+   "type": "open",
+   "q": "What are the main lessons of Lyons (1997) for understanding FX trading, and how does the model differ from rational-expectations models?",
+   "a": "<p><b>Institutional lessons:</b> (1) customer bases create private information at the dealer level; (2) brokered interdealer trades give the only market-wide signal of order flow; (3) since ~80% of volume is interdealer, FX models must model interdealer trading.</p><p><b>Lessons on price formation:</b> (1) trading and price adjustment happen even without news (\"hours of frenzied spot trading with no apparent change in fundamentals\"); (2) risk aversion and strategic market-making create an information externality; (3) hot-potato trading is consistent with rational optimising dealers.</p><p><b>Key difference:</b> in rational-expectations models <b>price precedes orders</b> (everyone conditions on the market-clearing price, so no leftover imbalances). In Lyons, <b>orders precede price</b>: private information reaches price only through order flow (\"strict precedence of orders\").</p>"
   }
  ]
 };
