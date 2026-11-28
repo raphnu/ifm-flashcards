@@ -148,12 +148,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A person is exposed to exchange-rate risk when:",
    "options": [
-    "They exchange currencies only in the spot market",
-    "Their income, wealth, or net worth can change because of unpredictable future exchange-rate movements",
-    "They invest only in domestic assets",
-    "They know exactly what the future exchange rate will be"
+    "Unpredictable future exchange-rate moves can change their income, wealth or net worth",
+    "Their foreign-currency payments are fixed at a future exchange rate already known today",
+    "They convert currencies in the spot market, although all their future flows are domestic",
+    "Exchange rates are volatile, although none of their income or wealth depends on them"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Unpredictable exchange-rate changes can alter a person's income, wealth, or net worth."
   },
   {
@@ -165,12 +165,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which statement correctly distinguishes hedging from speculation?",
    "options": [
-    "Hedging increases exchange-rate exposure, while speculation eliminates it",
-    "Hedging and speculation both eliminate exchange-rate risk",
-    "Hedging reduces or eliminates an existing exposure, while speculation deliberately takes or maintains an exposed position",
-    "Speculation can only be conducted through forward contracts"
+    "Hedging reduces an existing exposure; speculation deliberately takes or keeps one",
+    "Hedging deliberately takes an exposure; speculation reduces an existing one",
+    "Hedging uses forward contracts; speculation uses only the spot market",
+    "Hedging removes all risk; speculation removes only exchange-rate risk"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Hedging reduces or eliminates a foreign-currency exposure; speculation means taking or keeping a net position exposed to currency movements."
   },
   {
@@ -182,12 +182,12 @@ window.DECK = {
    "type": "mcq",
    "q": "An investor holding a net asset position in a foreign currency is described as:",
    "options": [
-    "Short the foreign currency",
     "Long the foreign currency",
-    "Covered",
-    "At parity"
+    "Short the foreign currency",
+    "Covered in the foreign currency",
+    "Hedged in the foreign currency"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A net foreign-currency asset position is long; a net liability position is short."
   },
   {
@@ -199,12 +199,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What is a forward foreign exchange contract?",
    "options": [
-    "An agreement to exchange currencies immediately at a predetermined rate",
-    "An agreement to exchange currencies in the future at whatever spot rate exists then",
-    "An agreement made today to exchange currencies on a future date at an exchange rate established today",
-    "An agreement that gives the holder the right, but not the obligation, to exchange currencies"
+    "An agreement today to exchange currencies on a future date at a rate fixed today",
+    "An agreement today to exchange currencies immediately at a rate fixed today",
+    "An agreement today to exchange currencies on a future date at that day's spot rate",
+    "A right bought today to exchange currencies on a future date at a rate fixed today"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Agreed now, currencies exchanged in the future, rate fixed now. (The \"right but not obligation\" option describes an option contract.)"
   },
   {
@@ -216,12 +216,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which statement about the forward exchange rate and the future spot exchange rate is correct?",
    "options": [
-    "They must always be equal",
-    "The forward rate is known today, whereas the future spot rate is uncertain today",
-    "The future spot rate is known today, whereas the forward rate is uncertain",
-    "A forward contract automatically adjusts to the future spot rate"
+    "The forward rate is known today; the future spot rate is uncertain today",
+    "The future spot rate is known today; the forward rate is uncertain today",
+    "Both are known today, because the forward rate equals the expected spot rate",
+    "Both are uncertain today, until the contract's value date arrives"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The forward rate is agreed today; the future spot rate can end up above, below, or equal to it."
   },
   {
@@ -233,12 +233,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A U.S. company must pay £500,000 to a British supplier in three months. How could it hedge using the forward market?",
    "options": [
-    "Sell £500,000 forward",
     "Buy £500,000 forward",
-    "Buy dollars forward",
-    "Wait three months and purchase pounds in the spot market"
+    "Sell £500,000 forward",
+    "Sell $500,000 forward",
+    "Buy £500,000 spot in 3 months"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A future pound liability is offset by agreeing now to buy pounds forward."
   },
   {
@@ -250,12 +250,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A U.S. company expects to receive €2 million from a European customer in 90 days. Which forward position would hedge its exposure?",
    "options": [
-    "Buy €2 million forward",
     "Sell €2 million forward",
-    "Borrow €2 million today",
-    "Buy additional euro-denominated assets"
+    "Buy €2 million forward",
+    "Sell $2 million forward",
+    "Buy €2 million spot today"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A future euro receivable is hedged by selling the euros forward."
   },
   {
@@ -267,12 +267,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A speculator believes the British pound will depreciate substantially over the next three months. Which position is consistent with this?",
    "options": [
-    "Buy pounds forward",
     "Sell pounds forward",
-    "Buy pounds spot and hold them",
-    "Take a long position in pounds"
+    "Buy pounds forward",
+    "Buy pounds spot today",
+    "Hold pound bank deposits"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Selling pounds forward lets the speculator buy them more cheaply in the spot market later and deliver them at the higher forward price."
   },
   {
@@ -284,12 +284,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which statement correctly describes a covered international investment?",
    "options": [
-    "The investor waits to use the future spot rate",
-    "The investor eliminates exchange-rate exposure by locking in the future currency conversion using a forward contract",
-    "The investor does not convert currencies",
-    "The investor is guaranteed to earn more than on a domestic investment"
+    "The proceeds are converted back at a forward rate locked in when investing",
+    "The proceeds are converted back at the spot rate on the maturity date",
+    "The proceeds are converted back at today's spot rate, fixed when investing",
+    "The proceeds stay in foreign currency, so they never need converting back"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A forward contract locks in the rate at which the foreign investment's proceeds are converted back into the home currency."
   },
   {
@@ -301,12 +301,12 @@ window.DECK = {
    "type": "mcq",
    "q": "An uncovered international investment differs from a covered investment primarily because:",
    "options": [
-    "It contains no foreign financial asset",
-    "It must involve borrowing",
-    "The future proceeds are converted using the future spot rate rather than a forward rate locked in today",
-    "It has no exchange-rate risk"
+    "Its proceeds are converted at the future spot rate, not a forward rate set today",
+    "Its proceeds are converted at a forward rate set today, not the future spot rate",
+    "It is funded by borrowing abroad, so it carries no exchange-rate risk at all",
+    "It holds domestic assets only, so no currency conversion is ever needed"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "The conversion is exposed to the future spot rate, which is unknown when the investment is made."
   },
   {
@@ -318,12 +318,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The forward premium on a foreign currency is based on:",
    "options": [
-    "The difference between domestic and foreign inflation",
-    "The proportionate difference between its forward exchange rate and current spot exchange rate",
-    "The difference between expected and actual future spot rates",
-    "Only the foreign country's interest rate"
+    "The proportionate gap between the currency's forward rate and its spot rate",
+    "The proportionate gap between the currency's expected and actual future spot rate",
+    "The proportionate gap between the home inflation rate and the foreign one",
+    "The proportionate gap between the bid and the offer on the currency's spot rate"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Forward premium = (F − S) / S, the proportionate difference between the current forward and spot values."
   },
   {
@@ -335,12 +335,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The spot rate is $1.00/SFr and the forward rate is $1.02/SFr. The Swiss franc is:",
    "options": [
-    "At a forward discount",
-    "At a forward premium",
-    "At uncovered interest parity",
-    "Depreciating by exactly 2% in the spot market"
+    "At a forward premium of 2%",
+    "At a forward discount of 2%",
+    "At a forward premium of 0.02%",
+    "At a forward discount of 0.02%"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The franc is worth more dollars forward ($1.02) than spot ($1.00): a 2% forward premium."
   },
   {
@@ -352,12 +352,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A U.S. investor compares a domestic investment with a covered British investment. The covered interest differential is positive in favour of Britain. This means:",
    "options": [
-    "The domestic investment provides the higher covered return",
-    "The British investment provides the higher covered return",
-    "The investor necessarily faces greater exchange-rate risk by investing in Britain",
-    "Covered interest parity already holds"
+    "The covered British return exceeds the US return",
+    "The US return exceeds the covered British return",
+    "The uncovered British return exceeds the US return",
+    "Covered interest parity holds between the two"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A positive covered interest differential means the covered foreign investment offers the higher return. It is covered, so there is no extra exchange-rate risk."
   },
   {
@@ -369,12 +369,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What is covered interest arbitrage?",
    "options": [
-    "Investing abroad while deliberately remaining exposed to exchange-rate risk",
-    "Exploiting a covered interest differential using spot and forward currency transactions together with investments or borrowing",
-    "Predicting future exchange rates and buying currency options",
-    "Investing only in currencies with high interest rates"
+    "Using spot and forward trades plus borrowing or investing to exploit a covered interest gap",
+    "Using spot trades plus borrowing or investing to exploit an uncovered interest gap",
+    "Using forward trades alone to profit from an expected change in the future spot rate",
+    "Using spot and forward trades to exploit a gap in one currency's price in two cities"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "It is essentially riskless as long as nobody defaults on the contracts."
   },
   {
@@ -386,10 +386,10 @@ window.DECK = {
    "type": "mcq",
    "q": "British 90-day rates are 4% and U.S. 90-day rates are 3%. The pound has no forward premium or discount. What opportunity exists?",
    "options": [
-    "Covered investment in Britain offers a higher return",
-    "Covered investment in the United States offers a higher return",
-    "Both investments necessarily earn exactly the same return",
-    "The pound must immediately appreciate in the spot market"
+    "Covered investment in Britain beats the US by about 1 point",
+    "Covered investment in the US beats Britain by about 1 point",
+    "Both earn the same once the forward cover is included",
+    "Covered investment in Britain beats the US by about 4 points"
    ],
    "correct": 0,
    "explain": "Britain pays 4% vs 3%, with no currency gain or loss on the forward: a 1 percentage-point covered advantage."
@@ -403,12 +403,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Under covered interest parity, if the British interest rate is higher than the comparable U.S. rate, the pound should generally:",
    "options": [
-    "Trade at a forward premium sufficient to reinforce the interest advantage",
     "Trade at a forward discount that offsets the interest advantage",
-    "Have identical spot and forward exchange rates",
-    "Appreciate in the future by exactly the interest differential"
+    "Trade at a forward premium that adds to the interest advantage",
+    "Trade at a forward premium that offsets the interest advantage",
+    "Trade at equal spot and forward rates, keeping the advantage"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The forward discount on the pound offsets the higher British rate, removing the arbitrage opportunity."
   },
   {
@@ -420,12 +420,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Many investors exploit a covered interest arbitrage opportunity by moving funds from U.S. investments into British investments. Which pressures should occur?",
    "options": [
-    "U.S. interest rates fall and British interest rates rise",
-    "U.S. interest rates rise and British interest rates fall",
-    "Both countries' interest rates must rise",
-    "Neither country's interest rate is affected"
+    "US interest rates rise and British interest rates fall",
+    "US interest rates fall and British interest rates rise",
+    "Both countries' interest rates rise together",
+    "Both countries' interest rates fall together"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Funds leaving the U.S. push U.S. rates up; funds flowing into British assets push British rates down, closing the differential."
   },
   {
@@ -437,10 +437,10 @@ window.DECK = {
    "type": "mcq",
    "q": "What is the key difference between covered interest parity (CIP) and uncovered interest parity (UIP)?",
    "options": [
-    "CIP uses the current forward exchange rate, while UIP involves the expected future spot exchange rate",
-    "CIP uses the expected future spot rate, while UIP uses the forward rate",
-    "UIP eliminates exchange-rate risk whereas CIP does not",
-    "There is no difference; they are two names for the same relationship"
+    "CIP uses the current forward rate; UIP uses the expected future spot rate",
+    "CIP uses the expected future spot rate; UIP uses the current forward rate",
+    "CIP uses the current spot rate; UIP uses the current forward rate",
+    "CIP uses nominal interest rates; UIP uses real interest rates"
    ],
    "correct": 0,
    "explain": "CIP: forward rate (observable, locked in). UIP: expected future spot rate (unobservable, risk remains)."
@@ -454,12 +454,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why is uncovered interest parity more difficult to test empirically than covered interest parity?",
    "options": [
-    "Current spot exchange rates cannot be observed",
-    "Interest rates cannot be observed",
-    "Investors' expected future spot exchange rates cannot be directly observed",
-    "Forward exchange rates cannot be observed"
+    "Investors' expected future spot rates cannot be observed directly",
+    "Forward rates for most currencies are not reliably quoted",
+    "Interest rates cannot be compared properly across countries",
+    "Spot rates move too quickly to be measured precisely"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Spot rates, forward rates and market interest rates are observable; expectations are not."
   },
   {
@@ -471,12 +471,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which statement best reflects the empirical evidence in Chapter 18?",
    "options": [
-    "Both covered and uncovered interest parity always hold exactly",
-    "CIP has generally held relatively closely for major currencies with liberalized capital flows (with larger deviations in crises and under newer banking constraints); UIP holds much less tightly",
-    "Uncovered interest parity performs better empirically than covered interest parity",
-    "Neither relationship has any empirical usefulness"
+    "CIP held closely for major currencies (less so in crises); UIP holds much less tightly",
+    "UIP held closely for major currencies (less so in crises); CIP holds much less tightly",
+    "Both held closely for major currencies, and neither widened during the crises",
+    "CIP held closely only for emerging currencies; UIP held closely for major ones"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "CIP is close for major currencies; UIP is a rougher empirical approximation."
   },
   {
@@ -618,12 +618,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The balance of payments records economic transactions between:",
    "options": [
-    "A country's citizens and foreign citizens, by nationality",
-    "Residents of a country (households and firms, whatever their nationality) and the rest of the world",
-    "Only the government of a country and foreign governments",
-    "Only firms that export goods and the rest of the world"
+    "Residents of the country (whatever their nationality) and the rest of the world",
+    "Citizens of the country (wherever they live) and the citizens of other countries",
+    "The country's government and the governments of the rest of the world",
+    "Residents of the country and the rest of the world, for trade in goods only"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Residency, not nationality, decides what is recorded: a foreign-owned firm resident in the country counts as a resident."
   },
   {
@@ -635,12 +635,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In the balance of payments, a credit (+) entry is recorded for:",
    "options": [
-    "An item for which the country must pay a foreigner, creating demand for foreign currency",
-    "An item for which the country must be paid, creating a supply of foreign currency",
-    "Any purchase of a foreign asset by a resident",
-    "Any import of goods or services"
+    "An item the country is paid for, creating a supply of foreign currency",
+    "An item the country must pay for, creating a supply of foreign currency",
+    "An item the country is paid for, creating a demand for foreign currency",
+    "An item the country must pay for, creating a demand for foreign currency"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A credit is anything the country gets paid for (exports, selling assets to foreigners); it sets up a payment into the country and so a supply of foreign currency. Debits create demand for foreign currency."
   },
   {
@@ -652,12 +652,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which of these is recorded in the capital account (not the current or financial account)?",
    "options": [
-    "Exports of services",
-    "Dividends received from foreign shares",
-    "The sale of a patent or trademark to a foreign firm",
-    "A resident buying foreign government bonds"
+    "Selling a patent to a foreign firm",
+    "Selling consulting services to a foreign firm",
+    "Receiving dividends from a foreign firm",
+    "Buying bonds issued by a foreign firm"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "The capital account records capital transfers and acquisitions/disposals of non-produced, non-financial assets such as patents, trademarks and copyrights. Dividends are primary income (current account); bonds are the financial account."
   },
   {
@@ -669,10 +669,10 @@ window.DECK = {
    "type": "mcq",
    "q": "The current account includes:",
    "options": [
-    "Net exports of goods and services, net primary income and net current transfers",
-    "Only exports and imports of goods",
-    "Flows of financial assets and official reserves",
-    "Capital transfers such as debt forgiveness"
+    "Net exports of goods and services, net primary income and net transfers",
+    "Net exports of goods and services, net capital transfers and net reserves",
+    "Net exports of goods only, net primary income and net portfolio flows",
+    "Net exports of goods and services, net direct investment and net transfers"
    ],
    "correct": 0,
    "explain": "Current account = net exports (goods & services) + net primary income (income, interest, dividends) + net current transfers (no counterpart, private or public)."
@@ -686,10 +686,10 @@ window.DECK = {
    "type": "mcq",
    "q": "A US resident imports a $1,000 fax machine from Olivetti, which deposits the check in a US bank. How is this recorded in the US balance of payments?",
    "options": [
-    "Current account −$1,000; financial account +$1,000 (US asset sale)",
+    "Current account −$1,000; financial account +$1,000",
     "Current account +$1,000; financial account −$1,000",
     "Capital account −$1,000; financial account +$1,000",
-    "Only the current account changes, by −$1,000"
+    "Current account −$1,000; capital account +$1,000"
    ],
    "correct": 0,
    "explain": "Double entry: the import is a current-account debit, and the bank deposit now owned by Olivetti is a US asset sold to a foreigner, a financial-account credit."
@@ -703,12 +703,12 @@ window.DECK = {
    "type": "mcq",
    "q": "US banks forgive a $5,000 debt owed by the government of Bygonia. How is this recorded in the US balance of payments?",
    "options": [
+    "Capital account −$5,000; financial account +$5,000",
     "Current account −$5,000; financial account +$5,000",
-    "Capital account −$5,000 (transfer payment); financial account +$5,000 (reduction in claims on Bygonia)",
-    "Financial account −$5,000; capital account +$5,000",
-    "It is not recorded because no money changes hands"
+    "Capital account +$5,000; financial account −$5,000",
+    "Current account −$5,000; capital account +$5,000"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Debt forgiveness is a capital transfer (capital account debit); the banks' claims on Bygonia fall, which counts as a US asset sale (financial account credit)."
   },
   {
@@ -720,12 +720,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Interest and dividends earned on a country's foreign assets are recorded in:",
    "options": [
-    "The financial account, together with the principal",
-    "The capital account",
-    "The current account (primary income)",
-    "Official reserves"
+    "The current account, as primary income",
+    "The financial account, with the principal",
+    "The capital account, as capital transfers",
+    "The current account, as secondary income"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "The financial account reports only the principal amounts of assets traded; the earnings on them go in the current account."
   },
   {
@@ -737,12 +737,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which transaction is a financial inflow (credit) for the US?",
    "options": [
-    "A US resident buys shares of a foreign company",
     "A foreign resident increases her holdings of US bonds",
-    "A US bank lends to a foreign firm",
-    "A foreign resident sells US bonds she owned"
+    "A US resident increases his holdings of foreign shares",
+    "A US bank increases its lending to a foreign firm",
+    "A foreign resident reduces her holdings of US bonds"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Foreigners buying domestic assets means the country receives money: a credit. Residents buying foreign assets, or foreigners selling domestic assets, are debits (outflows)."
   },
   {
@@ -754,12 +754,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Since national saving S = I_d + I_f, a country's current account balance equals:",
    "options": [
+    "National saving minus domestic investment",
     "Domestic investment minus national saving",
-    "National saving minus domestic investment (net foreign investment)",
-    "Government saving minus private saving",
-    "Exports minus domestic investment"
+    "Private saving minus government saving",
+    "National saving minus government spending"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "CA = I_f = S − I_d: the part of national saving not invested at home is lent abroad. A surplus makes the country a net lender to the rest of the world."
   },
   {
@@ -771,12 +771,12 @@ window.DECK = {
    "type": "mcq",
    "q": "With national expenditure E = C + I_d + G, the current account is approximately:",
    "options": [
-    "Y + E",
+    "Y − E",
     "E − Y",
-    "Y − E, i.e. X − M",
-    "C − G"
+    "Y − C − G",
+    "C + I − Y"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "From Y = E + X − M, CA ≈ X − M = Y − E: the gap between national product and national spending."
   },
   {
@@ -788,10 +788,10 @@ window.DECK = {
    "type": "mcq",
    "q": "A country wants to reduce its current account deficit but its GDP (Y) cannot rise much. By CA ≈ Y − E, what has to happen?",
    "options": [
-    "National expenditure E must fall (e.g. fewer imports, more exports)",
-    "National expenditure E must rise",
-    "Official reserves must rise",
-    "Nothing: the current account is always balanced"
+    "National spending E must fall relative to output",
+    "National spending E must rise relative to output",
+    "Domestic investment must rise relative to saving",
+    "National saving must fall relative to investment"
    ],
    "correct": 0,
    "explain": "Reducing a CA deficit means raising Y relative to E; if Y can't rise much, E must fall."
@@ -805,12 +805,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The official settlements (overall) balance B = CA + FA (private financial account). If B is in surplus, then:",
    "options": [
-    "The country's official reserve assets fall",
-    "The country accumulates official reserve assets (or foreign official holdings of its assets fall)",
-    "The current account must also be in surplus",
-    "The financial account must be in deficit"
+    "Its official reserves rise (or foreign official claims on it fall)",
+    "Its official reserves fall (or foreign official claims on it rise)",
+    "Its current account must be in surplus by the same amount",
+    "Its private financial account must be in deficit by that amount"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "B + OR = 0, so any overall surplus is matched by official reserve flows: the country's reserves rise or foreign official holdings of its assets fall. A deficit is the reverse."
   },
   {
@@ -839,12 +839,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which pair of terms describes flows rather than stocks?",
    "options": [
-    "Creditor / debtor",
     "Lender / borrower",
-    "Net international investment position",
-    "Stock of foreign assets"
+    "Creditor / debtor",
+    "Asset / liability",
+    "Investor / issuer"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A nation is a lender or borrower according to its current account over a period (flows), and a creditor or debtor according to its net stock of foreign assets (stocks), recorded in the international investment position."
   },
   {
@@ -873,12 +873,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why does the balance of payments separate official international reserves from private financial flows?",
    "options": [
-    "Because official reserves are not real assets",
-    "To focus on the monetary task of regulating currency values",
-    "Because official reserves are always in surplus",
-    "Because all government assets are counted as reserves"
+    "To show how monetary authorities act on the currency's value",
+    "To show how much the government owns abroad in total",
+    "To keep all government flows out of the financial account",
+    "To show how much gold the private sector holds abroad"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Official reserves are money-like assets held by monetary authorities and accepted between them; separating them shows how the authorities act on the currency's value. Non-monetary government assets stay in the private category."
   },
   {
@@ -907,12 +907,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The pound moves from $1.50 to $1.25. What happens to the dollar price of a £50 sweater, with UK prices unchanged?",
    "options": [
-    "It rises from $75.00 to $87.50",
     "It falls from $75.00 to $62.50",
-    "It stays at $75.00",
-    "It falls from $75.00 to $40.00"
+    "It rises from $75.00 to $87.50",
+    "It falls from $75.00 to $60.00",
+    "It rises from $62.50 to $75.00"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "£50 × $1.25 = $62.50. The pound has depreciated, so UK exports get cheaper for Americans."
   },
   {
@@ -924,12 +924,12 @@ window.DECK = {
    "type": "mcq",
    "q": "An appreciation of a country's currency, other things equal:",
    "options": [
-    "Lowers the relative price of its exports and raises the relative price of its imports",
-    "Raises the relative price of its exports and lowers the relative price of its imports",
-    "Leaves relative prices unchanged",
-    "Raises the prices of both its exports and imports"
+    "Raises the relative price of its exports and lowers that of its imports",
+    "Lowers the relative price of its exports and raises that of its imports",
+    "Raises the relative price of both its exports and its imports",
+    "Lowers the relative price of both its exports and its imports"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Appreciation makes exports dearer for foreigners and imports cheaper at home; depreciation does the reverse."
   },
   {
@@ -958,10 +958,10 @@ window.DECK = {
    "type": "mcq",
    "q": "The US dollar is on one side of about 88% of all FX trades (April 2019), and currency shares add up to 200%. Why?",
    "options": [
-    "The dollar is a vehicle currency, and each trade involves two currencies",
-    "US law requires FX trades to settle in dollars",
-    "Only US banks are allowed to deal in foreign exchange",
-    "The figures are double-counted by mistake"
+    "The dollar is a vehicle currency, and every trade involves two currencies",
+    "The dollar is the only currency allowed for settling interbank FX trades",
+    "Most FX trades are US imports and exports, each counted twice in the data",
+    "The dollar is a safe-haven currency, and every trade is reported twice"
    ],
    "correct": 0,
    "explain": "Banks trading francs for yen usually go via the dollar, which is cheaper than finding a direct counterparty. A vehicle currency denominates contracts between parties who don't live in the issuing country. Each trade has two currencies, so shares sum to 200%."
@@ -975,12 +975,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Average daily global FX trading in April 2019, and the largest trading location, were:",
    "options": [
-    "$600 billion; the United States",
     "$6.6 trillion; the United Kingdom",
-    "$6.6 trillion; Japan",
+    "$600 billion; the United States",
+    "$6.6 trillion; the United States",
     "$1.37 trillion; the United Kingdom"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Daily trading grew from $600bn (1989) to $6.6tn (2019). By location: UK $3.58tn, US $1.37tn, Japan $376bn per day."
   },
   {
@@ -992,12 +992,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A euro sells for $1.10 in New York and $1.20 in London. What does arbitrage do?",
    "options": [
-    "Nothing, because the markets are in different countries",
     "Traders buy euros in New York and sell them in London until the gap closes",
-    "Traders buy euros in London and sell them in New York",
-    "The central bank must intervene to close the gap"
+    "Traders buy euros in London and sell them in New York until the gap closes",
+    "Traders buy dollars in New York and hold them until the London price falls",
+    "Central banks in both cities intervene until the two prices are equal"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Buy where it's cheap, sell where it's dear: €1m bought for $1.1m and sold for $1.2m earns $100,000. The extra demand in New York and supply in London close the gap within moments."
   },
   {
@@ -1111,12 +1111,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Other things equal, a rise in the euro interest rate R€:",
    "options": [
-    "Appreciates the dollar against the euro",
     "Depreciates the dollar against the euro (E in $/€ rises)",
-    "Has no effect on the exchange rate",
-    "Lowers the expected future exchange rate"
+    "Appreciates the dollar against the euro (E in $/€ falls)",
+    "Depreciates the euro against the dollar (E in $/€ falls)",
+    "Leaves E unchanged until the dollar rate R$ also adjusts"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Higher R€ shifts the euro-return schedule right; the new equilibrium has more dollars per euro. A rise in R$ does the opposite, and a rise in Eᵉ works like a rise in R€."
   },
   {
@@ -1162,12 +1162,12 @@ window.DECK = {
    "type": "mcq",
    "q": "USDJPY carry trade: borrow yen at 1.25% and invest in dollars at 3.75%. Roughly what USDJPY move would wipe out the carry?",
    "options": [
-    "A 2.5% rise in USDJPY",
     "A 2.5% fall in USDJPY (yen appreciates)",
-    "A 5% fall in USDJPY",
-    "Any change at all"
+    "A 2.5% rise in USDJPY (yen depreciates)",
+    "A 5% fall in USDJPY (yen appreciates)",
+    "A 1.25% fall in USDJPY (yen appreciates)"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Carry ≈ 3.75% − 1.25% = 2.5%. Return ≈ carry + (E₁ − E₀)/E₀, so a USDJPY decline of about 2.5% eliminates it; a rise adds to the return."
   },
   {
@@ -1179,12 +1179,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Denmark keeps the krone inside a ±2.25% band around its euro parity, under ERM II. This is an example of:",
    "options": [
-    "A freely floating currency",
-    "A par value defended within a band by official intervention",
-    "A currency union",
-    "Exchange controls"
+    "A par value defended within a band by intervention",
+    "A free float with occasional heavy intervention",
+    "A currency union with a single central bank",
+    "A peg enforced through exchange controls"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Officials declare a par value and hold the rate in a narrow band (tighter than ERM II's formal ±15%) by intervening; intervention is an official-reserves entry in the BoP financial account."
   },
   {
@@ -1196,12 +1196,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In the market for pounds, an American buying pounds to pay for UK exports is recorded in the UK balance of payments as:",
    "options": [
-    "A debit",
-    "A credit",
-    "An official reserve transaction",
-    "Nothing, since it's a US transaction"
+    "A credit, since the UK receives payment",
+    "A debit, since the UK supplies pounds",
+    "A credit in the UK financial account",
+    "An official reserve transaction"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Demand for £ comes from foreigners buying UK goods or assets: each purchase of £ is a credit in the UK BoP. UK residents selling £ for $ are debits."
   },
   {
@@ -1231,9 +1231,9 @@ window.DECK = {
    "q": "Harris says every market answers three questions: when can you trade, how is your trade matched, and what do you know while trading. These correspond to:",
    "options": [
     "Trading sessions, execution systems, market information systems",
-    "Brokers, dealers, exchanges",
-    "Spot, forward, swap",
-    "Weak, semistrong, strong efficiency"
+    "Trading sessions, clearing systems, market regulation systems",
+    "Order types, execution systems, market surveillance systems",
+    "Trading hours, settlement systems, market information systems"
    ],
    "correct": 0,
    "explain": "Timing → trading sessions; matching → execution systems; information → market information systems."
@@ -1247,12 +1247,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In a call market:",
    "options": [
-    "Trades execute the moment a buyer and seller agree",
-    "Orders accumulate and are all executed at once, at the single price that matches the most buyers and sellers",
-    "A dealer quotes bid and ask prices continuously",
-    "A broker searches for a counterparty"
+    "Orders accumulate and all execute at once, at one price matching the most traders",
+    "Orders execute one by one, as soon as a buyer and a seller agree on a price",
+    "Orders accumulate, then a dealer fills each one at its own quoted price",
+    "Orders accumulate, then a broker searches for a counterparty for each one"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Like pari-mutuel betting: bets are placed in advance and the odds are set for everyone when the window closes."
   },
   {
@@ -1264,12 +1264,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What is the main trade-off between call and continuous markets?",
    "options": [
-    "Call markets win on flexibility; continuous markets win on price discovery",
     "Call markets win on price discovery; continuous markets win on flexibility",
-    "Call markets are cheaper; continuous markets are more transparent",
-    "There is no trade-off"
+    "Call markets win on flexibility; continuous markets win on price discovery",
+    "Call markets win on transparency; continuous markets win on low costs",
+    "Call markets win on low costs; continuous markets win on transparency"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "In a call every order is in before the price is set, so it reflects all demand at once; continuous trading lets you trade exactly when you need to. That's why continuous markets open with a single call."
   },
   {
@@ -1281,12 +1281,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What is the essential difference between a broker and a dealer?",
    "options": [
-    "A broker sets prices; a dealer never does",
-    "A broker never risks own capital or becomes the counterparty; a dealer trades for its own account",
-    "A dealer works only in call markets",
-    "There is no difference"
+    "A broker finds counterparties without risking capital; a dealer trades for itself",
+    "A dealer finds counterparties without risking capital; a broker trades for itself",
+    "A broker quotes bid and ask prices; a dealer only matches customer orders",
+    "A broker works only on exchange floors; a dealer works only over the phone"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A broker searches for a counterparty for you (real estate, large blocks); a dealer is the counterparty and profits from the bid-ask spread, like a bookmaker."
   },
   {
@@ -1298,12 +1298,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In an order-driven market, sell limit orders sit at $50.10, $50.05 and $50.02, and buy orders at $50.00 and $49.95. A new buy order at $50.02 arrives. What happens?",
    "options": [
-    "It waits in the book behind $50.00",
     "It executes immediately against the $50.02 sell order",
-    "It executes at $50.10",
-    "A dealer must take the other side"
+    "It waits in the book behind the $50.00 buy order",
+    "It executes immediately against the $50.10 sell order",
+    "It executes at $50.01, halfway between the best orders"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "It matches the best (lowest) sell order instantly. Precedence rules decide who trades with whom; pricing rules decide at what price."
   },
   {
@@ -1315,12 +1315,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which description of NYSE and Nasdaq is right?",
    "options": [
-    "Both are pure dealer markets",
-    "Both are pure call markets",
-    "Both are hybrids: NYSE is mostly order-driven with designated market makers; Nasdaq began as a dealer market and now displays public limit orders",
-    "Both are brokered markets"
+    "Both are hybrids: NYSE mostly order-driven, Nasdaq mostly dealer-based",
+    "Both are hybrids: NYSE mostly dealer-based, Nasdaq mostly order-driven",
+    "Both are pure order-driven markets with fully automated matching",
+    "Both are pure dealer markets in which public orders never interact"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Most real markets are hybrids of the quote-driven, order-driven and brokered models."
   },
   {
@@ -1332,12 +1332,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Pre-trade transparency means:",
    "options": [
-    "Traders learn trade prices only after trades happen",
     "Traders can see quotes and orders before a trade happens",
-    "Regulators see all trades",
-    "Prices are published with a 15-minute delay"
+    "Traders can see trade prices only after a trade happens",
+    "Regulators can see all quotes and orders before trading",
+    "Traders can see who is behind each order before trading"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Pre-trade (ex ante) = quotes and orders visible beforehand; post-trade (ex post) = trades reported afterwards. A market can have one without the other."
   },
   {
@@ -1349,12 +1349,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why do large US investment banks make noticeably more money trading bonds than stocks?",
    "options": [
-    "Bonds are riskier",
     "Bond markets are less transparent, which favours dealers",
-    "Bonds trade only in call markets",
-    "Stock trading is taxed"
+    "Bond markets are more transparent, which favours dealers",
+    "Bond trades are larger, so dealers charge higher fees",
+    "Bonds carry more default risk, so spreads must be wider"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "OTC corporate and municipal bonds are fairly opaque, and less transparency means more profit for dealers. US equities and options are transparent both pre- and post-trade."
   },
   {
@@ -1366,12 +1366,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Fundamental value is best defined as:",
    "options": [
-    "The last traded price",
     "The risk-adjusted expected present value of all future cash flows",
-    "The book value of the firm",
-    "The average of bid and ask"
+    "The price at which the instrument last traded in the market",
+    "The accounting book value of the firm's assets minus liabilities",
+    "The present value of the cash flows expected over the next year"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Market value is an observable fact; fundamental value is always an uncertain estimate. Markets exist to close the gap."
   },
   {
@@ -1400,12 +1400,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The most common mistake of news traders is:",
    "options": [
-    "Trading too slowly",
     "Trading on stale information already reflected in prices",
-    "Using too many economists",
-    "Never trading on public news"
+    "Trading too slowly on new public information",
+    "Overestimating the direction of the price change",
+    "Trading on inside information obtained from managers"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Pseudo-informed traders think they are informed but trade on news already in the price. News traders usually get the direction right but misjudge the size."
   },
   {
@@ -1417,12 +1417,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why are value traders typically slow traders?",
    "options": [
-    "They use only technical analysis",
-    "Pyramid-shaped organisations with layers of review check that assumptions are comparable and estimates unbiased",
-    "They are not allowed to trade on news",
-    "They only trade in call markets"
+    "Layers of review check that analysts' assumptions are consistent",
+    "Regulations require them to wait for public announcements",
+    "They trade only in call markets that open once a day",
+    "They wait for technical signals to confirm their estimates"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The research and oversight take time. Because they know values well, value traders act as liquidity providers of last resort."
   },
   {
@@ -1434,12 +1434,12 @@ window.DECK = {
    "type": "mcq",
    "q": "According to Harris, the most profitable informed traders are:",
    "options": [
-    "Fast and aggressive",
     "Precise and orthogonal: right exactly when others are not",
-    "Those using the same information as everyone else",
-    "Those who trade only with other informed traders"
+    "Fast and aggressive: first to trade on public information",
+    "Precise and correlated: right when everyone else is right",
+    "Patient and stealthy: always splitting orders into small pieces"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Traders using the same information reach the same estimates; uncorrelated (orthogonal) estimates are worth more. There is usually a trade-off between precision and orthogonality."
   },
   {
@@ -1468,12 +1468,12 @@ window.DECK = {
    "type": "mcq",
    "q": "An informed trader has a large order and the information will soon become public. Which execution strategy fits, and what is its cost?",
    "options": [
-    "Stealth trading; it risks the edge leaking before the order is done",
-    "Aggressive trading; a large sudden order signals information and moves the price against the trader",
-    "Stealth trading; it signals information to the market",
-    "Aggressive trading; it has no cost"
+    "Aggressive trading; its large orders signal information and move the price",
+    "Stealth trading; its small orders risk the edge leaking before completion",
+    "Aggressive trading; its large orders delay execution until the news is out",
+    "Stealth trading; its small orders signal information and move the price"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Racing public release calls for speed (aggressive), at the cost of market impact. Stealth trading splits the order to hide in the noise, at the cost of execution risk."
   },
   {
@@ -1485,12 +1485,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Harris's resolution of the paradox \"if prices are informative, why trade?\" is:",
    "options": [
-    "Fundamental values are well known, so no one needs to trade",
-    "Prices aren't always fully informative: uninformed traders keep pushing them slightly away from fundamental value, leaving profit for informed traders",
-    "Informed traders trade only for liquidity reasons",
-    "Regulators require trading"
+    "Prices aren't always informative, since uninformed trades push them off value",
+    "Prices are always informative, so informed traders trade only for liquidity",
+    "Fundamental values are well known, so trading is mainly between the uninformed",
+    "Informed traders profit only from each other, since the uninformed stop trading"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The first explanation (values well known) is weak because values change constantly."
   },
   {
@@ -1502,12 +1502,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why do technical trading strategies tend to fade in efficient markets?",
    "options": [
-    "Technical traders are banned",
-    "When value and news traders notice others profiting from their mistakes, they adjust, and the pattern disappears",
-    "Patterns in prices are always real and persistent",
-    "Technical traders only trade in call markets"
+    "Informed traders learn from their mistakes, so the patterns disappear",
+    "Regulators ban strategies that exploit patterns, so traders stop using them",
+    "Patterns only exist in call markets, which are becoming less common",
+    "Technical traders all use the same charts, so their trades cancel out"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Information-oriented technical traders pick up what value and news traders leave behind, but those traders learn. And our eyes see patterns where none exist."
   },
   {
@@ -1519,12 +1519,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which is NOT a benefit of public information listed by Harris?",
    "options": [
-    "Prices reflect information faster",
-    "It lowers the cost of being an informed trader",
-    "It increases the profits informed traders make from uninformed traders",
-    "Prices can become more informative still"
+    "It raises informed traders' profits from the uninformed",
+    "It makes prices reflect information more quickly",
+    "It lowers the cost of becoming an informed trader",
+    "It allows prices to become more informative still"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Public information decreases informed traders' profits from the uninformed. That's why markets require firms to report and governments run statistical agencies."
   },
   {
@@ -1536,12 +1536,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In an open-book market:",
    "options": [
-    "Only the single best bid and offer are shown",
     "The entire limit order book is visible to everyone",
-    "Orders are hidden from all outsiders",
-    "Only dealers can see the order book"
+    "Only the best bid and offer are visible to everyone",
+    "The entire order book is visible to members only",
+    "No orders are visible until after they execute"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Closed-book markets hide the book from outsiders; \"top of book\" shows only the best price, while a full open book shows every price level (depth)."
   },
   {
@@ -1673,12 +1673,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The BoP identity is written BP ≡ Current + Capital + Financial + EO = 0. What is EO?",
    "options": [
-    "Exports of oil",
-    "Errors and omissions (the statistical discrepancy)",
-    "Official reserves",
-    "Exchange-rate obligations"
+    "Errors and omissions",
+    "Exchange obligations",
+    "Equity outflows",
+    "Export orders"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Double-entry bookkeeping makes the BoP sum to zero; errors and omissions absorb measurement gaps (the US 2021 statistical discrepancy was $137bn)."
   },
   {
@@ -1690,10 +1690,10 @@ window.DECK = {
    "type": "mcq",
    "q": "Why is the current account only approximately equal to net exports X − M?",
    "options": [
-    "Because it also includes net primary income and net current transfers",
-    "Because it excludes services",
-    "Because it includes financial flows",
-    "Because exports are measured in foreign currency"
+    "It also includes net primary income and net transfers",
+    "It also includes net capital transfers and reserves",
+    "It also includes net purchases of foreign assets",
+    "It excludes services and covers goods trade only"
    ],
    "correct": 0,
    "explain": "CA = net exports + net primary income + net current transfers, so CA ≈ X − M = Y − E only when income and transfers are small."
@@ -1707,12 +1707,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In 2021 the US overall (official settlements) balance was about −$152bn. How was it financed, according to the course table?",
    "options": [
-    "By a fall in US official reserve assets of $152bn",
-    "Mainly by an increase in foreign official holdings of US assets (about +$153bn)",
-    "By the statistical discrepancy",
-    "It was not financed: the BoP did not balance"
+    "Mainly by foreign central banks adding US assets (~$153bn)",
+    "Mainly by the US selling its own reserve assets (~$152bn)",
+    "Mainly by the statistical discrepancy item (~$137bn)",
+    "Mainly by private foreign lending to the US (~$533bn)"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "B + OR = 0. A deficit is matched by a fall in the country's own reserves or by foreign officials accumulating its assets. For the US it was the latter, since foreign central banks hold dollar reserves."
   },
   {
@@ -1724,12 +1724,12 @@ window.DECK = {
    "type": "mcq",
    "q": "From the US international investment position table (1897–2021), when did the US go from net creditor to net debtor?",
    "options": [
+    "Between 1980 and 1994",
     "Between 1914 and 1930",
     "Between 1946 and 1960",
-    "Between 1980 and 1994",
-    "Only after 2010"
+    "Between 2008 and 2010"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Net position: +$296.9bn in 1980, −$110.3bn in 1994, −$18,101bn in 2021. Persistent current-account deficits (borrowing flows) turned the stock negative."
   },
   {
@@ -1741,12 +1741,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A dealer quotes EUR/USD 1.5474/84. What does this mean?",
    "options": [
-    "The dealer sells euros at 1.5474 and buys at 1.5484",
-    "The dealer buys euros at 1.5474 (bid) and sells at 1.5484 (offer); the spread is 10 pips",
-    "The spread is 84 pips",
-    "The exchange rate is exactly 1.5479"
+    "The dealer buys euros at 1.5474 and sells them at 1.5484: a 10-pip spread",
+    "The dealer sells euros at 1.5474 and buys them at 1.5484: a 10-pip spread",
+    "The dealer buys euros at 1.5474 and sells them at 1.5484: a 1-pip spread",
+    "The dealer buys euros at 1.5484 and sells them at 1.5474: an 84-pip spread"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Bid = the price the dealer pays for the base currency; offer = the price it sells at. The quote can move by 10 pips (e.g. from 1.5464/74) while the spread stays at 10 pips in normal conditions."
   },
   {
@@ -1758,12 +1758,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why do retail customers get a worse exchange rate than banks trading with each other?",
    "options": [
-    "Retail customers pay a different spot rate set by law",
-    "Interbank rates apply to trades of at least about $1 million; the gap on smaller trades is the bank's compensation",
-    "Banks are not allowed to profit from FX",
-    "Retail trades settle later"
+    "Interbank rates apply to trades of about $1m+; the gap on small trades pays the bank",
+    "Retail trades settle two days later, so they carry a higher interest charge",
+    "Retail customers must use the official rate, which central banks set lower",
+    "Banks pass on a fixed tax on retail FX trades that interbank trades avoid"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "In the ExxonMobil example the bank converts deposits at the quoted rate; smaller retail trades get less favourable rates."
   },
   {
@@ -1792,12 +1792,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Quotes: $1.20/€, €0.90/£ and $1.10/£. Starting with $1,000, which round trip makes a riskless profit, and about how much?",
    "options": [
-    "$ → £ → € → $, about $18.50",
     "$ → € → £ → $, about $18.50",
-    "None: the quotes are consistent",
-    "$ → € → £ → $, about $100"
+    "$ → £ → € → $, about $18.50",
+    "$ → € → £ → $, about $20.00",
+    "$ → £ → € → $, about $20.00"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The implied $/£ cross rate is 1.20 × 0.90 = $1.08, but the market pays $1.10, so the pound is dear: $1,000 → €833.33 → £925.93 → $1,018.52. Triangular arbitrage pushes the quotes back into line."
   },
   {
@@ -1809,12 +1809,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why does the course call the exchange rate an asset price?",
    "options": [
-    "Because only financial institutions trade currencies",
-    "Because it is the price of one country's money in terms of another, and the principles governing other asset prices (expected returns) also govern exchange rates",
-    "Because it is fixed by central banks",
-    "Because it equals the stock market index"
+    "Like other assets, its value depends on expected returns and expectations of its future level",
+    "Like other assets, it is traded only by banks, funds and other financial institutions",
+    "Like other assets, it is set mainly by central banks through official intervention",
+    "Like other assets, it moves one-for-one with the domestic stock market index"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Currency deposits are assets: savers compare their expected returns (interest + expected currency gain), risk and liquidity."
   },
   {
@@ -1826,12 +1826,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In Harris's Table 5-1, who provides liquidity in an order-driven market?",
    "options": [
-    "Dealers",
     "Public traders, matched by the trading rules and order book",
-    "Brokers",
-    "The central bank"
+    "Dealers, who must quote on both sides of the market",
+    "Brokers, who search for counterparties for their clients",
+    "Public traders, matched by brokers who arrange each trade"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Quote-driven: dealers. Order-driven: public traders via rules and the order book. Brokered: public traders, with a broker arranging the trade. Hybrid: a mix."
   },
   {
@@ -1860,12 +1860,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Besides standing limit orders, an order book can hold stop orders and market-if-touched orders. What is special about them?",
    "options": [
-    "They execute immediately at any price",
     "They stay inactive until a certain price is reached",
-    "They are visible only to dealers",
-    "They can only be placed at the open"
+    "They execute immediately at the best available price",
+    "They are visible only to dealers, not to the public",
+    "They can only be submitted during the opening call"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Knowing what others intend to do is valuable enough that some traders profit by trading ahead of order flow, one form of informed trading."
   },
   {
@@ -1877,12 +1877,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Soybean oil and soybean meal look like different products. Why might an arbitrageur trade them against each other?",
    "options": [
-    "They are traded on the same exchange",
-    "Their values depend on common fundamentals (weather, pests), so a price inconsistency between them can be exploited",
-    "They always have the same price",
-    "Arbitrageurs only trade identical instruments"
+    "Their values depend on common fundamentals such as weather and pests",
+    "They are traded on the same exchange with the same tick sizes",
+    "Their prices are fixed in a constant ratio by the exchange",
+    "They are identical instruments listed under different names"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Instruments are \"similar\" when their values share fundamentals. Arbitrageurs enforce the law of one price across them."
   },
   {
@@ -2098,12 +2098,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Same country: CA = +$119; residents increase holdings of foreign assets by $202 and foreigners increase holdings of its assets by $102 (both excluding reserves); statistical discrepancy +$4. What happens to its official reserves?",
    "options": [
+    "Reserves rise by $23 (official settlements surplus)",
     "Reserves fall by $23 (official settlements deficit)",
-    "Reserves rise by $23 (official settlements surplus of $23)",
-    "Reserves rise by $100",
-    "No change: the BoP always balances"
+    "Reserves rise by $100 (financial account deficit)",
+    "Reserves fall by $119 (current account surplus)"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "FA = −202 + 102 = −100. B = CA + FA + discrepancy = 119 − 100 + 4 = +23, so official reserves change by −23 in the accounts (a debit), meaning the country adds $23 to its reserve holdings."
   },
   {
@@ -2115,12 +2115,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Exports of goods and services $200, imports $160, income received $60, net transfers −$40. For which values of income paid to foreigners (P) is the country a net borrower?",
    "options": [
-    "P < 60",
     "P > 60",
+    "P < 60",
     "P > 40",
-    "Never: its goods and services balance is in surplus"
+    "P > 100"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "CA = 200 − 160 + 60 − P − 40 = 60 − P. Net borrower means CA < 0, so P > 60. The goods and services balance is +40 whatever P is. (Pugel problem 10.)"
   },
   {
@@ -2183,12 +2183,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A country with a current account surplus wants to reduce it. Would getting its people to save more and spend less help?",
    "options": [
-    "Yes, saving reduces the surplus",
-    "No: higher saving raises S − I_d (and Y − E), so the surplus grows",
-    "Only if the exchange rate is fixed",
-    "It has no effect on the current account"
+    "No: higher saving raises S − I_d, so the surplus grows",
+    "Yes: higher saving lowers S − I_d, so the surplus shrinks",
+    "Yes: lower spending reduces Y − E, so the surplus shrinks",
+    "No: saving affects investment, not the current account"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "CA = S − I_d ≈ Y − E. More saving and less spending widen the surplus. (Pugel problem 7.)"
   },
   {
@@ -2200,12 +2200,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which of these can finance a country's current account deficit?",
    "options": [
-    "Residents receiving dividends on their foreign shares",
-    "Foreign residents buying newly issued equity in the country's start-ups",
-    "Residents buying foreign government bonds",
-    "An increase in imports"
+    "Foreigners buying newly issued shares in the country's start-ups",
+    "Residents receiving dividends on shares they own in foreign firms",
+    "Residents buying newly issued bonds of foreign governments",
+    "Residents increasing their deposits held in foreign banks"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Financing means a financial inflow (credit outside the CA). Selling assets to foreigners or residents selling foreign assets finances the deficit; dividends are a current-account item. (Pugel problem 9.)"
   },
   {
@@ -2217,12 +2217,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A country's residents own $30bn of foreign bonds; its central bank holds $20bn of gold and $15bn of foreign-currency reserves; foreign firms own $40bn of direct investment there; foreigners own $25bn of its companies' bonds. Its international investment position is:",
    "options": [
-    "+$65bn: a creditor",
-    "−$65bn: a debtor",
     "Zero: neither creditor nor debtor",
-    "+$20bn: a creditor"
+    "+$65bn: a net creditor country",
+    "−$65bn: a net debtor country",
+    "+$20bn: a net creditor country"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "Assets 30 + 20 + 15 = 65; liabilities 40 + 25 = 65; net = 0. A CA surplus next year would make it a net creditor. (Pugel problem 12.)"
   },
   {
@@ -2234,12 +2234,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which assets count as official international reserves?",
    "options": [
-    "All government-owned assets abroad",
-    "Gold, foreign-exchange assets, the IMF reserve position and SDRs held by monetary authorities",
-    "Only gold",
-    "Any foreign asset held by residents"
+    "Gold, FX assets, the IMF reserve position and SDRs held by monetary authorities",
+    "Gold, FX assets, and all other foreign assets owned by any government agency",
+    "Gold, FX assets, and the foreign assets of residents' commercial banks",
+    "Gold and SDRs only, since FX assets are recorded in the financial account"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "\"Official\" means held by monetary-type officials, not all of government. Today most reserves are foreign-exchange assets (for the US: euro and yen; for others often dollars). SDRs are a reserve asset created by the IMF."
   },
   {
@@ -2268,12 +2268,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The US 2021 statistical discrepancy was a credit of $137bn. What does that tell you?",
    "options": [
-    "Debits were less fully measured than credits",
-    "Credit items were less fully measured than debits; the true unmeasured credits were probably even larger",
-    "The current account was overstated by $137bn",
-    "The US gained $137bn of reserves"
+    "Credits were less fully measured than debits, so some inflows were missed",
+    "Debits were less fully measured than credits, so some outflows were missed",
+    "The current account was overstated by $137bn through double counting",
+    "Official reserves rose by $137bn without being recorded as reserves"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The discrepancy is the net of errors and omissions on both sides. Pugel suspects undermeasured private capital inflows; in developing countries capital flight is another source."
   },
   {
@@ -2285,12 +2285,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A foreign investment in a bond or stock that does not give control of the enterprise is called:",
    "options": [
-    "Foreign direct investment",
     "International portfolio investment",
-    "An official reserve asset",
-    "A unilateral transfer"
+    "International direct investment",
+    "Official reserve asset holdings",
+    "Capital account asset transfers"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Direct investment = lending to or ownership in a foreign enterprise largely owned and controlled by the investor (usually a multinational). Portfolio investment = securities held as part of a diversified portfolio."
   },
   {
@@ -2302,12 +2302,12 @@ window.DECK = {
    "type": "mcq",
    "q": "According to Pugel, when did the US switch from net creditor to net debtor again?",
    "options": [
-    "Just before World War I",
-    "By early 1989, after the large 1980s current account deficits",
-    "In 2008",
-    "It has always been a net debtor"
+    "By early 1989, after the 1980s current account deficits",
+    "By early 1946, after the wartime current account deficits",
+    "By early 2008, after the 2000s current account deficits",
+    "By early 1914, before the First World War began"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A debtor before WWI, the US became the leading creditor after the war, peaked as a creditor at the end of 1980, and erased 60 years of creditor position in about 9 years."
   },
   {
@@ -2319,12 +2319,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Pugel's euro-crisis box: what did the international indicators of Greece, Portugal, Spain and Ireland show before the crisis?",
    "options": [
-    "Current account surpluses and positive investment positions",
-    "Growing CA deficits (Greece ~15% of GDP in 2008) and net international investment positions of −90% to −115% of GDP by 2009",
-    "Balanced current accounts but large reserve losses",
-    "Only fiscal deficits, with healthy external accounts"
+    "Growing CA deficits and investment positions near −100% of GDP",
+    "Growing CA surpluses and investment positions near +100% of GDP",
+    "Balanced current accounts but rapidly falling official reserves",
+    "Growing CA deficits but positive net investment positions"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Euro entry lowered interest rates and encouraged foreign borrowing to finance spending above income (E > Y). The US net foreign debt in 2009 was only 18% of GDP for comparison."
   },
   {
@@ -2336,12 +2336,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why did Mexico's goods and services balance jump to a surplus of more than 9% of GDP in 1983?",
    "options": [
-    "Exports boomed after a devaluation",
-    "It cut about two-thirds of its imports to pay interest and principal after the 1982 debt crisis",
-    "Oil prices tripled",
-    "It received large unilateral transfers"
+    "It cut about two-thirds of its imports to service its foreign debt",
+    "Its exports roughly tripled after a large devaluation of the peso",
+    "Oil prices tripled, raising the value of its exports sharply",
+    "It received large aid transfers after the 1982 debt crisis"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Exports did not grow. Between 1983 and 1987 Mexico ran CA surpluses, reducing its net foreign liabilities."
   },
   {
@@ -2353,12 +2353,12 @@ window.DECK = {
    "type": "mcq",
    "q": "\"A country whose assets are not held by others as reserves has an official settlements surplus, so its monetary authority must be decreasing its official reserves.\" Is this right?",
    "options": [
-    "Yes",
-    "No: a surplus is matched by an increase in its official reserve holdings",
-    "Only under floating rates",
-    "Only if the current account is in deficit"
+    "No: a surplus means its official reserve holdings increase",
+    "Yes: a surplus means its official reserve holdings decrease",
+    "Yes, but only if the country has a floating exchange rate",
+    "No: a surplus leaves its official reserve holdings unchanged"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "B + OR = 0. A surplus means a debit in the official reserves account, i.e. the authority accumulates reserve assets (typically by buying foreign currency in the FX market). (Pugel problem 4.)"
   },
   {
@@ -2370,12 +2370,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What is the difference between GNP and GDP?",
    "options": [
-    "GDP = GNP plus depreciation",
-    "GNP = GDP plus net receipts of factor income from the rest of the world",
-    "GNP measures output within the borders; GDP measures output of residents' factors",
-    "They are always identical"
+    "GNP = GDP plus net factor income received from abroad",
+    "GDP = GNP plus net factor income received from abroad",
+    "GNP = GDP minus depreciation of the capital stock",
+    "GNP = GDP plus net unilateral transfers from abroad"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "GDP measures production within a country's borders. The profits of a Spanish factory with British owners count in Spain's GDP but in Britain's GNP. Krugman uses GNP because it tracks national income more closely."
   },
   {
@@ -2404,12 +2404,12 @@ window.DECK = {
    "type": "mcq",
    "q": "How do you get from GNP to national income?",
    "options": [
-    "Add depreciation and subtract unilateral transfers",
-    "Subtract depreciation (giving NNP) and add net unilateral transfers",
-    "Subtract net factor income from abroad",
-    "Subtract government purchases"
+    "Subtract depreciation, then add net unilateral transfers",
+    "Add depreciation, then subtract net unilateral transfers",
+    "Subtract depreciation, then subtract net factor income",
+    "Subtract government purchases, then add net transfers"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Depreciation reduces capital owners' income; net unilateral transfers (e.g. foreign aid, pensions paid abroad) are income but not product. Krugman mostly treats GNP and national income as interchangeable."
   },
   {
@@ -2421,12 +2421,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Agraria produces 100 bushels of wheat: consumption 75 (55 wheat + 40 gallons of milk at 0.5 bushel each), investment 25, government 10, exports 10, imports 20. Its current account is:",
    "options": [
-    "+10",
     "−10",
-    "0",
-    "−20"
+    "+10",
+    "−20",
+    "−30"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "CA = EX − IM = 10 − 20 = −10. Domestic spending C + I + G = 110 exceeds output of 100, which is possible only by borrowing 10 from abroad."
   },
   {
@@ -2438,12 +2438,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In an open economy, national saving S = Y − C − G equals:",
    "options": [
-    "Investment only, as in a closed economy",
-    "Investment plus the current account (S = I + CA)",
-    "The government budget deficit",
-    "Exports minus imports"
+    "Domestic investment plus the current account",
+    "Domestic investment only, as in a closed economy",
+    "Domestic investment minus the current account",
+    "Domestic investment plus the budget deficit"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "An open economy can save by building domestic capital or by acquiring foreign wealth. A closed economy can only save by investing (S = I)."
   },
   {
@@ -2455,12 +2455,12 @@ window.DECK = {
    "type": "mcq",
    "q": "New Zealand builds a hydroelectric plant with materials imported from, and financed by, the US. Other things equal:",
    "options": [
-    "NZ saving must rise by the cost of the plant",
-    "NZ investment and its current account deficit both rise; NZ saving need not change",
-    "NZ's current account improves",
-    "Nothing is recorded because no goods are consumed"
+    "NZ investment and its CA deficit both rise; NZ saving need not change",
+    "NZ saving and investment both rise; its current account is unchanged",
+    "NZ investment rises and its CA improves; NZ saving need not change",
+    "NZ saving falls and its CA deficit rises; NZ investment is unchanged"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "From S = I + CA, investment can rise together with foreign borrowing. That is intertemporal trade: NZ imports present output and exports future output."
   },
   {
@@ -2472,12 +2472,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Krugman's equation S_p = I + CA + (G − T) says that private saving can be used for:",
    "options": [
-    "Only domestic investment",
-    "Domestic investment, acquiring foreign wealth (CA), and buying newly issued government debt (G − T)",
-    "Only financing the current account",
-    "Only government spending"
+    "Domestic investment, buying foreign wealth, and buying new government debt",
+    "Domestic investment, buying foreign wealth, and paying the government's taxes",
+    "Domestic investment only, since foreign wealth is bought by the government",
+    "Buying foreign wealth and government debt only, not domestic investment"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "National saving = private saving (Y − T − C) + government saving (T − G). A larger budget deficit absorbs private saving, other things equal."
   },
   {
@@ -2489,12 +2489,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In Krugman's presentation, the fundamental balance of payments identity is:",
    "options": [
+    "Current account + capital account = financial account",
     "Current account = financial account + capital account",
-    "Current account + capital account = financial account balance (net financial flows)",
-    "Current account − financial account = reserves",
-    "Capital account = current account"
+    "Financial account + capital account = official reserves",
+    "Current account − financial account = capital account"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Krugman records the financial account as net acquisition of foreign assets minus net incurrence of liabilities, so it is positive when residents accumulate net claims on foreigners. A CA deficit must be matched by negative net financial flows (net borrowing)."
   },
   {
@@ -2506,12 +2506,12 @@ window.DECK = {
    "type": "mcq",
    "q": "US 2019: current account −$480.22bn, capital account −$6.24bn, recorded net financial flows −$395.54bn. The statistical discrepancy is:",
    "options": [
-    "−$90.92bn",
     "+$90.92bn",
-    "+$486.46bn",
-    "0"
+    "−$90.92bn",
+    "+$84.68bn",
+    "−$486.46bn"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Required borrowing was 486.46 but measured borrowing only 395.54, so a balancing credit of 90.92 is added. Services and financial flows are the least reliably measured items."
   },
   {
@@ -2523,12 +2523,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A US dealer imports a $20,000 Nissan; Nissan sells the dollar check to the Bank of Japan for yen. How does this show up?",
    "options": [
-    "Only in Japan's accounts",
-    "A US current-account debit, matched by a US financial-account credit as foreign official reserves rise; it adds to the US official settlements deficit",
-    "A US capital-account debit",
-    "It improves the US official settlements balance"
+    "A US CA debit matched by a financial credit as foreign reserves rise",
+    "A US CA debit matched by a financial debit as US reserves rise",
+    "A US capital-account debit matched by a current-account credit",
+    "A US CA debit matched by a financial credit as US reserves fall"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Foreign central-bank purchases of dollar assets finance the US deficit. Had the Bank of Japan deposited the money through a London bank, the measured US BoP deficit would not rise, which shows the balance must be read with caution."
   },
   {
@@ -2557,12 +2557,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why did the US net international investment position fall by $1,376bn in 2019 when net financial flows were only −$395.5bn?",
    "options": [
-    "Statistical error",
-    "Valuation changes: price and exchange-rate changes on existing assets and liabilities, which the current account doesn't record",
-    "Because the capital account was large",
-    "Because official reserves fell"
+    "Valuation changes in asset prices and exchange rates on existing positions",
+    "A large capital-account deficit from debt forgiveness to other countries",
+    "A sharp fall in US official reserve assets during the year",
+    "Unrecorded current account deficits captured by the discrepancy"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The IIP was about −$11,050bn at end-2019, roughly half of GDP. With gross assets ~137% and liabilities ~188% of GDP, valuation effects are huge."
   },
   {
@@ -2574,12 +2574,12 @@ window.DECK = {
    "type": "mcq",
    "q": "About 70% of US foreign assets are in foreign currencies, all US liabilities are in dollars, and assets are ~137% of GDP. A 10% dollar depreciation changes US net foreign wealth by about:",
    "options": [
+    "+9.6% of GDP",
     "−9.6% of GDP",
-    "+9.6% of GDP (about $2tn)",
-    "+1.4% of GDP",
-    "0, since only flows matter"
+    "+7.0% of GDP",
+    "−13.7% of GDP"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "10% × 0.7 × 1.37 ≈ 9.6% of GDP, over 4 times the 2019 current account deficit. Liabilities don't change in dollars, while foreign-currency assets gain value."
   },
   {
@@ -2591,12 +2591,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why did Ireland's real GDP jump about 26% in 2015?",
    "options": [
-    "A boom in Irish factory output and employment",
-    "Multinationals relocating intellectual property to Irish subsidiaries to book profits at Ireland's 12.5% tax rate",
-    "A large devaluation",
-    "A surge in tourism"
+    "Multinationals moving intellectual property to Ireland to book profits there",
+    "A boom in Irish factory output and employment after joining the euro",
+    "A large devaluation of the Irish currency against the dollar",
+    "A surge in tourism and construction spending in Ireland"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "It was largely an accounting artifact of profit shifting. The IP counts as foreign direct investment, and its profits flow into Irish GDP without much new Irish production, which shows GDP's limits as a welfare measure."
   },
   {
@@ -2608,12 +2608,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The \"mystery of the missing deficit\": since 2004, the sum of all countries' measured current accounts has been:",
    "options": [
-    "Exactly zero, as it must be",
     "Persistently positive (missing debits)",
-    "Persistently negative (missing credits) ever since",
-    "Impossible to compute"
+    "Persistently negative (missing credits)",
+    "Exactly zero (as the identity requires)",
+    "Alternating each year (random errors)"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "World current accounts should sum to zero. Before 2004 the sum was negative (unreported investment income was suspected); since then it has been positive, possibly due to poorly measured service imports. It was ~$290bn in 2019."
   },
   {
@@ -2642,12 +2642,12 @@ window.DECK = {
    "type": "mcq",
    "q": "For standard large trades, a \"spot\" exchange in most currencies is actually delivered:",
    "options": [
-    "Instantly",
-    "Two working days after the deal (one day for USD/CAD and a few others)",
-    "In 30 days",
-    "At the end of the month"
+    "Two working days after the deal",
+    "On the same day as the deal",
+    "One week after the deal",
+    "Thirty days after the deal"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The forward rate, by contrast, is agreed today for exchange 30, 90 or 180 days (or more) ahead."
   },
   {
@@ -2659,12 +2659,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What form does most of the money traded in the foreign exchange market take?",
    "options": [
-    "Banknotes and coins",
     "Demand deposits in banks",
-    "Gold",
-    "Government bonds"
+    "Banknotes and coins",
+    "Short-term government bills",
+    "Central bank reserves"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "A British firm paying a US producer uses its sterling deposit; its bank uses its dollar deposit at a correspondent bank in New York to pay the US producer's bank."
   },
   {
@@ -2693,12 +2693,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Where is most foreign exchange trading done (2019)?",
    "options": [
-    "New York (43%)",
-    "London/UK (43%), then the US (17%)",
-    "Tokyo (25%)",
-    "Frankfurt (30%)"
+    "The UK (43%), then the US (17%)",
+    "The US (43%), then the UK (17%)",
+    "The UK (43%), then Japan (17%)",
+    "Singapore (43%), then the UK (17%)"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Then Singapore and Hong Kong (8% each), Japan (5%), Switzerland (3%). London is the centre even though the pound is involved in only ~13% of trades."
   },
   {
@@ -2727,12 +2727,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A US insurance company sells dollar bonds to buy pound-denominated bonds. In the FX market this is:",
    "options": [
-    "A supply of pounds",
-    "A demand for pounds and a supply of dollars (a US capital outflow)",
-    "An official intervention",
-    "A current-account transaction"
+    "A demand for pounds and a supply of dollars",
+    "A supply of pounds and a demand for dollars",
+    "A demand for pounds and a demand for dollars",
+    "A supply of pounds and a supply of dollars"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "US capital outflows and US imports create demand for foreign currency; US exports and capital inflows create supply of foreign currency (demand for dollars)."
   },
   {
@@ -2778,12 +2778,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Quotes: $0.01/yen, $0.20/krone and 25 yen/krone. Starting with $1, what does triangular arbitrage earn?",
    "options": [
-    "Nothing: the rates are consistent",
     "$0.25: buy krone with $, sell krone for yen, sell yen for $",
     "$0.25: buy yen with $, buy krone with yen, sell krone for $",
-    "$0.05"
+    "$0.20: buy krone with $, sell krone for yen, sell yen for $",
+    "$0.05: buy yen with $, buy krone with yen, sell krone for $"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The consistent cross rate is 0.20/0.01 = 20 yen/krone, but the market pays 25, so krone are dear in yen: $1 → 5 krone → 125 yen → $1.25. The pressure pushes the cross rate toward 20. (Pugel problem 8.)"
   },
   {
@@ -2795,12 +2795,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Bank A trades at $1.50 per Swiss franc; Bank B trades at 0.50 francs per dollar. Is there an arbitrage profit?",
    "options": [
-    "No, the quotes are the same",
-    "Yes: buy francs from A at $1.50 and sell them to B at $2.00, a $0.50 profit per franc",
-    "Yes: buy francs from B and sell to A",
-    "No, because they are different banks"
+    "Yes: buy francs from A at $1.50, sell them to B at $2.00",
+    "Yes: buy francs from B at $0.50, sell them to A at $1.50",
+    "Yes: buy francs from B at $2.00, sell them to A at $1.50",
+    "No: both banks value the franc at the same $1.50"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "0.50 SFr/$ means $2.00/SFr at Bank B. Arbitrage between the two would quickly close the gap. (Pugel problem 11.)"
   },
   {
@@ -2812,12 +2812,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The pound's par value is $2.00 with support at $1.98, but the market-clearing rate is $1.60. To defend the peg, British officials must:",
    "options": [
-    "Sell £50bn",
     "Buy £50bn, paying $99bn of reserves",
-    "Buy dollars with pounds",
-    "Do nothing: the market will return to $2.00"
+    "Sell £50bn, receiving $99bn of reserves",
+    "Buy £50bn, paying $80bn of reserves",
+    "Sell £50bn, receiving $80bn of reserves"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "They fill the gap between private supply and demand at $1.98 (£50bn × $1.98 = $99bn). An overvalued peg drains reserves and may not be sustainable. With an undervalued franc (Pugel's example), officials must instead sell francs and accumulate dollars."
   },
   {
@@ -2829,12 +2829,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why does the demand curve for pounds slope downward?",
    "options": [
-    "Because of central bank intervention",
-    "A cheaper pound makes British goods (e.g. a £50 sweater: $99 at $1.98, $80 at $1.60) cheaper for Americans, so they buy more and need more pounds",
-    "Because the supply of pounds is fixed",
-    "It slopes upward"
+    "A cheaper pound makes UK goods cheaper for Americans, who need more pounds",
+    "A cheaper pound makes US goods cheaper for Britons, who supply more pounds",
+    "A cheaper pound lowers UK interest rates, so investors need more pounds",
+    "A cheaper pound forces the Bank of England to buy more pounds itself"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The curve shifts right when US demand moves toward UK goods or US willingness to invest in the UK rises, raising the pound's value under floating."
   },
   {
@@ -2846,12 +2846,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A trader buys £10m at $1.2372 after a minute's shopping instead of accepting $1.2373. What has she gained for her bank?",
    "options": [
-    "$10",
-    "$100",
     "$1,000",
-    "$10,000"
+    "$100",
+    "$10,000",
+    "$1,237"
    ],
-   "correct": 2,
+   "correct": 0,
    "explain": "10,000,000 × $0.0001 = $1,000 in one minute. Interbank quotes apply to $1m+ trades, so tiny margins matter."
   },
   {
@@ -2863,12 +2863,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which group of currencies does Pugel list as fixing their exchange rate to the euro?",
    "options": [
-    "Hong Kong and Saudi Arabia",
     "Denmark, Serbia and former French colonies in Africa",
-    "Japan and the UK",
-    "Canada and Australia"
+    "Hong Kong, Saudi Arabia and the United Arab Emirates",
+    "Sweden, Norway and the former British colonies in Africa",
+    "Switzerland, Poland and the Czech Republic"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Hong Kong and Saudi Arabia peg to the US dollar; the dollar, euro, yen, pound, Canadian and Australian dollars and Swedish krona float against each other."
   },
   {
@@ -2897,12 +2897,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A haircut costs 135 rupees in Delhi and 15 Singapore dollars in Singapore. At 50 INR/SGD, what is the price of an Indian haircut in Singapore haircuts, and what happens if the rupee depreciates to 55 INR/SGD?",
    "options": [
-    "0.18; it rises to 0.20",
-    "0.18; it falls to about 0.16, so a Singapore haircut becomes relatively more expensive",
-    "5.6; it rises to 6.1",
-    "0.18; it is unchanged"
+    "0.18; falls to about 0.16, so Singapore haircuts get relatively dearer",
+    "0.18; rises to about 0.20, so Singapore haircuts get relatively cheaper",
+    "5.6; rises to about 6.1, so Singapore haircuts get relatively dearer",
+    "0.18; falls to about 0.16, so Singapore haircuts get relatively cheaper"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "135/50 = 2.70 SGD = 0.18 Singapore haircuts; at 55 INR/SGD, 135/55 = 2.45 SGD ≈ 0.16. A rupee depreciation makes Indian goods relatively cheaper. (Krugman problem 1.)"
   },
   {
@@ -2931,12 +2931,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Mexican and Indian interest rates are both 5%. India's rate rises to 10%, while the Mexican rate and the expected future rate (3.40 INR per peso) stay the same. The new equilibrium spot rate is about:",
    "options": [
-    "3.40 INR per peso",
     "3.24 INR per peso: the rupee appreciates today",
-    "3.57 INR per peso",
-    "3.06 INR per peso"
+    "3.57 INR per peso: the rupee depreciates today",
+    "3.40 INR per peso: the rate is unchanged today",
+    "3.06 INR per peso: the rupee appreciates today"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Interest parity: 5% + (3.40 − E)/E = 10%, so E = 3.40/1.05 ≈ 3.24. Equal rates initially mean the expected and current rates were equal. (Krugman problem 7.)"
   },
   {
@@ -2948,12 +2948,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Traders suddenly learn that dollar interest rates will fall in the near future; current rates don't change. Today the dollar:",
    "options": [
-    "Is unaffected until rates actually fall",
-    "Depreciates against the euro, because expected future depreciation of the dollar rises",
-    "Appreciates",
-    "Depreciates only if the ECB acts"
+    "Depreciates now, because its expected future value falls",
+    "Appreciates now, because current rates are unchanged",
+    "Stays unchanged until the interest rate actually falls",
+    "Depreciates later, on the day the rate actually falls"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Lower future dollar rates mean a weaker expected future dollar (higher Eᵉ in $/€), which raises the expected return on euro deposits today, so E rises now. (Krugman problem 8.)"
   },
   {
@@ -2965,12 +2965,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In 1979 the Fed announced it would do less to limit fluctuations in dollar interest rates. What does the asset approach predict for the dollar?",
    "options": [
-    "Less volatile exchange rates",
-    "More volatile exchange rates, since interest rates drive the asset market equilibrium",
-    "A permanently stronger dollar",
-    "No effect"
+    "More volatile exchange rates, as R$ swings shift the equilibrium",
+    "Less volatile exchange rates, as markets set R$ more freely",
+    "A permanently stronger dollar, as average R$ would rise",
+    "A permanently weaker dollar, as average R$ would fall"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "With R$ moving more, the equilibrium E moves more. The dollar's exchange rates did become more volatile after the change. (Krugman problem 13.)"
   },
   {
@@ -2982,12 +2982,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What distinguishes a currency futures contract from a forward contract?",
    "options": [
-    "A futures contract gives a right but not an obligation",
-    "A futures contract can be sold on an organized exchange before delivery, realizing a profit or loss right away; a forward must be fulfilled",
-    "Futures are only for spot delivery",
-    "There is no difference"
+    "A futures contract can be sold on an exchange before delivery; a forward must be kept",
+    "A futures contract gives a right but not an obligation; a forward is an obligation",
+    "A futures contract is customised by a bank; a forward is standardised on an exchange",
+    "A futures contract settles on the spot date; a forward settles on a later value date"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "An option gives the right but not the obligation to buy or sell at a set price up to expiry. All three, plus swaps, are derivatives."
   },
   {
@@ -2999,12 +2999,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In a forward contract, what is the \"value date\"?",
    "options": [
-    "The date the contract is signed",
-    "The future date on which the currencies are actually exchanged",
-    "The date the spot rate is set",
-    "The expiry date of an option"
+    "The future date on which the currencies are exchanged",
+    "The date on which the forward contract is signed",
+    "The date on which the forward rate is quoted publicly",
+    "The last date on which the contract can be cancelled"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "E.g. agreeing on April 1 to exchange £100,000 for $155,000 on May 1: May 1 is the value date and $1.55/£ the one-month forward rate."
   },
   {
@@ -3033,12 +3033,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In a carry trade, investors:",
    "options": [
-    "Borrow high-interest currencies and buy low-interest ones",
-    "Borrow low-interest \"funding\" currencies (e.g. yen) and invest in high-interest \"investment\" currencies (e.g. Australian dollars)",
-    "Hedge every position with forwards",
-    "Only trade spot"
+    "Borrow low-interest currencies (e.g. yen) and invest in high-interest ones",
+    "Borrow high-interest currencies and invest in low-interest ones (e.g. yen)",
+    "Borrow low-interest currencies (e.g. yen) and hedge them with forwards",
+    "Borrow high-interest currencies and hedge them with forward contracts"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Interest parity says it shouldn't pay systematically, yet it often has, until abrupt crashes: the Australian dollar fell from ¥100 to ¥65 between July and December 2008."
   },
   {
@@ -3050,12 +3050,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Investors expect the Australian dollar to appreciate 1% a year with 90% probability or crash 40% with 10% probability. What is the expected appreciation, and how likely is a crash within six years?",
    "options": [
-    "+0.5%; 10%",
     "−3.1% a year; about 47%",
-    "+1%; 0%",
-    "−4%; 100%"
+    "+0.5% a year; about 10%",
+    "−3.1% a year; about 10%",
+    "+0.5% a year; about 47%"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "0.9 × 1 − 0.1 × 40 = −3.1%, consistent with interest parity on average. But the chance of a crash in 6 years is 1 − 0.9⁶ ≈ 47%, so the strategy can look profitable for years before it crashes (Krugman's \"peso-problem\" logic)."
   },
   {
@@ -3067,12 +3067,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why do carry-trade crashes often hit during financial crises, making them especially painful?",
    "options": [
-    "Interest rates are always zero in crises",
-    "Abrupt currency moves come when other wealth is being lost and liquid cash is most valuable, forcing traders to sell other assets at a loss",
-    "Central banks forbid carry trades in crises",
-    "Funding currencies always depreciate in crises"
+    "Losses come when other wealth is falling and cash is scarce, forcing fire sales",
+    "Interest rates go to zero in crises, so funding costs jump for all carry traders",
+    "Central banks ban carry trades in crises, forcing traders to unwind at a loss",
+    "Funding currencies always weaken in crises, wiping out the interest earned"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Funding currencies tend to appreciate abruptly and investment currencies to crash (Brunnermeier, Nagel & Pedersen 2008). Build-ups of carry positions worry policymakers because they raise volatility and contagion risk."
   },
   {
@@ -3084,12 +3084,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Krugman explains the 43% rise of the dollar from its July 2011 low to April 2020 using the asset approach. Which statement fits the chapter's logic?",
    "options": [
-    "The exchange rate depends only on current trade flows",
-    "Because the exchange rate is an asset price, it responds immediately to news about future interest rates and expected future exchange rates",
-    "The dollar rose because US unemployment was low",
-    "Exchange rates are set by governments"
+    "As an asset price, it reacts at once to news about future rates and expectations",
+    "As a goods price, it reacts slowly to changes in US and foreign trade flows",
+    "As an asset price, it reacts only to current, not expected, interest rates",
+    "As a goods price, it reacts mainly to changes in US unemployment"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Today's rate is tied to expectations of its future level, just as a stock price jumps on good news about the company. US unemployment was actually at a post-Depression high in April 2020."
   },
   {
@@ -3221,12 +3221,12 @@ window.DECK = {
    "type": "mcq",
    "q": "How do physically convened markets differ from distributed access markets?",
    "options": [
-    "Physically convened markets trade only by phone",
-    "In physically convened markets traders must be on a trading floor (futures pits, stock posts); in distributed access markets they trade from their offices by phone or screen",
-    "Distributed access markets are always call markets",
-    "There is no difference"
+    "Convened: traders meet on a floor; distributed: they trade from their offices",
+    "Convened: traders trade from their offices; distributed: they meet on a floor",
+    "Convened: trades happen at one daily call; distributed: trading is continuous",
+    "Convened: dealers quote all prices; distributed: brokers match all orders"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Some countries require all trades in an instrument to be arranged at one exchange (e.g. CBOT corn futures in the CBOT pit)."
   },
   {
@@ -3238,12 +3238,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which instruments do governments most commonly sell through call market auctions?",
    "options": [
-    "Their currencies",
     "Their bonds, notes and bills",
-    "Stocks of state firms",
-    "Futures contracts"
+    "Their foreign currency reserves",
+    "Shares in state-owned firms",
+    "Their gold and SDR holdings"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Some stock markets (e.g. Deutsche Börse, Euronext Paris) also use calls for their least active securities, and continuous order-driven exchanges use calls to open and to restart after halts. Open-outcry futures exchanges start continuous trading immediately."
   },
   {
@@ -3255,12 +3255,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which change have national equity exchanges made, according to Harris?",
    "options": [
-    "From continuous trading to exclusive call markets",
-    "From call market rotations to continuous trading with opening calls, never the reverse",
-    "From electronic to floor trading",
-    "From order-driven to brokered markets"
+    "From call rotations to continuous trading with an opening call",
+    "From continuous trading to exclusive call market auctions",
+    "From electronic order books back to open-outcry trading floors",
+    "From order-driven trading to quote-driven dealer markets"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "This suggests traders prefer continuous markets with opening calls: they get flexibility for impatient traders plus the call's focused liquidity at the open."
   },
   {
@@ -3272,12 +3272,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Traders' limit prices cluster on round numbers. How do clever traders exploit this?",
    "options": [
-    "They always use round numbers too",
-    "They place orders just above or below a round number to step ahead of the many orders sitting at it",
-    "They avoid limit orders",
-    "They trade only at the open"
+    "They place orders just above or below the round number",
+    "They place their orders exactly at the round number",
+    "They wait for the round number to trade, then follow",
+    "They switch to market orders near round numbers"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Clustering is strongest when the minimum price increment is a small fraction of price, the market is volatile, and the instrument is thinly traded."
   },
   {
@@ -3289,12 +3289,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A bookie takes $10 bets that pay $10 if you win but cost $11 if you lose (the \"vigorish\"). With a perfectly balanced book, what does the bookie earn?",
    "options": [
-    "$1 for every $10 bet",
     "$1 for every $20 bet",
-    "$10 for every $20 bet",
-    "Nothing"
+    "$1 for every $10 bet",
+    "$2 for every $20 bet",
+    "$1 for every $11 bet"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The vigorish is essentially a bid/ask spread. Bookies balance their books (laying off risk with other bookies if lopsided), so their main remaining risk is clients who don't pay, which is why dealers screen clients' credit."
   },
   {
@@ -3306,12 +3306,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which description of a pure quote-driven dealer market is correct?",
    "options": [
-    "Public traders trade directly with each other",
-    "Dealers participate in every trade; public traders cannot trade with each other, only through dealers",
-    "Trading rules match orders automatically",
-    "Brokers search for counterparties"
+    "Dealers take part in every trade; public traders can't trade with each other",
+    "Public traders trade with each other; dealers only post reference quotes",
+    "Dealers take part in every trade; prices are set by an opening call auction",
+    "Public traders trade with each other; brokers arrange every single trade"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Almost all bond and currency markets and many stock markets are quote-driven. Dealers choose their clients and avoid well-informed traders; interdealer brokers let dealers trade among themselves anonymously."
   },
   {
@@ -3323,12 +3323,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In an order-driven market, why do traders need elaborate settlement guarantees (e.g. clearing)?",
    "options": [
-    "Because dealers take all the risk",
-    "Because order precedence rules decide who trades with whom, so traders can't choose counterparties they have credit relationships with",
-    "Because trades are anonymous only in dealer markets",
-    "Because prices are set by brokers"
+    "Rules, not traders, pick counterparties, so credit can't be screened",
+    "Dealers take the other side of every trade and bear all the risk",
+    "Trades are settled only at the end of each month by the exchange",
+    "Brokers set the prices, so traders cannot verify the trade terms"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "In dealer markets, dealers pick creditworthy clients. Order-driven markets need mechanisms to make sure all traders are trustworthy and creditworthy."
   },
   {
@@ -3340,12 +3340,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In brokered markets, who are \"latent traders\"?",
    "options": [
-    "Traders who refuse to trade",
-    "Traders who don't know they want to trade until a broker presents an attractive opportunity",
-    "Dealers who post quotes",
-    "Traders who submit limit orders to the book"
+    "Traders who don't want to trade until a broker shows them an opportunity",
+    "Traders who want to trade but won't expose their orders to the public",
+    "Traders who post standing limit orders and wait for them to execute",
+    "Dealers who quote prices but rarely trade with public customers"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Concealed traders know they want to trade but won't expose orders publicly. Brokered markets arise when items are unique or large and dealers won't hold inventory: block trades, real estate, whole businesses."
   },
   {
@@ -3357,12 +3357,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What kind of market is a typical eBay auction?",
    "options": [
-    "A dealer market",
-    "An order-driven call market auction in which buyers submit limit orders and the highest bidder wins at the close",
-    "A continuous brokered market",
-    "An over-the-counter bond market"
+    "An order-driven call auction: buyers submit limit orders, top bid wins at close",
+    "A quote-driven dealer market: eBay buys items and resells them at a markup",
+    "An order-driven continuous auction: each bid trades as soon as it arrives",
+    "A brokered market: eBay staff search for a buyer for every listed item"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "eBay doesn't guarantee settlement, so it offers a rating system and escrow services."
   },
   {
@@ -3374,12 +3374,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Which pattern of transparency does Harris report for US markets?",
    "options": [
-    "Futures markets are ex ante but not ex post transparent",
-    "Equities and options are transparent; futures are ex post but not ex ante transparent; OTC corporate and municipal bonds are quite opaque",
-    "All bond markets are fully transparent",
-    "Foreign exchange markets report all trades immediately"
+    "Stocks transparent; futures only ex post; OTC corporate bonds opaque",
+    "Stocks transparent; futures only ex ante; OTC corporate bonds transparent",
+    "Stocks only ex post; futures transparent; OTC corporate bonds opaque",
+    "Stocks opaque; futures only ex post; OTC corporate bonds transparent"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "In futures oral auctions quotes don't stand long enough to be reported. FX markets report trades generally not at all; government bonds are more transparent thanks to interdealer brokers."
   },
   {
@@ -3391,12 +3391,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Who generally favours market transparency?",
    "options": [
-    "The best-informed traders",
-    "Those who know the least about market conditions; the best-informed oppose it",
-    "Dealers",
-    "Exchanges only"
+    "Those who know least about market conditions",
+    "Those who know most about market conditions",
+    "Dealers who supply liquidity in the market",
+    "Large traders who want to hide their orders"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Traders like seeing others' orders but dislike revealing their own. Customers who know market conditions negotiate better prices, one reason dealers profit more in opaque bond markets."
   },
   {
@@ -3408,12 +3408,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why do floor traders have an advantage over off-floor traders?",
    "options": [
-    "They pay lower commissions",
-    "They see and react to developments before data and order-routing systems relay them, and they see who is trading",
-    "They have access to inside information",
-    "They are allowed to trade after hours"
+    "They see and react to events before data systems relay them",
+    "They pay lower commissions than traders trading off the floor",
+    "They are legally entitled to trade ahead of off-floor orders",
+    "They receive company announcements before the public does"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Even the best data systems took seconds to report and routing systems seconds to deliver orders, enough for floor traders to act first."
   },
   {
@@ -3425,12 +3425,12 @@ window.DECK = {
    "type": "mcq",
    "q": "What has each innovation in telecommunications (telegraph, telephone, electronic networks) done to markets?",
    "options": [
-    "Created more regional exchanges",
-    "Increased competition among traders and led to market consolidation into fewer, more liquid markets",
-    "Reduced arbitrage",
-    "Made prices diverge across cities"
+    "More competition and consolidation into fewer, more liquid markets",
+    "Less competition and a spread of trading to more regional exchanges",
+    "More competition and a spread of trading to more regional exchanges",
+    "Less competition and consolidation into fewer, less liquid markets"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Before the telegraph, prices for the same instrument differed across cities. Liquid markets attracted more orders and became more liquid, while smaller ones failed or merged."
   },
   {
@@ -3442,12 +3442,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In open-outcry pits, a trader shouts \"6 for 20\". What does that mean?",
    "options": [
-    "She sells 6 contracts at 20",
-    "She bids 6 (price) for 20 contracts: a buyer",
-    "She offers 20 contracts at 6",
-    "It is a cancellation"
+    "A bid: she will buy 20 contracts at 6",
+    "An offer: she will sell 20 contracts at 6",
+    "A bid: she will buy 6 contracts at 20",
+    "An offer: she will sell 6 contracts at 20"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Bids are \"price for quantity\"; offers are \"quantity at price\" (e.g. \"40 at a quarter\"). Fixed formats and hand signals (palm in = buy, palm out = sell) reduce errors, but out-trades can still reach ~4% in large futures pits."
   },
   {
@@ -3459,12 +3459,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Nasdaq Level I, II and III quotation services differ in that:",
    "options": [
-    "Level I shows all dealer quotes",
-    "Level I shows the inside bid/ask; Level II shows all dealer quotations; Level III adds the ability to enter quotes and execute (registered market makers only)",
-    "They are identical",
-    "Level III is free to the public"
+    "I: inside quotes; II: all dealer quotes; III: adds quote entry for market makers",
+    "I: all dealer quotes; II: inside quotes; III: adds quote entry for market makers",
+    "I: inside quotes; II: all dealer quotes; III: adds full data free for the public",
+    "I: inside quotes; II: trade reports only; III: adds all dealer quotes for brokers"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Exchanges sell real-time data and give delayed data for free, price-discriminating by time-sensitivity. Members often see more than the public (e.g. Toronto members see the full book; the public sees the best five prices)."
   },
   {
@@ -3476,12 +3476,12 @@ window.DECK = {
    "type": "mcq",
    "q": "How does a fundamental value differ from a perfect-foresight value?",
    "options": [
-    "They are the same",
-    "Fundamental value uses only currently available information and is the best estimate of the perfect-foresight value, which uses all current and future information",
-    "Perfect-foresight value is the market price",
-    "Fundamental value ignores risk"
+    "It uses only information available now; perfect foresight uses future information too",
+    "It uses future information too; perfect foresight uses only information available now",
+    "It ignores risk; perfect-foresight value adjusts all future cash flows for risk",
+    "It equals the market price; perfect-foresight value is an analyst's estimate"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The difference between fundamental value and price is noise. Because fundamental values already reflect all available information, their changes are unpredictable, hence random-walk prices in efficient markets."
   },
   {
@@ -3493,12 +3493,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Fischer Black (1986) famously suggested that stock prices should be considered informative if they are:",
    "options": [
-    "Within 1% of fundamental value",
     "Between one-half and twice their fundamental values",
-    "Equal to book value",
-    "Above their 200-day average"
+    "Within 10% above or below their fundamental values",
+    "Between their book value and twice their book value",
+    "Within one standard deviation of their 1-year average"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Most economists think actively traded securities are well within these bounds, but no one can know for sure, since fundamental values are not observed."
   },
   {
@@ -3510,12 +3510,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Two equally accurate analysts forecast a value of 30 and 50. What is your best estimate, and what does this illustrate about markets?",
    "options": [
-    "30: trust the lower one",
-    "40: markets act like statistical calculators that average many value estimates",
-    "50: trust the higher one",
-    "80: add them"
+    "40: the market averages many value estimates",
+    "30: the market trusts the more cautious estimate",
+    "50: the market follows the more optimistic one",
+    "45: the market weights recent estimates more"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The market price is roughly an average of informed traders' forecasts, more accurate than any single one if errors are independent. Wealthier (usually better-informed) traders take bigger positions, so prices weight their estimates more."
   },
   {
@@ -3527,12 +3527,12 @@ window.DECK = {
    "type": "mcq",
    "q": "When do informed traders want prices to move toward their value estimates?",
    "options": [
-    "Before they trade",
     "Only after they have established their positions",
-    "Never",
-    "Only at the market close"
+    "Before they trade, to confirm their value estimates",
+    "While they trade, to attract other traders to follow",
+    "Only once the information has been publicly announced"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Their own price impact is a transaction cost. So they profit most in liquid markets where prices differ significantly from values."
   },
   {
@@ -3544,12 +3544,12 @@ window.DECK = {
    "type": "mcq",
    "q": "When should an informed trader trade aggressively rather than by stealth?",
    "options": [
-    "When confident the information will stay private for a long time",
-    "When the information will soon become common knowledge or many other informed traders will act on it",
-    "When the market is illiquid",
-    "Never: stealth is always better"
+    "When the information will soon be public or many others will act on it",
+    "When the information will stay private and few others will act on it",
+    "When the market is illiquid and its price impact will be very large",
+    "When it wants to hide that it is informed from the other traders"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "In a race, the first to trade profits most, though the flood of orders may alert others and raise price impact. With a lasting advantage, trade slowly so others can't infer you're informed."
   },
   {
@@ -3561,12 +3561,12 @@ window.DECK = {
    "type": "mcq",
    "q": "A value trader's auto analyst assumes 10% future interest rates and its aviation analyst 5%. What is the danger?",
    "options": [
-    "None",
-    "Ford gets undervalued relative to Boeing, so the firm may wrongly sell Ford and buy Boeing",
-    "Both get overvalued",
-    "Interest rates don't matter for value"
+    "Ford is undervalued relative to Boeing, so it may sell Ford and buy Boeing",
+    "Boeing is undervalued relative to Ford, so it may sell Boeing and buy Ford",
+    "Both are undervalued equally, so it may buy both stocks at too high prices",
+    "Both are overvalued equally, so it may sell both stocks at too low prices"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Inconsistent assumptions bias relative valuations. Pyramid organisations review analysts to enforce comparable assumptions and complete information, which makes value traders slow."
   },
   {
@@ -3578,12 +3578,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Greasy Earth Oil trades at 90; it is worth 100 if it finds oil, 80 if not. Well-informed traders push it to 100. When the find is announced, pseudo-informed traders buy and push it to 110. What happens next?",
    "options": [
-    "It stays at 110",
-    "Value traders sell and the price falls back toward 100; the pseudo-informed lose",
-    "It rises further",
-    "It falls to 80"
+    "Value traders sell and it falls back toward 100",
+    "Value traders buy and it rises further above 110",
+    "News traders buy and it stays at 110 for good",
+    "Value traders sell and it falls back toward 80"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The news was stale: already in the price. Trading on stale information is the most common trading mistake."
   },
   {
@@ -3595,12 +3595,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The day after Armand Hammer (Occidental Petroleum's 92-year-old CEO) died, OXY rose 10%, then fell back the next day. Why?",
    "options": [
-    "His death was unexpected material news",
-    "His death was widely expected, so the news was stale; traders who bought lost",
-    "The company was taken over",
-    "Value traders bought heavily"
+    "His death was expected, so the news was stale",
+    "His death was unexpected, so it was material news",
+    "His death triggered a takeover bid for the firm",
+    "His death was announced only on the second day"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "The only uncertainty was the date, which wasn't material to the firm's value: a textbook case of pseudo-informed trading."
   },
   {
@@ -3612,12 +3612,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In Harris's Table 10-1, what follows when news traders underreact to material news?",
    "options": [
-    "A price reversal as value traders trade against them",
-    "A price continuation, as value traders trade on the news and become news traders",
-    "No further price change",
-    "A trading halt"
+    "A continuation, as value traders trade on the news",
+    "A reversal, as value traders trade against the move",
+    "A continuation, as technical traders trade against it",
+    "A reversal, as news traders realise they overreacted"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Overreaction is followed by a reversal (value traders trade against it). Underreaction is followed by a continuation. Momentum strategies exploit underreaction."
   },
   {
@@ -3629,12 +3629,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Losers in one year tend to rise at the start of the next. Which explanation and trading response does Harris give?",
    "options": [
-    "Insider trading; nothing can be done",
-    "Year-end tax-loss selling pushes prices below value; technical traders buy losers at year-end, and as this becomes known the pattern fades",
-    "Dividend payments in January",
-    "Central bank intervention"
+    "Tax-loss selling at year-end; buy losers then, but the pattern fades",
+    "Insider trading at year-end; sell losers then, but the pattern grows",
+    "January dividend payments; buy winners then, and the pattern persists",
+    "Window dressing by funds; sell winners then, and the pattern persists"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Information-oriented technical traders are \"scavengers\" picking up predictable mistakes. Their profits disappear as other traders learn."
   },
   {
@@ -3646,12 +3646,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Technical traders who front-run predictable trades by uninformed traders are called:",
    "options": [
-    "Information-oriented technical traders; they make prices more informative",
-    "Sentiment-oriented technical traders (order anticipators); they make prices less informative",
-    "Value traders",
-    "Arbitrageurs"
+    "Sentiment-oriented technical traders; prices become less informative",
+    "Information-oriented technical traders; prices become more informative",
+    "Sentiment-oriented technical traders; prices become more informative",
+    "Information-oriented technical traders; prices become less informative"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "If instead they supply liquidity to the uninformed, they effectively act as dealers."
   },
   {
@@ -3663,12 +3663,12 @@ window.DECK = {
    "type": "mcq",
    "q": "The price of one instrument rises but a similar instrument's price doesn't. When is an arbitrage trade (sell the first, buy the second) profitable?",
    "options": [
-    "Always",
-    "Only if no instrument-specific factor changed and the two were correctly priced relative to each other before",
-    "Only if the first price change corrected an earlier mispricing",
-    "Never"
+    "If no specific factor changed and they were priced consistently before",
+    "If a factor specific to the first instrument caused its price to rise",
+    "If the first price rise corrected an earlier mispricing between them",
+    "If both instruments are identical and trade on the same exchange"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "If an instrument-specific factor changed, or the move corrected a prior mispricing, the pair is now correctly priced and the trade only generates transaction costs. Successful arbitrageurs must tell these three cases apart."
   },
   {
@@ -3680,12 +3680,12 @@ window.DECK = {
    "type": "mcq",
    "q": "In Harris's Iowa Electronic Markets example, which earns more: a slightly informed trader (probability estimate 40% vs a 30% price) in a very liquid market, or a perfectly informed trader (100%) in an illiquid one?",
    "options": [
-    "The perfectly informed trader always",
-    "The slightly informed trader: about $100 vs $49 in Harris's numbers",
-    "They earn the same",
-    "Neither can profit"
+    "The slightly informed trader in the liquid market",
+    "The perfectly informed trader in the illiquid market",
+    "Both earn the same expected profit in Harris's numbers",
+    "Neither, since price impact removes all the profit"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Profits depend on both information quality and liquidity (price impact). Being a little informed in a deep market can beat being very well informed in a thin one."
   },
   {
@@ -3697,12 +3697,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Harris's microstructure definition of an efficient market is one where prices reflect:",
    "options": [
-    "All public and private information immediately",
-    "All information that traders can acquire and profitably trade upon",
-    "Only past prices",
-    "Book values"
+    "All information that traders can acquire and profitably trade on",
+    "All public and private information, as soon as it is known",
+    "All information contained in past prices and trading volumes",
+    "All publicly available information, but no private information"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "It accounts for the costs of acquiring and acting on information and for price impact. Strong-form efficiency exists only where values are common knowledge (e.g. trading five $1 bills for a $5 bill)."
   },
   {
@@ -3714,12 +3714,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Many stock markets halt trading before a firm releases material information. What is the trade-off?",
    "options": [
-    "It raises informed traders' profits",
-    "It protects uninformed liquidity suppliers from news traders, at the cost of slightly less informative prices for a few minutes",
-    "It makes prices more informative at no cost",
-    "It has no effect"
+    "Protects liquidity suppliers but briefly makes prices less informative",
+    "Makes prices more informative but exposes liquidity suppliers more",
+    "Raises informed traders' profits but makes prices more informative",
+    "Protects news traders but briefly makes markets less liquid"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Harris judges the net benefit probably positive. Similarly the USDA now releases its orange crop report before the market opens (the \"Trading Places\" scene)."
   },
   {
@@ -3731,12 +3731,12 @@ window.DECK = {
    "type": "mcq",
    "q": "Why does publishing fundamental information (e.g. mandatory financial reporting, government statistics) improve both liquidity and price efficiency?",
    "options": [
-    "It increases informed traders' profits",
-    "Prices reflect the news faster, informed traders profit less from the uninformed, and being informed gets cheaper, so prices become more informative",
-    "It reduces trading volume",
-    "It only helps dealers"
+    "Prices adjust faster and informed traders profit less from the uninformed",
+    "Prices adjust slower and informed traders profit more from the uninformed",
+    "Prices adjust faster but informed traders profit more from the uninformed",
+    "Prices adjust slower but informed traders profit less from the uninformed"
    ],
-   "correct": 1,
+   "correct": 0,
    "explain": "Firms also publish voluntarily because investors pay more for stocks with lower risk of losing to informed traders."
   },
   {
